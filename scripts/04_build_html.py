@@ -168,7 +168,6 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
       <a class="brand" href="{home_href}">{site_name}</a>
       <a href="{home_href}">{nav_home}</a>
       <a href="{vault_href}">{nav_vault}</a>
-      <a href="/podcast.xml">Podcast RSS</a>
       <a class="lang-switch" href="{switch_url}">{lang_btn_label}</a>
     </nav>
   </div>

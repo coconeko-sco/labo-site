@@ -246,18 +246,20 @@ def main():
 """
     article = call_gemini_json(api_key, article_prompt)
     today = datetime.now().strftime("%Y-%m-%d")
+    source_dates = [x.get("date", "") for x in top_items if re.match(r"^\d{4}-\d{2}-\d{2}$", x.get("date", ""))]
+    article_date = max(source_dates) if source_dates else today
     slug = re.sub(r"[^a-zA-Z0-9\-]", "", article.get("slug", "update")) or "update"
-    article["date"] = today
+    article["date"] = article_date
     article["source_urls"] = [x["url"] for x in top_items if x.get("url")]
 
-    out_path = ARTICLES_DIR / f"{today}-{slug}.json"
+    out_path = ARTICLES_DIR / f"{article_date}-{slug}.json"
     out_path.write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding="utf-8")
 
     used_urls = {x.get("url") for x in best_items}
     for x in vault_logs:
         if not x.get("analyzed", False) and x.get("url") in used_urls:
             x["analyzed"] = True
-            x["article_slug"] = f"{today}-{slug}"
+            x["article_slug"] = f"{article_date}-{slug}"
     save_vault(vault_logs)
 
     print(f"\n記事生成完了！保存先: {out_path}")
