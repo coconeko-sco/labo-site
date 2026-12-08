@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIデータセンター電力爆発と核融合タイムライン：2030年代の電力覇権を握るのは誰か | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-08-pillar-fusion-ai-datacenter-power-timeline/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-fusion">
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span></div>
+  <h1>AIデータセンター電力爆発と核融合タイムライン：2030年代の電力覇権を握るのは誰か</h1>
+  <audio controls src="/audio/2026-12-08-pillar-fusion-ai-datacenter-power-timeline.mp3"></audio>
+  <h3>生成AIと電力需要の暴走：綺麗事では済まない現実</h3>
+<p>AIの進化スピードは、今や電力網の限界という物理的壁に正面からぶつかっている。巨大データセンターが飲み込む電力量は小国並みに達し、従来の火力や再エネだけでは到底まかないきれない。この「電気の枯渇」こそが、核融合開発をかつてのクリーンエネルギーの夢物語から、国家の生死を分ける「降りられないデスゲーム」へと一変させた火種である。</p>
+<h3>米中スピード勝負と消耗・交換前提のトカマク型</h3>
+<p>AI競争で敗北すれば国家の統治正当性が崩壊する中国、そして同じくAI覇権を手放せない米国。両国が選んだのは、安全性を度外視してもスピードを最優先する「トカマク型」の突貫炉だ。米国のベンチャーや中国は、数ヶ月から1年で炉壁パーツを全交換する「消耗・使い捨て前提のAIデータセンター直結炉」を稼働させようとしている。約10年後（2035年前後）には、このアメリカのトカマク型が初稼働を迎え、中国も巨大炉で猛追する。日本はまだ、超伝導コイルや炉壁の部品供給と実証フェーズに留まる構図だ。</p>
+<h3>日本の本命「ヘリカル型」と二正面作戦の現実</h3>
+<p>一方、日本がドイツと共に握る「ヘリカル型」は、真の商業発電に不可欠な24時間365日の連続定常運転に圧倒的に向いている。しかし、放射化した炉内パーツを頻繁に交換する消耗型は日本の保守的な安全基準や住民感情に合わない。そのため日本は、米中のトカマク競争に部品を売りまくって外貨を稼ぎつつ、約5年遅れの約15年後（2040年前後）にヘリカル型の商用初号機を稼働させる二正面作戦を取る。一般家庭や民間への本格普及の入り口（スノーボール効果）は、さらにその先の2045〜2050年頃に持ち越される過渡期となる。</p>
+<h3>もしヘリカル型が遅れ、中国に覇権を握られたら</h3>
+<p>仮に日本のヘリカル型が遅れ、中国が安価な核融合・AIパッケージを一帯一路の新興国へばら撒いて「チャイナ・スタンダード」を握った場合どうなるか。日本は優れたサプライヤーであっても買い手市場で下請け化され、経済的な首締めによる「茹でガエル状態」に追い込まれる。私たちは、電気という最強のインフラ規格の胴元をどちらが握るかという瀬戸際の牽制合戦の真っただ中にいる。</p>
+  <h2>一次ソース</h2>
+  <ul></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

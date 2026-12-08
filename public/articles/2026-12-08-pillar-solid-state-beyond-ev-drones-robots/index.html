@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全固体電池が変える世界：EVからドローン・AIロボット・インフラ波及の全構造 | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-battery">
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <h1>全固体電池が変える世界：EVからドローン・AIロボット・インフラ波及の全構造</h1>
+  <audio controls src="/audio/2026-12-08-pillar-solid-state-beyond-ev-drones-robots.mp3"></audio>
+  <h3>全固体電池の正体は「バッテリーではなく物理的制約の破壊装置」である</h3>
+<p>全固体電池の話題になると、「電気自動車（EV）が長持ちする」「充電が数分で終わる」といった利便性の向上が語られがちだ。しかし、それは表面的な変化にすぎない。全固体電池の本質は、現代のハードウェアとAIの進化を頭打ちにしてきた4つの物理的制約――「重さ」「熱」「時間」「デザイン」を根底から破壊する点にある。</p>
+<p>現行のリチウムイオン電池は液体電解質を使用しているため、液漏れリスクや発火の危険性を抱えている。これを固体（セラミックや硫化物など）に置き換えることで、安全性が劇的に向上するだけでなく、これまでの電池では不可能だった過酷な環境での運用が可能になる。これは単なる蓄電池の進化ではなく、ロボティクスやモビリティの設計思想そのものを書き換える「文明のインフラ更新」である。</p>
+<p>---</p>
+<h3>なぜ今、全固体電池なのか？ 構造的必然性と日中対決のリアル</h3>
+<p>中国はレアアース精錬やバッテリー製造装置で圧倒的なシェアを握り、圧倒的な「お金の暴力（ダンピング）」で世界市場を席巻してきた。日本が素材を止めれば中国は作れないという幻想はすでに過去のものであり、中国は独自のサプライチェーンと配合技術で自立化を成し遂げている。この現実を前に、日本（トヨタ連合や三井金属など）と中国（BYDやCATL）の戦いは、単なる価格競争ではなく「西側が中国に頼らない別ラインを完全に切り離す（完全デカップリング）」という安全保障のレイヤーに移行している。</p>
+<p>さらに、全固体電池はスマホなどのエッジデバイスにも巨大なインパクトを与える。現在のスマートフォンは、バッテリーの発熱や劣化を防ぐため、高負荷時にわざとCPUの処理能力を落とす「サーマルスロットリング」を採用している。全固体電池がもたらす高い高温耐性と低発熱性は、スマホやエッジAIが「本来のCPU性能を100%フルパワーで常時発揮できる環境」を作り出す。つまり、AIがエッジ側で自立稼働するための物理的土台がここで初めて完成するのだ。</p>
+<p>---</p>
+<h3>モビリティとロボティクスの爆発的進化</h3>
+<p>全固体電池の普及がもたらす最大の恩恵は、EV市場の拡大にとどまらない。特に波及が大きいのは以下の領域である。</p>
+<p>1. <strong>人型AIロボットとドローン</strong>：従来の重い電池を運ぶためにエネルギーを消費する「重さの矛盾」が解消される。高エネルギー密度により、稼働時間が劇的に伸び、自律型ロボットや長距離ドローン、空飛ぶクルマの社会実装が一気に加速する。</p>
+<p>2. <strong>極限環境インフラ</strong>：極寒地や高温のプラント内など、従来の液体電池では劣化・停止していた環境でも安定稼働するため、産業用ロボットや自動化インフラの信頼性が別次元に引き上げられる。</p>
+<p>3. <strong>定置用蓄電池の分散化</strong>：核融合炉や再生可能エネルギーと結びつき、各家庭や地域社会単位での「完全自立型マイクログリッド」の心臓部として機能する。</p>
+<p>---</p>
+<h3>もし全固体電池の量産が頓挫したら？ 代替とリスクの構図</h3>
+<p>仮に全固体電池の製造コスト削減や量産化が想定以上に遅延した場合、どうなるのか。その場合、次世代リチウムイオン電池（シリコンカーボン電池など）や、別系統の全固体化アプローチが延命措置として使われることになる。しかし、それは「AIロボットの完全な軽量化・高出力化」のタイムラインを数年単位で後退させる。</p>
+<p>最大の痛手は、技術の遅れそのものよりも、「次世代ハードウェアの規格（チャイナ・スタンダード）」を中国に握られ、日本や西側が下請けの部品供給元に固定されることだ。だからこそ、日米同盟の枠組みや国家の戦略的買い支えを通じて、経済合理性を超えた「安全保障の掛け捨て保険」として早期の社会実装が急ピッチで進められているのである。</p>
+  <h2>一次ソース</h2>
+  <ul></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>硫化物系 vs 酸化物系：全固体電池の素材戦争と「量産化の壁」の正体 | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-battery">
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <h1>硫化物系 vs 酸化物系：全固体電池の素材戦争と「量産化の壁」の正体</h1>
+  <audio controls src="/audio/2026-12-08-pillar-solid-state-sulfide-vs-oxide.mp3"></audio>
+  <h3>全固体電池を阻む「素材のジレンマ」という物理的特異点</h3>
+<p>スマホのバッテリー劣化や、電気自動車（EV）の充電待ち時間に辟易した時代は終わりに向かっている。その切り札とされるのが「全固体電池」だ。従来の液体電解質を固体の無機物やポリマーに置き換えることで、安全性とエネルギー密度を劇的に向上させる。しかし、実験室での成功から巨大工場（ギガファクトリー）での量産へと移行するプロセスには、幾多のエンジニアリングの壁が立ちはだかっている。それが「硫化物系」と「酸化物系」という2大派閥の素材戦争である。</p>
+<p>本命とされるのは、リチウムイオンの伝導性が高く柔軟性にも優れる「硫化物系」だ。トヨタ自動車や出光興産などが主導するこの方式は、高出力を叩き出せる一方で、致命的な弱点を抱えている。それは水分と反応した際に劇毒の硫化水素を発生させる性質だ。製造ラインには徹底的な除湿と厳格なドライルームが不可欠となり、設備投資コストが跳ね上がる。つまり、素材の特性がそのまま「工場建設のハードル」という巨大な鎖国要塞を築いている。</p>
+<h3>界面抵抗という見えない壁と、中国のスピード勝負</h3>
+<p>もう一つの主役である「酸化物系」は、セラミックの一種であり、安全性が極めて高く大気中でも安定している。しかし、こちらは「硬くて割れやすい」上に、固体同士を密着させることが難しいため、電極と固体の間に「界面抵抗」という電気の通りにくい壁が生じてしまう。電流を流そうとすれば電圧を上げる必要があり、効率が落ちるというジレンマを抱えている。</p>
+<p>ここで構造主義的な視点が必要になる。中国の電池巨頭（CATLやBYDなど）は、精錬インフラの圧倒的な囲い込みとお金の暴力を背景に、スピード重視の改良型リチウムイオン（シリコンカーボン電池）で当面の市場を制圧しつつ、全固体電池の特許網と実証実験にも猛烈なリソースを投下している。日本が安全基準や保守性を重視してじっくりと素材の最適解を探る間に、中国は多少の歩留まりの悪さを力技の量産投資でねじ伏せ、チャイナ・スタンダードを握ろうと狙っている。</p>
+<h3>成功シナリオと、もしこの壁を突破できなかった場合</h3>
+<p>この素材戦争を日本が制し、硫化物系または改良された酸化物系の量産化に成功した先には何が待っているか。それは「重さと熱の制約」からの完全な解放である。ドローンは積載重量の限界を突破し、スマートフォンやエッジAIデバイスは、発熱による性能制限（サーマルスロットリング）から解放されてCPUのフルパワーを常時発揮できるようになる。さらに、数時間の充電はトイレ休憩の数分へと短縮され、デザインの自由度からウェアラブル端末が一気に日常に溶け込む。</p>
+<p>では、もし日本の技術が「量産化の死の谷」で立ち往生した場合どうなるか。電気化学の基礎研究では勝っていても、ライセンスの胴元としてのロイヤリティを吸い上げる特権を逃し、中国製が席巻する市場の下請けサプライヤーに甘んじる「茹でガエル状態」に陥る。素材を止めるという幻想に頼るのではなく、日米が完全にサプライチェーンを切り離すデカップリング戦略の中で、初期投資を回収し都市鉱山からの100%リサイクルへ接続するアクロバティックな離れ業が求められている。</p>
+  <h2>一次ソース</h2>
+  <ul></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

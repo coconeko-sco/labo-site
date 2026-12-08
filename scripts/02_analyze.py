@@ -255,7 +255,7 @@ def main():
     out_path = ARTICLES_DIR / f"{article_date}-{slug}.json"
     out_path.write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    used_urls = {x.get("url") for x in best_items}
+    used_urls = {x.get("url") for x in top_items}
     for x in vault_logs:
         if not x.get("analyzed", False) and x.get("url") in used_urls:
             x["analyzed"] = True

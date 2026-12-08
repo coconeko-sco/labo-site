@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>レアアース完全自給の衝撃：EV・半導体・防衛産業のサプライチェーンはどう書き換わるか | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-08-pillar-rare-earth-self-sufficiency-impact/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-rare">
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span></div>
+  <h1>レアアース完全自給の衝撃：EV・半導体・防衛産業のサプライチェーンはどう書き換わるか</h1>
+  <audio controls src="/audio/2026-12-08-pillar-rare-earth-self-sufficiency-impact.mp3"></audio>
+  <h3>南鳥島レアアースがもたらす地政学的デカップリングの全貌</h3>
+<p>日本最東端の孤島、南鳥島。水深5,700mの海底に眠る泥の引き揚げ成功は、単なる国内資源の発見という枠を超え、世界のサプライチェーンの構造を根本から書き換えるトリガーとなる。これまで中国が強権的な禁輸措置をちらつかせて他国を屈服させてきた「経済ナチス化」の武器を無効化し、西側陣営全体の安全保障のゲームルールを激変させる。</p>
+<h3>なぜ今、南鳥島なのか？（物理と経済の裏構造）</h3>
+<p>中国は世界のレアアース精錬シェアの8〜9割を握り、「お金の暴力」によるダンピングで他国の参入を徹底的に叩き潰してきた。日本がこれまで手を出せなかったのは、民間ベースの損益分岐点では中国の低価格攻勢に勝てないという経済的合理性の壁があったからだ。</p>
+<p>しかし、2026年10月の高市・トランプ日米首脳会談を契機に、この状況は一変した。これはもはや民間の利益追求ビジネスではない。米国の防衛予算や戦略物資ファンドと直結した「国家の掛け捨て型安全保障保険」として位置づけられた。さらに、南鳥島周辺の泥には、重希土類（ジスプロシウムやテルビウム）だけでなく、全固体電池に必須のコバルトやニッケル、さらには換金性の高い金・銀・銅がごちゃ混ぜで眠っている。この「随伴金属の売却益」が強力な経済的クッションとなり、中国のダンピングに対する耐性を生み出す。</p>
+<h3>日本が握る「世界の精錬ハブ」という最強のカード</h3>
+<p>資源国である豪州やインドネシアは「鉱石は掘れるが、環境負荷が高く高度な技術が必要な精錬所は中国にしかない」というジネマを抱えている。ここに日本が北部九州（大牟田の先端材料拠点や宗像周辺の臨海部）を軸とした最新の精錬ハブを構築すれば世界はどうなるか。</p>
+<p>大型貨物船で直接横付けできる島国の海運メリットを活かし、世界中の「脱中国原料」を集めて高純度精錬する。これは単なる自給自足を超え、日本が「世界の精錬プラットフォームの胴元」として莫大な外貨を稼ぐ最強の収益エンジンへと化すことを意味する。</p>
+<h3>代替シナリオとリスク：もしハシゴを外されたら？</h3>
+<p>もちろん楽観視は禁物だ。最大の懸念は、トランプ政権の任期切れ等による米国の「突然のハシゴ外し」や、初期投資回収前の中国による激しい妨害・サイバー攻撃である。米国が自前のサプライチェーンを完成させるまでの約5年間が最も危険なブースト期間となる。</p>
+<p>このリスクを越える出口戦略こそが、核融合電力の完成だ。無限にしてタダ同然の電力が手に入れば、都市鉱山や海水からの「100%完全リサイクル」システムに移行でき、資源輸入そのものが不要になる。南鳥島レアアースは、完全自立社会へ到達するための「一時的な決定打」なのだ。</p>
+  <h2>一次ソース</h2>
+  <ul></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>
