@@ -1,0 +1,46 @@
+name: Daily Labo Update
+
+on:
+  schedule:
+    # 毎日 日本時間 06:00（UTC 21:00）に自動実行
+    - cron: '0 21 * * *'
+  workflow_dispatch: # GitHub画面から手動テスト実行も可能
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install edge-tts
+
+      - name: Run pipeline (collect -> analyze -> audio -> build)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 scripts/01_collect.py
+          python3 scripts/02_analyze.py
+          python3 scripts/03_make_audio.py
+          python3 scripts/04_build_html.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "変更なし（スキップ）"
+          else
+            git commit -m "chore: daily auto update"
+            git push
+          fi
