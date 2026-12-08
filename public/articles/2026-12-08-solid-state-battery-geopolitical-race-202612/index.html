@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地 | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a href="/podcast.xml">Podcast RSS</a>
+      <a class="lang-switch" href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-battery">
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <h1>「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地</h1>
+  <audio controls src="/audio/2026-12-08-solid-state-battery-geopolitical-race-202612.mp3"></audio>
+  <h2>事実の整理：特許総合力とモジュール実装のリアル</h2>
+<p>2026年12月、次世代モビリティとヒューマノイドロボットの心臓部を巡る知財・実用化レースが新たな局面を迎えている。グローバル特許の総合力ランキングではトヨタ自動車とパナソニックHDが上位を独占し、米Factorialはエネルギー密度450Wh/kgを誇る硫化物系全固体電池「Solstice」の自動車メーカー向け実車パック統合プロセスを公開した。一方、中国のCATLなどは2030年までの量産化を掲げるものの、その技術的困難さと製造の壁を率直に認めている。さらにサムスンや独シェフラーなど韓独勢も、EV市場に先駆けてヒューマノイドロボット向けモジュールや加圧機構を備えた車載システムを相次いで公開し、次世代電源の実装デザインは一気に具体化している。</p>
+<h2>なぜこうなっているのか：中国の「お金の暴力」が通じないマテリアルサイエンスの限界</h2>
+<p>現在の全固体電池開発は、単なる資金力やダンピングによる物量作戦（お金の暴力）が一切通用しない「マテリアルサイエンスの物理的限界」の領域にある。中国は原料精錬の大部分を握り、圧倒的なスピード感で電池市場を席巻してきたが、全固体電池における固体電解質と電極間の界面抵抗、膨張収縮への耐久性、そして5MPaといった特殊な加圧保持機構の統合という「製造の壁」の前で足踏みを強いられている。これに対し、トヨタやパナソニックをはじめとする日本勢は、長年培ってきた基礎素材の知財と緻密なプロセス制御で圧倒的な優位性を維持している。これは、中国の経済ナチス化やサプライチェーンの武器化に対抗するための、日本が死守すべき数少ない「シリコンの盾」の正体そのものである。</p>
+<h2>こうなったらどうなる：エッジAIとロボットの完全解放</h2>
+<p>全固体電池の本質は、機械とAIの進化を頭打ちにしてきた物理的制約の破壊にある。発熱や劣化を防ぐためにCPU性能をわざと落としていた「サーマルスロットリング」の呪縛からスマホやエッジAIが解放され、常にフルパワーを発揮できるようになる。さらに、重い電池を運ぶために電池を消耗していたドローンやヒューマノイドロボットは、軽量高出力な全固体電池によって「重さの制約」から完全に脱却する。数分の充電で数日動き、熱暴走の危険が消えた自律ロボット群が社会に浸透すれば、少子高齢化に伴う労働力不足を補う「省電力エッジAI×ロボット」の自立分散社会が一気に完成する。</p>
+<h2>ならなかったら：中国の追撃とライセンスの下請け化</h2>
+<p>もし日本の知財優位や実用化プロセスがもたついたり、中国が莫大な国家補助金で力技の量産化技術を無理やり突破した場合、どうなるのか。日本が素材や基礎特許を押さえていたとしても、最終的な巨大市場向け量産パッケージの覇権を中国に奪われれば、日本は再び「買い手市場で買い叩かれる下請けの王様（優れた部品サプライヤー）」に甘んじることになりかねない。中国が独自規格で新興国市場を囲い込み、チャイナ・スタンダードを築いた場合、日本は「茹でガエル状態」へと追いやられる。だからこそ、日米の安全保障予算と接続した完全デカップリングの別ライン構築が今、急務となっているのである。</p>
+  <h2>一次ソース</h2>
+  <ul><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQ2JvcXRLclhVMEVGZU1lbnk3LTRkQ1ItVjl5ZGZrd1l0VDBoeGd1TGctWXVnUks1OWZwbGVHR2REZDZGWlFITTBnNVl6U1loMHRTTm9QTkxoaVNpVU9sMlo4VFh0RXA1aTZDS19PRHM0UUU?oc=5" target="_blank" rel="noopener">https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQ2JvcXRLclhVMEVGZU1lbnk3LTRkQ1ItVjl5ZGZrd1l0VDBoeGd1TGctWXVnUks1OWZwbGVHR2REZDZGWlFITTBnNVl6U1loMHRTTm9QTkxoaVNpVU9sMlo4VFh0RXA1aTZDS19PRHM0UUU?oc=5</a></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms2VUtpaE1pRXpKRF9SZEZYdHVSa3BHMWpWVFFyZkZOZkdoNVZzWEFHSEdGcXh2Snh2YVdkdGItSW53RXFmQzRFT2FxTlpBV0tRNEx3VFAxc1pPQ3l2TDY4M0VmTHhrcV9UZjBFSFdQRTVRMmpNU3VwU0IzaTg?oc=5" target="_blank" rel="noopener">https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms2VUtpaE1pRXpKRF9SZEZYdHVSa3BHMWpWVFFyZkZOZkdoNVZzWEFHSEdGcXh2Snh2YVdkdGItSW53RXFmQzRFT2FxTlpBV0tRNEx3VFAxc1pPQ3l2TDY4M0VmTHhrcV9UZjBFSFdQRTVRMmpNU3VwU0IzaTg?oc=5</a></li><li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMHdSSlB5c2FveWEyOVpRWkdLcE53TkMybEtsSDNVVWhpVzhETTkzWEgzYjB3a05BZXk1S09MbGcyRmhYdThQNUxiRGJvclV0X1BUWnBnRlgtclFNajFLNmxvY1puS2I0ejJrOVpFTDdCcGFFdlE?oc=5" target="_blank" rel="noopener">https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMHdSSlB5c2FveWEyOVpRWkdLcE53TkMybEtsSDNVVWhpVzhETTkzWEgzYjB3a05BZXk1S09MbGcyRmhYdThQNUxiRGJvclV0X1BUWnBnRlgtclFNajFLNmxvY1puS2I0ejJrOVpFTDdCcGFFdlE?oc=5</a></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uay1YeFVESlBZMkw2RnYyRnVIWlFQaGpLNUJ2UXdxaUwyMW9hT0dqSXd3SFpYell2cEdLUGV0emdjb04tVTBXTUZzemRzYkpIaVhnV2NmdFdVSU5m?oc=5" target="_blank" rel="noopener">https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uay1YeFVESlBZMkw2RnYyRnVIWlFQaGpLNUJ2UXdxaUwyMW9hT0dqSXd3SFpYell2cEdLUGV0emdjb04tVTBXTUZzemRzYkpIaVhnV2NmdFdVSU5m?oc=5</a></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMUtpc19uLVhPMFV0SFBtSmNOeGRUQVRpNC1UbTN1aW9jNWg0c2g4YU51QlljZ0pUWnpYQ29KNjRDQUVDeWVmbFpSZ1MycU12blA2YWZLSFZiV3I2clhEalVoQXY1TUJCSnd6Vkl6WQ?oc=5" target="_blank" rel="noopener">https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMUtpc19uLVhPMFV0SFBtSmNOeGRUQVRpNC1UbTN1aW9jNWg0c2g4YU51QlljZ0pUWnpYQ29KNjRDQUVDeWVmbFpSZ1MycU12blA2YWZLSFZiV3I2clhEalVoQXY1TUJCSnd6Vkl6WQ?oc=5</a></li></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

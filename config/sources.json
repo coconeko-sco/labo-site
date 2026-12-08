@@ -1,0 +1,32 @@
+[
+  {
+    "theme": "南鳥島レアアース",
+    "lang": "ja",
+    "query": "南鳥島 レアアース"
+  },
+  {
+    "theme": "南鳥島レアアース",
+    "lang": "en",
+    "query": "Minamitorishima rare earth"
+  },
+  {
+    "theme": "核融合",
+    "lang": "ja",
+    "query": "核融合 発電"
+  },
+  {
+    "theme": "核融合",
+    "lang": "en",
+    "query": "nuclear fusion energy"
+  },
+  {
+    "theme": "全固体電池",
+    "lang": "ja",
+    "query": "全固体電池"
+  },
+  {
+    "theme": "全固体電池",
+    "lang": "en",
+    "query": "solid-state battery"
+  }
+]

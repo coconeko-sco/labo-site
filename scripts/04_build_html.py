@@ -1,0 +1,432 @@
+import html
+import json
+import re
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+VAULT_FILE = BASE_DIR / "data" / "vault_logs.json"
+ARTICLES_DIR = BASE_DIR / "data" / "articles"
+PUBLIC_DIR = BASE_DIR / "public"
+
+SITE_TITLE = "つながろ LABO"
+SITE_TITLE_EN = "TSUNAGARO LABO"
+SITE_URL = "https://labo.tsunagaro-portal.com"
+
+THEME_EN_MAP = {
+    "南鳥島レアアース": "Minamitorishima Rare Earths",
+    "核融合": "Nuclear Fusion",
+    "全固体電池": "Solid-State Batteries",
+}
+
+
+def theme_class(theme: str) -> str:
+    if "レアアース" in theme or "南鳥島" in theme:
+        return "theme-rare"
+    if "核融合" in theme:
+        return "theme-fusion"
+    if "電池" in theme:
+        return "theme-battery"
+    return "theme-default"
+
+
+def theme_label(theme: str, lang: str) -> str:
+    if lang == "en":
+        return THEME_EN_MAP.get(theme, theme)
+    return theme
+
+
+def md_to_html(md_text: str) -> str:
+    lines = md_text.splitlines()
+    out = []
+    in_list = False
+    for line in lines:
+        s = line.strip()
+        if not s:
+            if in_list:
+                out.append("</ul>")
+                in_list = False
+            continue
+        if s.startswith("### "):
+            if in_list:
+                out.append("</ul>")
+                in_list = False
+            out.append(f"<h3>{html.escape(s[4:])}</h3>")
+        elif s.startswith("## "):
+            if in_list:
+                out.append("</ul>")
+                in_list = False
+            out.append(f"<h2>{html.escape(s[3:])}</h2>")
+        elif s.startswith("# "):
+            if in_list:
+                out.append("</ul>")
+                in_list = False
+            out.append(f"<h1>{html.escape(s[2:])}</h1>")
+        elif s.startswith("- ") or s.startswith("* "):
+            if not in_list:
+                out.append("<ul>")
+                in_list = True
+            item = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", html.escape(s[2:]))
+            out.append(f"<li>{item}</li>")
+        else:
+            if in_list:
+                out.append("</ul>")
+                in_list = False
+            p = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", html.escape(s))
+            out.append(f"<p>{p}</p>")
+    if in_list:
+        out.append("</ul>")
+    return "\n".join(out)
+
+
+def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/en/") -> str:
+    site_name = SITE_TITLE_EN if lang == "en" else SITE_TITLE
+    home_href = "/en/" if lang == "en" else "/"
+    vault_href = "/en/vault/" if lang == "en" else "/vault/"
+    nav_home = "Analysis" if lang == "en" else "最新考察"
+    nav_vault = "Fact Vault" if lang == "en" else "網羅年表 (Fact Vault)"
+    lang_btn_label = "🌐 日本語" if lang == "en" else "🌐 EN"
+    footer_text = (
+        f"{SITE_TITLE_EN} — Independent Research Lab (Nuclear Fusion / Minamitorishima Rare Earths / Solid-State Batteries)"
+        if lang == "en"
+        else f"{SITE_TITLE} — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）"
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{html.escape(title)} | {site_name}</title>
+<style>
+  :root {{
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }}
+  body {{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }}
+  header {{ background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }}
+  .wrap {{ max-width:860px; margin:0 auto; padding:0 16px; }}
+  nav {{ display:flex; gap:16px; align-items:center; flex-wrap:wrap; }}
+  nav a {{ color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }}
+  nav a:hover {{ color:var(--accent); }}
+  .brand {{ font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }}
+  .lang-switch {{ background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }}
+  .lang-switch:hover {{ background:var(--accent); color:#020617 !important; text-decoration:none !important; }}
+  main {{ padding:28px 0 60px; }}
+
+  .card {{ background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }}
+  .card.theme-rare {{ border-left-color:var(--c-rare); }}
+  .card.theme-fusion {{ border-left-color:var(--c-fusion); }}
+  .card.theme-battery {{ border-left-color:var(--c-battery); }}
+
+  .meta {{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }}
+  .date-badge {{ color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }}
+  .tag {{ display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }}
+  .theme-rare .tag {{ background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }}
+  .theme-fusion .tag {{ background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }}
+  .theme-battery .tag {{ background:#34d39922; color:var(--c-battery); border-color:#34d39966; }}
+  .theme-default .tag {{ background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }}
+
+  .score-badge {{ padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }}
+  .score-badge.mid {{ color:#e2e8f0; border-color:#64748b; }}
+  .score-badge.high {{ color:#fde047; border-color:#eab30888; background:#eab3081a; }}
+
+  h1,h2,h3 {{ color:#f8fafc; line-height:1.4; }}
+  h1 {{ font-size:1.6rem; margin-top:8px; }}
+  h2 {{ font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }}
+  .card h2 {{ border-left:none; padding-left:0; margin-top:4px; }}
+  .card h3 {{ margin:6px 0 10px; font-size:1.15rem; }}
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 {{ color:var(--c-rare); }}
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 {{ color:var(--c-fusion); }}
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 {{ color:var(--c-battery); }}
+
+  a {{ color:var(--accent); text-decoration:none; }}
+  a:hover {{ text-decoration:underline; }}
+  audio {{ width:100%; margin:12px 0; }}
+  .memo {{ background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }}
+
+  .filter-bar {{ background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }}
+  .filter-row {{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }}
+  .filter-row:last-child {{ margin-bottom:0; }}
+  .filter-label {{ color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }}
+  .filter-bar button {{ background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }}
+  .filter-bar button.active {{ background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }}
+  .filter-bar button.btn-rare.active {{ background:var(--c-rare); border-color:var(--c-rare); }}
+  .filter-bar button.btn-fusion.active {{ background:var(--c-fusion); border-color:var(--c-fusion); }}
+  .filter-bar button.btn-battery.active {{ background:var(--c-battery); border-color:var(--c-battery); }}
+  .filter-bar button.btn-score.active {{ background:#facc15; border-color:#facc15; color:#020617; }}
+  .count-info {{ margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }}
+
+  footer {{ border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="{home_href}">{site_name}</a>
+      <a href="{home_href}">{nav_home}</a>
+      <a href="{vault_href}">{nav_vault}</a>
+      <a href="/podcast.xml">Podcast RSS</a>
+      <a class="lang-switch" href="{switch_url}">{lang_btn_label}</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{content}
+</main>
+<footer>
+  <div class="wrap">
+    {footer_text}
+  </div>
+</footer>
+</body>
+</html>"""
+
+
+def build_vault_page(vault_logs: list, lang: str):
+    is_en = (lang == "en")
+    out_dir = (PUBLIC_DIR / "en" / "vault") if is_en else (PUBLIC_DIR / "vault")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    switch_url = "/vault/" if is_en else "/en/vault/"
+
+    vault_items_html = ""
+    for v in vault_logs:
+        tcls = theme_class(v.get("theme", ""))
+        score = int(v.get("score", 0))
+        score_cls = "score-badge high" if score >= 8 else ("score-badge mid" if score >= 5 else "score-badge")
+
+        title = (v.get("title_en") or v.get("title", "")) if is_en else v.get("title", "")
+        summary = (v.get("summary_en") or v.get("summary", "")) if is_en else v.get("summary", "")
+        memo = (v.get("labo_memo_en") or v.get("labo_memo", "")) if is_en else v.get("labo_memo", "")
+        t_label = theme_label(v.get("theme", ""), lang)
+        score_txt = f"Impact {score}/10" if is_en else f"重要度 {score}/10"
+        memo_prefix = "💡 Labo Note: " if is_en else "💡 ラボの一言："
+
+        if v.get("article_slug"):
+            art_href = f"/en/articles/{v['article_slug']}/" if is_en else f"/articles/{v['article_slug']}/"
+            art_label = "🎧 Deep-Dive Analysis" if is_en else "🎧 深掘り考察＆音声へ"
+            art_link = f' ／ <a href="{art_href}">{art_label}</a>'
+        else:
+            art_link = ""
+
+        if v.get("url"):
+            src_label = "🔗 Source" if is_en else "🔗 元記事リンク"
+            url_link = f'<a href="{html.escape(v["url"])}" target="_blank" rel="noopener">{src_label}</a>'
+        else:
+            base_label = "📌 Base Timeline Data" if is_en else "📌 ベース年表データ"
+            url_link = f'<span style="color:#64748b;">{base_label}</span>'
+
+        vault_items_html += f"""
+<div class="card vault-item {tcls}" data-theme="{html.escape(v['theme'])}" data-score="{score}">
+  <div class="meta">
+    <span class="date-badge">{html.escape(v['date'])}</span>
+    <span class="tag">{html.escape(t_label)}</span>
+    <span class="{score_cls}">{score_txt}</span>
+  </div>
+  <h3>{html.escape(title)}</h3>
+  <p>{html.escape(summary)}</p>
+  <div class="memo">{memo_prefix}{html.escape(memo)}</div>
+  <div class="meta">{url_link}{art_link}</div>
+</div>
+"""
+
+    total_cnt = len(vault_logs)
+    if is_en:
+        h1_txt = "Fact Vault (Complete Timeline)"
+        desc_txt = "Comprehensive chronological log of all developments, from minor updates to major turning points."
+        lbl_theme, lbl_score = "Theme", "Impact"
+        b_all, b_rare, b_fusion, b_bat = "All", "Rare Earths", "Nuclear Fusion", "Solid-State"
+        s_all, s_mid, s_high = "Show All", "★5+ (Notable)", "★8+ (Major)"
+        cnt_fmt_init = f"Showing: {total_cnt} / {total_cnt}"
+        cnt_fmt_js = "Showing: ${shown} / ${items.length}"
+        page_title = "Fact Vault"
+    else:
+        h1_txt = "網羅年表（Fact Vault）"
+        desc_txt = "重要度の低い細かい動きも含め、新しい出来事が一番上に積み上がっていく完全網羅ログ。"
+        lbl_theme, lbl_score = "テーマ", "重要度"
+        b_all, b_rare, b_fusion, b_bat = "すべて", "南鳥島レアアース", "核融合", "全固体電池"
+        s_all, s_mid, s_high = "全件表示", "★5以上（注目）", "★8以上（重要）"
+        cnt_fmt_init = f"表示中: {total_cnt} / {total_cnt} 件"
+        cnt_fmt_js = "表示中: ${shown} / ${items.length} 件"
+        page_title = "網羅年表 (Fact Vault)"
+
+    vault_content = f"""
+<h1>{h1_txt}</h1>
+<p class="meta">{desc_txt}</p>
+<div class="filter-bar">
+  <div class="filter-row">
+    <span class="filter-label">{lbl_theme}</span>
+    <button class="active" data-group="theme" onclick="setTheme('ALL', this)">{b_all}</button>
+    <button class="btn-rare" data-group="theme" onclick="setTheme('南鳥島レアアース', this)">{b_rare}</button>
+    <button class="btn-fusion" data-group="theme" onclick="setTheme('核融合', this)">{b_fusion}</button>
+    <button class="btn-battery" data-group="theme" onclick="setTheme('全固体電池', this)">{b_bat}</button>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label">{lbl_score}</span>
+    <button class="btn-score active" data-group="score" onclick="setMinScore(0, this)">{s_all}</button>
+    <button class="btn-score" data-group="score" onclick="setMinScore(5, this)">{s_mid}</button>
+    <button class="btn-score" data-group="score" onclick="setMinScore(8, this)">{s_high}</button>
+    <span class="count-info" id="vault-count">{cnt_fmt_init}</span>
+  </div>
+</div>
+{vault_items_html}
+<script>
+let curTheme = 'ALL';
+let curMinScore = 0;
+
+function applyFilters() {{
+  const items = document.querySelectorAll('.vault-item');
+  let shown = 0;
+  items.forEach(el => {{
+    const okTheme = (curTheme === 'ALL' || el.dataset.theme === curTheme);
+    const okScore = (parseInt(el.dataset.score || '0', 10) >= curMinScore);
+    const show = okTheme && okScore;
+    el.style.display = show ? 'block' : 'none';
+    if (show) shown++;
+  }});
+  document.getElementById('vault-count').textContent = `{cnt_fmt_js}`;
+}}
+
+function setTheme(theme, btn) {{
+  curTheme = theme;
+  document.querySelectorAll('[data-group="theme"]').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}}
+
+function setMinScore(score, btn) {{
+  curMinScore = score;
+  document.querySelectorAll('[data-group="score"]').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}}
+</script>
+"""
+    (out_dir / "index.html").write_text(base_layout(page_title, vault_content, lang, switch_url), encoding="utf-8")
+
+
+def main():
+    vault_logs = json.loads(VAULT_FILE.read_text(encoding="utf-8")) if VAULT_FILE.exists() and VAULT_FILE.stat().st_size > 0 else []
+    articles = []
+    for p in sorted(ARTICLES_DIR.glob("*.json"), reverse=True):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        d["file_stem"] = p.stem
+        articles.append(d)
+
+    # 1. 個別記事ページ（日本語・英語）
+    for art in articles:
+        stem = art["file_stem"]
+        tcls = theme_class(art.get("theme", ""))
+        mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if art.get("mp3_file") else ""
+        sources_html = "".join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(u)}</a></li>' for u in art.get("source_urls", []))
+
+        ja_dir = PUBLIC_DIR / "articles" / stem
+        ja_dir.mkdir(parents=True, exist_ok=True)
+        ja_content = f"""
+<div class="card {tcls}">
+  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span></div>
+  <h1>{html.escape(art['title_ja'])}</h1>
+  {mp3_html}
+  {md_to_html(art['body_ja'])}
+  <h2>一次ソース</h2>
+  <ul>{sources_html}</ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+"""
+        (ja_dir / "index.html").write_text(
+            base_layout(art["title_ja"], ja_content, "ja", f"/en/articles/{stem}/"), encoding="utf-8"
+        )
+
+        en_dir = PUBLIC_DIR / "en" / "articles" / stem
+        en_dir.mkdir(parents=True, exist_ok=True)
+        en_content = f"""
+<div class="card {tcls}">
+  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(theme_label(art['theme'], 'en'))}</span></div>
+  <h1>{html.escape(art['title_en'])}</h1>
+  {md_to_html(art['body_en'])}
+  <h2>Primary Sources</h2>
+  <ul>{sources_html}</ul>
+</div>
+<p><a href="/en/">← Back to Top</a></p>
+"""
+        (en_dir / "index.html").write_text(
+            base_layout(art["title_en"], en_content, "en", f"/articles/{stem}/"), encoding="utf-8"
+        )
+
+    # 2. トップページ（日本語 / 英語）
+    cards_ja, cards_en = "", ""
+    for art in articles:
+        stem = art["file_stem"]
+        tcls = theme_class(art.get("theme", ""))
+        mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if art.get("mp3_file") else ""
+        cards_ja += f"""
+<div class="card {tcls}">
+  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span></div>
+  <h2><a href="/articles/{stem}/">{html.escape(art['title_ja'])}</a></h2>
+  {mp3_html}
+  <p><a href="/articles/{stem}/">記事を読む →</a></p>
+</div>
+"""
+        cards_en += f"""
+<div class="card {tcls}">
+  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(theme_label(art['theme'], 'en'))}</span></div>
+  <h2><a href="/en/articles/{stem}/">{html.escape(art['title_en'])}</a></h2>
+  <p><a href="/en/articles/{stem}/">Read Analysis →</a></p>
+</div>
+"""
+
+    if not cards_ja:
+        cards_ja = '<div class="card"><p>まだ記事がありません。</p></div>'
+        cards_en = '<div class="card"><p>No articles yet.</p></div>'
+
+    top_ja = f"""
+<h1>最新の深掘り考察＆ラジオ</h1>
+<p class="meta">ニュースの「なんで？」を構造から読み解く、核融合・南鳥島レアアース・全固体電池のリサーチログ。</p>
+{cards_ja}
+"""
+    (PUBLIC_DIR / "index.html").write_text(base_layout("トップ", top_ja, "ja", "/en/"), encoding="utf-8")
+
+    en_root = PUBLIC_DIR / "en"
+    en_root.mkdir(parents=True, exist_ok=True)
+    top_en = f"""
+<h1>Latest Deep-Dive Analysis</h1>
+<p class="meta">Structural analysis of Nuclear Fusion, Minamitorishima Rare Earths, and Solid-State Batteries.</p>
+{cards_en}
+"""
+    (en_root / "index.html").write_text(base_layout("Top", top_en, "en", "/"), encoding="utf-8")
+
+    # 3. 網羅ページ（日本語 / 英語）
+    build_vault_page(vault_logs, "ja")
+    build_vault_page(vault_logs, "en")
+
+    # 4. Podcast用RSS（podcast.xml）
+    rss_items = ""
+    for art in articles:
+        if not art.get("mp3_file"):
+            continue
+        mp3_url = f"{SITE_URL}{art['mp3_file']}"
+        rss_items += f"""    <item>
+      <title>{html.escape(art['title_ja'])}</title>
+      <link>{SITE_URL}/articles/{art['file_stem']}/</link>
+      <enclosure url="{mp3_url}" type="audio/mpeg" />
+      <guid>{SITE_URL}/articles/{art['file_stem']}/</guid>
+    </item>\n"""
+
+    podcast_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>{SITE_TITLE} ラジオ</title>
+    <link>{SITE_URL}</link>
+    <description>核融合・南鳥島レアアース・全固体電池の構造分析ラジオ</description>
+    <language>ja</language>
+{rss_items}  </channel>
+</rss>
+"""
+    (PUBLIC_DIR / "podcast.xml").write_text(podcast_xml, encoding="utf-8")
+    print(f"HTMLビルド完了（日英対応）！ 記事: {len(articles)}件 / 網羅ログ: {len(vault_logs)}件")
+
+
+if __name__ == "__main__":
+    main()

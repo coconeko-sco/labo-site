@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>南鳥島レアアースに3000億円：日本が踏み込む「降りられないデスゲーム」の正体 | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a href="/podcast.xml">Podcast RSS</a>
+      <a class="lang-switch" href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-rare">
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span></div>
+  <h1>南鳥島レアアースに3000億円：日本が踏み込む「降りられないデスゲーム」の正体</h1>
+  <audio controls src="/audio/2026-12-08-minamitorishima-rare-earth-3000oku-investment.mp3"></audio>
+  <h2>事実の整理：国家総動員フェーズへの突入</h2>
+<p>日本政府は、南鳥島周辺の海底に眠るレアアース開発を加速させるため、5年間で約3,000億円の国家投資を行う方針を固めた。水深5,700mからの引き揚げに成功した実証実験の段階から、一気に「社会実装フェーズ」へと格上げされる。これは単なる民間ビジネスの損益分岐点を完全に度外視した、国家の安全保障の掛け捨て保険である。</p>
+<h2>なぜこうなっている？（裏構造）：中国の「お金の暴力」と経済ナチス化の罠</h2>
+<p>中国はレアアースの精錬シェアを圧倒的に握り、禁輸措置を政治的武器として使う「経済ナチス化」を繰り返してきた。日本が素材を止めれば中国は作れないという幻想はすでに崩れ、中国のダンピングと圧倒的な精錬キャパシティの前に、西側諸国は「茹でガエル状態」に追い込まれていた。</p>
+<p>しかし、2026年10月の高市・トランプ日米首脳会談を契機に、米国の防衛予算と戦略物資ファンドが直結。お役所ブレーキは強制解除され、日本は「中国に頼らない別ラインの完全デカップリング」という降りられないデスゲームの最前線に立たされた。</p>
+<h2>こうなったらどうなる？（成功シナリオ）：世界の「精錬ハブ」と北部九州の要塞化</h2>
+<p>南鳥島周辺には、レアアース泥だけでなく全固体電池に必須のコバルトやニッケル、さらに換金性の高い金・銀・銅がごちゃ混ぜで眠っている。精錬過程で得られる金・銀・銅が強力な経済的クッションとなり、赤字リスクを相殺する。</p>
+<p>真の狙いは、日本が世界中の「脱中国原料」を集めて高純度精錬する「世界のセカンド・オピニオン（精錬ハブ）」になることだ。福岡北部・宗像周辺の陸揚げから大牟田の先端精錬、そして熊本のTSMCへと繋がる九州ラインが完成し、経済・インフラの完全デカップリング要塞が構築される。</p>
+<h2>ならなかったら？（代替・リスク）：外資への買収と「5年間のボーナスタイム」の限界</h2>
+<p>精錬ハブとしての優位性は、インドネシアなどの資源国が自前精錬能力を持つまでの「5〜10年の期間限定ボーナスタイム」にすぎない。また、米国の政権交代によるハシゴ外しや、お役所仕事による合意形成の遅さが致命傷になり、外資による日本の土地・インフラの買い叩きを招くリスクが残されている。</p>
+  <h2>一次ソース</h2>
+  <ul><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb00tVzMzQVNweEFlRWhfcnVpX0h2OG10T3daZ0x3VHRwYTZwdUZBempZbE9DcmctLWlvQXVCNEZQbTJ4YldKRk5wd3A5UnJOdFpwa2pVNmZRdDB2VVhQdmR4TFpkbXRGVzlqWGRZeW5hbGM1UThWSGlnM0JDS3M?oc=5" target="_blank" rel="noopener">https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb00tVzMzQVNweEFlRWhfcnVpX0h2OG10T3daZ0x3VHRwYTZwdUZBempZbE9DcmctLWlvQXVCNEZQbTJ4YldKRk5wd3A5UnJOdFpwa2pVNmZRdDB2VVhQdmR4TFpkbXRGVzlqWGRZeW5hbGM1UThWSGlnM0JDS3M?oc=5</a></li></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

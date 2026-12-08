@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>つながろ LABO ラジオ</title>
+    <link>https://labo.tsunagaro-portal.com</link>
+    <description>核融合・南鳥島レアアース・全固体電池の構造分析ラジオ</description>
+    <language>ja</language>
+    <item>
+      <title>「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地</title>
+      <link>https://labo.tsunagaro-portal.com/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/</link>
+      <enclosure url="https://labo.tsunagaro-portal.com/audio/2026-12-08-solid-state-battery-geopolitical-race-202612.mp3" type="audio/mpeg" />
+      <guid>https://labo.tsunagaro-portal.com/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/</guid>
+    </item>
+    <item>
+      <title>南鳥島レアアースに3000億円：日本が踏み込む「降りられないデスゲーム」の正体</title>
+      <link>https://labo.tsunagaro-portal.com/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/</link>
+      <enclosure url="https://labo.tsunagaro-portal.com/audio/2026-12-08-minamitorishima-rare-earth-3000oku-investment.mp3" type="audio/mpeg" />
+      <guid>https://labo.tsunagaro-portal.com/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/</guid>
+    </item>
+    <item>
+      <title>日本が3000億円で仕掛ける「南鳥島レアアース」逆転の要塞化：中国のダンピングを叩き折る国家総動員</title>
+      <link>https://labo.tsunagaro-portal.com/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/</link>
+      <enclosure url="https://labo.tsunagaro-portal.com/audio/2026-12-08-minamitorishima-rare-earth-3000oku-202612.mp3" type="audio/mpeg" />
+      <guid>https://labo.tsunagaro-portal.com/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/</guid>
+    </item>
+    <item>
+      <title>総事業費1兆円と欧州の着工ラッシュ：核融合という「降りられないデスゲーム」の現在地</title>
+      <link>https://labo.tsunagaro-portal.com/articles/2026-12-08-fusion-global-race-1-trillion-yen/</link>
+      <enclosure url="https://labo.tsunagaro-portal.com/audio/2026-12-08-fusion-global-race-1-trillion-yen.mp3" type="audio/mpeg" />
+      <guid>https://labo.tsunagaro-portal.com/articles/2026-12-08-fusion-global-race-1-trillion-yen/</guid>
+    </item>
+    <item>
+      <title>1兆円規模「FAST Alliance」始動と青森ベリリウム連合：日本が狙う「下請けの王様」と二正面作戦の勝算</title>
+      <link>https://labo.tsunagaro-portal.com/articles/2026-12-08-fast-alliance-beryllium-202612/</link>
+      <enclosure url="https://labo.tsunagaro-portal.com/audio/2026-12-08-fast-alliance-beryllium-202612.mp3" type="audio/mpeg" />
+      <guid>https://labo.tsunagaro-portal.com/articles/2026-12-08-fast-alliance-beryllium-202612/</guid>
+    </item>
+  </channel>
+</rss>

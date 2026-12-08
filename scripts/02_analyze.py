@@ -1,0 +1,269 @@
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+ENV_FILE = BASE_DIR / ".env"
+MASTER_OS_FILE = BASE_DIR / "config" / "master_os.md"
+RAW_NEWS_FILE = BASE_DIR / "data" / "raw_news.json"
+VAULT_FILE = BASE_DIR / "data" / "vault_logs.json"
+ARTICLES_DIR = BASE_DIR / "data" / "articles"
+
+MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-flash-lite-preview",
+]
+
+BATCH_SIZE = 15  # 1回のAPI呼び出しで処理する件数
+
+
+def load_api_key() -> str:
+    if os.environ.get("GEMINI_API_KEY"):
+        return os.environ["GEMINI_API_KEY"]
+    if ENV_FILE.exists():
+        for line in ENV_FILE.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line.startswith("GEMINI_API_KEY="):
+                return line.split("=", 1)[1].strip().strip('"').strip("'")
+    raise RuntimeError("GEMINI_API_KEY が見つかりません。.env に設定してください。")
+
+
+def parse_pub_date(pub_date: str) -> str:
+    try:
+        return parsedate_to_datetime(pub_date).strftime("%Y-%m-%d")
+    except Exception:
+        return datetime.now().strftime("%Y-%m-%d")
+
+
+def call_gemini_json(api_key: str, prompt: str):
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "temperature": 0.3,
+        },
+    }
+    data_bytes = json.dumps(payload).encode("utf-8")
+
+    for round_num in range(1, 3):
+        for model in MODELS:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            print(f"  -> モデル試行中 ({round_num}周目): {model}")
+            req = urllib.request.Request(
+                url, data=data_bytes, headers={"Content-Type": "application/json"}, method="POST"
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=90) as res:
+                    data = json.loads(res.read().decode("utf-8"))
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text)
+            except urllib.error.HTTPError as e:
+                print(f"     HTTP {e.code} ({model}) - 5秒待機...")
+                time.sleep(5)
+                continue
+        if round_num == 1:
+            print("  全モデル混雑中。10秒待ってからもう1周試します...")
+            time.sleep(10)
+
+    raise RuntimeError("全モデルで失敗しました。少し時間を置いて再実行してください。")
+
+
+def load_vault() -> list:
+    if not VAULT_FILE.exists() or VAULT_FILE.stat().st_size == 0:
+        return []
+    return json.loads(VAULT_FILE.read_text(encoding="utf-8"))
+
+
+def save_vault(items: list):
+    items.sort(key=lambda x: x.get("date", "0000-00-00"), reverse=True)
+    VAULT_FILE.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def main():
+    api_key = load_api_key()
+    master_os = MASTER_OS_FILE.read_text(encoding="utf-8")
+    raw_news = json.loads(RAW_NEWS_FILE.read_text(encoding="utf-8"))["items"]
+    vault_logs = load_vault()
+
+    # URL重複のみ除外（拾った新規ニュースは1件も漏らさず全件載せる）
+    existing_urls = {item.get("url") for item in vault_logs if item.get("url")}
+    candidates = [n for n in raw_news if n.get("link") and n["link"] not in existing_urls]
+
+    if not candidates:
+        print("新規ニュースはありませんでした。")
+        return
+
+    print(f"新規候補 {len(candidates)} 件を {BATCH_SIZE} 件ずつ【強制全件収録】で処理します...")
+
+    total_added = 0
+    for i in range(0, len(candidates), BATCH_SIZE):
+        batch = candidates[i : i + BATCH_SIZE]
+        indexed_batch = [
+            {
+                "idx": idx,
+                "theme": n["theme"],
+                "title": n["title"],
+                "pub_date": n["pub_date"],
+                "source": n.get("source", ""),
+            }
+            for idx, n in enumerate(batch)
+        ]
+        print(f"\n[バッチ {i // BATCH_SIZE + 1}] {len(batch)} 件を採点中...")
+
+        filter_prompt = f"""
+あなたは「labo」の専属リサーチャーです。渡されたニュース全件（idx 0〜{len(batch)-1}）を**1件も漏らさず**採点・日本語化してください。
+
+【MASTER OS（参考）】
+{master_os[:3500]}
+
+【厳守ルール】
+- 重要度が低くても（1〜2点でも）絶対に省略せず、渡されたすべての idx を出力する。
+- score は 1〜10点（株価の単発動き・宣伝・薄い記事は1〜2点、小規模な続報は3〜5点、大きな進展は6〜7点、国家予算級・歴史的転換点は8〜10点）。
+- title_ja・summary（2行以内）・labo_memo（1行ツッコミ）は**必ず日本語**にする（英語見出しのそのままコピー厳禁）。
+
+【対象ニュース一覧】
+{json.dumps(indexed_batch, ensure_ascii=False)}
+
+【出力JSONスキーマ】
+{{
+  "items": [
+    {{
+      "idx": 0,
+      "score": 2,
+      "title_ja": "日本語の見出し",
+      "summary": "事実の要約（2行以内）",
+      "labo_memo": "ラボの一言メモ（1行）"
+    }}
+  ]
+}}
+"""
+        result = call_gemini_json(api_key, filter_prompt)
+        raw_items = result if isinstance(result, list) else result.get("items", [])
+
+        # idx -> Geminiの採点結果 のマップを作成
+        scored_map = {}
+        for item in raw_items:
+            if isinstance(item, dict) and "idx" in item:
+                try:
+                    scored_map[int(item["idx"])] = item
+                except (ValueError, TypeError):
+                    pass
+
+        batch_added = 0
+        for idx, orig in enumerate(batch):
+            url = orig["link"]
+            if url in existing_urls:
+                continue
+
+            g = scored_map.get(idx, {})
+            score = int(g.get("score") or 1)
+            title_ja = str(g.get("title_ja") or orig["title"]).strip()
+            summary = str(g.get("summary") or "（自動収録：詳細は元記事を参照）").strip()
+            labo_memo = str(g.get("labo_memo") or "（記録用ログ）").strip()
+
+            entry = {
+                "date": parse_pub_date(orig.get("pub_date", "")),
+                "theme": orig["theme"],
+                "score": score,
+                "title": title_ja,
+                "summary": summary,
+                "labo_memo": labo_memo,
+                "url": url,
+                # 1〜2点は年表には必ず載せるが、深掘り記事の発動対象外(analyzed=True)にする
+                "analyzed": True if score <= 2 else False,
+            }
+            vault_logs.append(entry)
+            existing_urls.add(url)
+            batch_added += 1
+            total_added += 1
+            print(f"  + [{score}点] {entry['date']} ({entry['theme']}) {title_ja}")
+
+        save_vault(vault_logs)
+        print(f"  -> バッチ保存完了（+{batch_added}件 / 網羅合計 {len(vault_logs)}件）")
+        time.sleep(2)
+
+    print(f"\n全バッチ完了！新規 {total_added} 件を漏れなく網羅年表に追加しました（総数 {len(vault_logs)} 件）。")
+
+    # --- STEP 2: 発動条件チェック（3点以上の未消化ニュースのみ対象） ---
+    pending = [x for x in vault_logs if not x.get("analyzed", False) and int(x.get("score", 0)) >= 3]
+    if not pending:
+        print("深掘り対象の未消化ニュース（3点以上）はありません。")
+        return
+
+    by_theme = {}
+    for x in pending:
+        by_theme.setdefault(x["theme"], []).append(x)
+
+    best_theme, best_items = max(
+        by_theme.items(),
+        key=lambda kv: (max(int(i["score"]) for i in kv[1]), sum(int(i["score"]) for i in kv[1])),
+    )
+    max_score = max(int(x["score"]) for x in best_items)
+    total_score = sum(int(x["score"]) for x in best_items)
+    print(f"\n最注目テーマ: [{best_theme}] 合計 {total_score}点（最高単発 {max_score}点）")
+
+    if max_score < 8 and total_score < 15:
+        print("発動条件（単発8点以上 または 合計15点以上）に未達のため、深掘り記事生成はスキップします。")
+        return
+
+    print(f"発動条件クリア！[{best_theme}] の深掘り記事と運転用ラジオ台本を生成中...")
+    top_items = sorted(best_items, key=lambda x: int(x["score"]), reverse=True)[:5]
+
+    article_prompt = f"""
+あなたは「labo」の編集長です。以下のMASTER OS（特に最上部の最新タイムライン上書きパッチと文体ルール）を厳守し、[{best_theme}] の未消化ニュースを繋げて「ナーゼナーゼ深掘り記事」と「運転中の聞き流し用ラジオ台本」を作成してください。
+
+【MASTER OS】
+{master_os}
+
+【今回扱うニュース】
+{json.dumps(top_items, ensure_ascii=False)}
+
+【構成ルール】
+- 記事は「事実の整理 → なぜこうなっている？（裏構造） → こうなったらどうなる？（成功シナリオ） → ならなかったら？（代替・リスク）」の順で展開する。
+- 日本語記事は1,200〜1,500字程度（noteへそのまま転用できる自然な文体）。
+- 音声台本（audio_script_ja）は、車の運転中に耳だけで聴いて面白い1人語りラジオ調（約2〜3分、マークダウン記号やURLは一切入れず、話し言葉にする）。
+- X（Twitter）用の3行要約ポストも作る。
+
+【出力JSONスキーマ】
+{{
+  "slug": "英数字とハイフンの短いスラッグ（例: battery-solid-state-update）",
+  "theme": "{best_theme}",
+  "title_ja": "日本語タイトル",
+  "title_en": "English Title",
+  "body_ja": "日本語記事本文（Markdown）",
+  "body_en": "English article body (Markdown)",
+  "audio_script_ja": "音声読み上げ用の話し言葉台本（記号なし）",
+  "x_post_ja": "X投稿用テキスト（120字以内、パワーワード＋要約）"
+}}
+"""
+    article = call_gemini_json(api_key, article_prompt)
+    today = datetime.now().strftime("%Y-%m-%d")
+    slug = re.sub(r"[^a-zA-Z0-9\-]", "", article.get("slug", "update")) or "update"
+    article["date"] = today
+    article["source_urls"] = [x["url"] for x in top_items if x.get("url")]
+
+    out_path = ARTICLES_DIR / f"{today}-{slug}.json"
+    out_path.write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    used_urls = {x.get("url") for x in best_items}
+    for x in vault_logs:
+        if not x.get("analyzed", False) and x.get("url") in used_urls:
+            x["analyzed"] = True
+            x["article_slug"] = f"{today}-{slug}"
+    save_vault(vault_logs)
+
+    print(f"\n記事生成完了！保存先: {out_path}")
+    print(f"タイトル: {article['title_ja']}")
+    print(f"X用ポスト:\n{article['x_post_ja']}")
+
+
+if __name__ == "__main__":
+    main()
