@@ -160,6 +160,14 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
 
   footer {{ border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
 </head>
 <body>
 <header>
@@ -424,6 +432,31 @@ def main():
 </rss>
 """
     (PUBLIC_DIR / "podcast.xml").write_text(podcast_xml, encoding="utf-8")
+
+    # 5. sitemap.xml & robots.txt
+    urls = [
+        f"{SITE_URL}/",
+        f"{SITE_URL}/vault/",
+        f"{SITE_URL}/en/",
+        f"{SITE_URL}/en/vault/",
+    ]
+    for art in articles:
+        urls.append(f"{SITE_URL}/articles/{art['file_stem']}/")
+        urls.append(f"{SITE_URL}/en/articles/{art['file_stem']}/")
+
+    sitemap_items = "\n".join(f"  <url><loc>{u}</loc></url>" for u in urls)
+    sitemap_xml = f'''<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{sitemap_items}
+</urlset>
+'''
+    (PUBLIC_DIR / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+
+    robots_txt = f'''User-agent: *
+Allow: /
+Sitemap: {SITE_URL}/sitemap.xml
+'''
+    (PUBLIC_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8")
     print(f"HTMLビルド完了（日英対応）！ 記事: {len(articles)}件 / 網羅ログ: {len(vault_logs)}件")
 
 
