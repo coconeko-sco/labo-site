@@ -1,3 +1,4 @@
+from urllib.parse import urlparse
 import html
 import json
 import re
@@ -158,6 +159,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   .filter-bar button.btn-score.active {{ background:#facc15; border-color:#facc15; color:#020617; }}
   .count-info {{ margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }}
 
+  a {{ overflow-wrap: anywhere; word-break: break-word; }}
   footer {{ border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }}
 </style>
 <!-- Google tag (gtag.js) -->
@@ -168,6 +170,9 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   gtag('js', new Date());
   gtag('config', 'G-6LHJQFWKTQ');
 </script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "333dd88ea4ac44de832274ceb5fe3767"}}'></script>
+<!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 <header>
@@ -327,7 +332,10 @@ def main():
         stem = art["file_stem"]
         tcls = theme_class(art.get("theme", ""))
         mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if art.get("mp3_file") else ""
-        sources_html = "".join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(u)}</a></li>' for u in art.get("source_urls", []))
+        sources_html = "".join(
+            f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener" title="{html.escape(u)}">一次ソース #{idx} ({html.escape(urlparse(u).netloc or u)})</a></li>'
+            for idx, u in enumerate(art.get("source_urls", []), 1)
+        )
 
         ja_dir = PUBLIC_DIR / "articles" / stem
         ja_dir.mkdir(parents=True, exist_ok=True)
