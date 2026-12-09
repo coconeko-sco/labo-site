@@ -291,7 +291,7 @@ def main():
   "body_ja": "日本語記事本文（Markdown）",
   "body_en": "English article body (Markdown)",
   "podcast_score": 8,
-  "audio_script_ja": "特選回（8点以上）のみ2000〜2500字の話し言葉ラジオ台本。7点以下は空文字",
+  "audio_script_ja": "特選回（8点以上）のみ2000〜2500字の話し言葉ラジオ台本（マークダウン記号禁止・句点「。」と改行は必須）。7点以下は空文字",
   "x_post_ja": "X投稿用テキスト（120字以内、パワーワード＋要約）"
 }}
 """

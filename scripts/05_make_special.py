@@ -190,7 +190,7 @@ def main():
   "title_en": "English Title",
   "body_ja": "日本語記事本文（Markdown）",
   "body_en": "English article body (Markdown)",
-  "audio_script_ja": "音声読み上げ用の話し言葉台本（記号なし）",
+  "audio_script_ja": "音声読み上げ用の話し言葉台本（マークダウン記号禁止・句点「。」と改行は必須）",
   "x_post_ja": "X投稿用テキスト（120字以内）"
 }}
 """
