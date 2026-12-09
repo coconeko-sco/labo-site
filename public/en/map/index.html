@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Map | TSUNAGARO LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }
+  .map-box { background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }
+  .map-box.fusion { border-top-color:var(--c-fusion); }
+  .map-box.rare { border-top-color:var(--c-rare); }
+  .map-box.battery { border-top-color:var(--c-battery); }
+  .map-box.cross { border-top-color:var(--c-cross); }
+  .map-step { font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .map-box h3 { margin:4px 0 8px; font-size:1.05rem; }
+  .map-box p { margin:0; font-size:0.9rem; color:#cbd5e1; }
+  .timeline-list { list-style:none; padding:0; margin:14px 0 24px; }
+  .timeline-list li { background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }
+  .pillar-list { list-style:none; padding:0; margin:10px 0 22px; }
+  .pillar-list li { padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/en/">TSUNAGARO LABO</a>
+      <a href="/en/">Analysis</a>
+      <a href="/en/map/">System Map</a>
+      <a href="/en/vault/">Fact Vault</a>
+      <a class="lang-switch" href="/map/">🌐 日本語</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-cross">
+  <h1>System Map: How Energy, Resources &amp; Batteries Connect</h1>
+  <p>Nuclear fusion, Minamitorishima rare earths, and all-solid-state batteries are not separate future technologies—they form a single national survival system designed for complete supply-chain decoupling.</p>
+  <div class="map-grid">
+    <div class="map-box fusion">
+      <div class="map-step">STEP 1: HEART (ENERGY)</div>
+      <h3>Nuclear Fusion</h3>
+      <p>Near-zero-cost baseload power unlocks energy-intensive refining, DAC carbon recycling, and autonomous factories.</p>
+    </div>
+    <div class="map-box rare">
+      <div class="map-step">STEP 2: BLOOD (MATERIALS)</div>
+      <h3>Minamitorishima &amp; Refining Hub</h3>
+      <p>Deep-sea rare earths + byproduct gold/silver/copper refined in Northern Kyushu (Munakata–Omuta), breaking China's refining monopoly.</p>
+    </div>
+    <div class="map-box battery">
+      <div class="map-step">STEP 3: MUSCLE (HARDWARE)</div>
+      <h3>All-Solid-State Batteries</h3>
+      <p>Eliminates weight, heat, and charging bottlenecks, allowing Edge AI, drones, and robots to run at full power.</p>
+    </div>
+    <div class="map-box cross">
+      <div class="map-step">RESULT: FORTRESS</div>
+      <h3>Decoupling &amp; Geopolitics</h3>
+      <p>Reshapes Taiwan deterrence, Kyushu's semiconductor-refining corridor, and post-AI industrial structures.</p>
+    </div>
+  </div>
+  <h2>Master Timeline (2026.12 Baseline)</h2>
+  <ul class="timeline-list">
+    <li><strong>~2035 (10 yrs):</strong> US AI-dedicated tokamaks &amp; Chinese brute-force reactors go online; Japan profits as the critical component supplier.</li>
+    <li><strong>~2040 (15 yrs):</strong> Japan launches commercial helical reactors (e.g., Helix KANATA) for 24/7 steady-state power &amp; refining infrastructure.</li>
+    <li><strong>~2045–2050 (20–25 yrs):</strong> Entry into snowball mass-production; gradual transition toward broader civilian &amp; industrial adoption.</li>
+  </ul>
+  <h2>Core Knowledge Base (Pillar Articles)</h2>
+  <ul class="pillar-list"><li><span class="tag">クロス分析</span><a href="/en/articles/2026-12-09-pillar-cross-three-themes-master-map/">Why the Three Major Technologies are One Story: The Interconnected System of Fusion, Minamitorishima Rare Earths, and Solid-State Batteries</a> <span class="audio-badge">🎧 Radio</span></li><li><span class="tag">クロス分析</span><a href="/en/articles/2026-12-09-pillar-cross-taiwan-deterrence-death-game/">The Reverse Hypothesis on Taiwan: How the Fusion-AI Death Game is Lowering Conflict Probability</a> <span class="audio-badge">🎧 Radio</span></li><li><span class="tag">クロス分析</span><a href="/en/articles/2026-12-09-pillar-cross-kyushu-decoupling-fortress/">Kyushu&#x27;s &#x27;Complete Decoupling Fortress&#x27; Strategy: Rewriting Infrastructure and Daily Life in Kumamoto, Omuta, and Munakata</a> <span class="audio-badge">🎧 Radio</span></li><li><span class="tag">クロス分析</span><a href="/en/articles/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution/">The Transformation of CO2 into Universal Lego Blocks: The Great Polarization of What We Can and Cannot Synthesize</a> <span class="audio-badge">🎧 Radio</span></li><li><span class="tag">クロス分析</span><a href="/en/articles/2026-12-09-pillar-cross-ai-employment-geopolitics-north-korea/">AI Employment Collapse, Deflation Traps, and the &#x27;Hidden Triggers&#x27; (North Korea &amp; Russia): Japan&#x27;s Survival Structure Over 10-40 Years</a> <span class="audio-badge">🎧 Radio</span></li><li><span class="tag">全固体電池</span><a href="/en/articles/2026-12-08-pillar-solid-state-toyota-idemitsu-vs-china/">Toyota-Idemitsu vs. Chinese Rivals (CATL/BYD): The 2027-2030 Showdown Through Patent Networks and Supply Chains</a></li><li><span class="tag">全固体電池</span><a href="/en/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/">Sulfide vs. Oxide: The Material War of Solid-State Batteries and the Reality of the Mass Production &#x27;Death Valley&#x27;</a></li><li><span class="tag">全固体電池</span><a href="/en/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/">How All-Solid-State Batteries Transform the World: Beyond EVs to Drones, AI Robots, and Infrastructure</a></li><li><span class="tag">南鳥島レアアース</span><a href="/en/articles/2026-12-08-pillar-rare-earth-self-sufficiency-impact/">The Shock of Rare Earth Self-Sufficiency: Rewriting EV, Semiconductor, and Defense Supply Chains</a></li><li><span class="tag">南鳥島レアアース</span><a href="/en/articles/2026-12-08-pillar-rare-earth-minamitorishima-6000m-mining/">Deep-Sea Mining at 6,000m: Engineering Hurdles and the Economic Viability of Minamitorishima Rare Earths</a></li><li><span class="tag">南鳥島レアアース</span><a href="/en/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/">The Reality of China&#x27;s Rare Earth Hegemony: The Refining and Separation Process and Japan&#x27;s Breakthrough</a></li><li><span class="tag">核融合</span><a href="/en/articles/2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser/">Tokamak vs Helical: Structural Analysis and Why Japan Bets on the Helical Approach</a></li><li><span class="tag">核融合</span><a href="/en/articles/2026-12-08-pillar-fusion-superconducting-coil-supply-chain/">The True Bottleneck of Fusion: Superconducting Coils, First-Wall Materials, and Japan’s Supply Chain Hegemony</a></li><li><span class="tag">核融合</span><a href="/en/articles/2026-12-08-pillar-fusion-ai-datacenter-power-timeline/">The AI Data Center Power Explosion and Fusion Timeline: Who Will Seize Energy Supremacy in the 2030s?</a></li></ul>
+</div>
+
+</main>
+<footer>
+  <div class="wrap">
+    TSUNAGARO LABO — Independent Research Lab (Nuclear Fusion / Minamitorishima Rare Earths / Solid-State Batteries)
+  </div>
+</footer>
+</body>
+</html>

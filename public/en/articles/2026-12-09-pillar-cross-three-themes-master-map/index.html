@@ -70,6 +70,19 @@
   .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
 
   a { overflow-wrap: anywhere; word-break: break-word; }
+  .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }
+  .map-box { background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }
+  .map-box.fusion { border-top-color:var(--c-fusion); }
+  .map-box.rare { border-top-color:var(--c-rare); }
+  .map-box.battery { border-top-color:var(--c-battery); }
+  .map-box.cross { border-top-color:var(--c-cross); }
+  .map-step { font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .map-box h3 { margin:4px 0 8px; font-size:1.05rem; }
+  .map-box p { margin:0; font-size:0.9rem; color:#cbd5e1; }
+  .timeline-list { list-style:none; padding:0; margin:14px 0 24px; }
+  .timeline-list li { background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }
+  .pillar-list { list-style:none; padding:0; margin:10px 0 22px; }
+  .pillar-list li { padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
   footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
 </style>
 <!-- Google tag (gtag.js) -->
@@ -90,6 +103,7 @@
     <nav>
       <a class="brand" href="/en/">TSUNAGARO LABO</a>
       <a href="/en/">Analysis</a>
+      <a href="/en/map/">System Map</a>
       <a href="/en/vault/">Fact Vault</a>
       <a class="lang-switch" href="/articles/2026-12-09-pillar-cross-three-themes-master-map/">🌐 日本語</a>
     </nav>

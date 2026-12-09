@@ -86,7 +86,9 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
     site_name = SITE_TITLE_EN if lang == "en" else SITE_TITLE
     home_href = "/en/" if lang == "en" else "/"
     vault_href = "/en/vault/" if lang == "en" else "/vault/"
+    map_href = "/en/map/" if lang == "en" else "/map/"
     nav_home = "Analysis" if lang == "en" else "最新考察"
+    nav_map = "System Map" if lang == "en" else "全体相関図"
     nav_vault = "Fact Vault" if lang == "en" else "網羅年表 (Fact Vault)"
     lang_btn_label = "🌐 日本語" if lang == "en" else "🌐 EN"
     footer_text = (
@@ -167,6 +169,19 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   .count-info {{ margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }}
 
   a {{ overflow-wrap: anywhere; word-break: break-word; }}
+  .map-grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }}
+  .map-box {{ background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }}
+  .map-box.fusion {{ border-top-color:var(--c-fusion); }}
+  .map-box.rare {{ border-top-color:var(--c-rare); }}
+  .map-box.battery {{ border-top-color:var(--c-battery); }}
+  .map-box.cross {{ border-top-color:var(--c-cross); }}
+  .map-step {{ font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }}
+  .map-box h3 {{ margin:4px 0 8px; font-size:1.05rem; }}
+  .map-box p {{ margin:0; font-size:0.9rem; color:#cbd5e1; }}
+  .timeline-list {{ list-style:none; padding:0; margin:14px 0 24px; }}
+  .timeline-list li {{ background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }}
+  .pillar-list {{ list-style:none; padding:0; margin:10px 0 22px; }}
+  .pillar-list li {{ padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }}
   footer {{ border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }}
 </style>
 <!-- Google tag (gtag.js) -->
@@ -187,6 +202,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
     <nav>
       <a class="brand" href="{home_href}">{site_name}</a>
       <a href="{home_href}">{nav_home}</a>
+      <a href="{map_href}">{nav_map}</a>
       <a href="{vault_href}">{nav_vault}</a>
       <a class="lang-switch" href="{switch_url}">{lang_btn_label}</a>
     </nav>
@@ -326,6 +342,99 @@ function setMinScore(score, btn) {{
     (out_dir / "index.html").write_text(base_layout(page_title, vault_content, lang, switch_url), encoding="utf-8")
 
 
+
+def build_map_page(articles: list, lang: str = "ja") -> str:
+    pillars = [a for a in articles if "pillar" in a.get("file_stem", "")]
+    base_art = "/en/articles" if lang == "en" else "/articles"
+
+    def render_pillar_links(items):
+        if not items:
+            return "<p class='meta'>準備中</p>" if lang == "ja" else "<p class='meta'>Coming soon</p>"
+        lis = []
+        for a in items:
+            title = html.escape(a["title_en"] if lang == "en" else a["title_ja"])
+            badge = ' <span class="audio-badge">🎧 Radio</span>' if (lang == "en" and a.get("mp3_file")) else (' <span class="audio-badge">🎧 特選ラジオ</span>' if a.get("mp3_file") else "")
+            lis.append(f'<li><span class="tag">{html.escape(a.get("theme", ""))}</span><a href="{base_art}/{a["file_stem"]}/">{title}</a>{badge}</li>')
+        return '<ul class="pillar-list">' + "".join(lis) + '</ul>'
+
+    if lang == "en":
+        content = f"""
+<div class="card theme-cross">
+  <h1>System Map: How Energy, Resources &amp; Batteries Connect</h1>
+  <p>Nuclear fusion, Minamitorishima rare earths, and all-solid-state batteries are not separate future technologies—they form a single national survival system designed for complete supply-chain decoupling.</p>
+  <div class="map-grid">
+    <div class="map-box fusion">
+      <div class="map-step">STEP 1: HEART (ENERGY)</div>
+      <h3>Nuclear Fusion</h3>
+      <p>Near-zero-cost baseload power unlocks energy-intensive refining, DAC carbon recycling, and autonomous factories.</p>
+    </div>
+    <div class="map-box rare">
+      <div class="map-step">STEP 2: BLOOD (MATERIALS)</div>
+      <h3>Minamitorishima &amp; Refining Hub</h3>
+      <p>Deep-sea rare earths + byproduct gold/silver/copper refined in Northern Kyushu (Munakata–Omuta), breaking China's refining monopoly.</p>
+    </div>
+    <div class="map-box battery">
+      <div class="map-step">STEP 3: MUSCLE (HARDWARE)</div>
+      <h3>All-Solid-State Batteries</h3>
+      <p>Eliminates weight, heat, and charging bottlenecks, allowing Edge AI, drones, and robots to run at full power.</p>
+    </div>
+    <div class="map-box cross">
+      <div class="map-step">RESULT: FORTRESS</div>
+      <h3>Decoupling &amp; Geopolitics</h3>
+      <p>Reshapes Taiwan deterrence, Kyushu's semiconductor-refining corridor, and post-AI industrial structures.</p>
+    </div>
+  </div>
+  <h2>Master Timeline (2026.12 Baseline)</h2>
+  <ul class="timeline-list">
+    <li><strong>~2035 (10 yrs):</strong> US AI-dedicated tokamaks &amp; Chinese brute-force reactors go online; Japan profits as the critical component supplier.</li>
+    <li><strong>~2040 (15 yrs):</strong> Japan launches commercial helical reactors (e.g., Helix KANATA) for 24/7 steady-state power &amp; refining infrastructure.</li>
+    <li><strong>~2045–2050 (20–25 yrs):</strong> Entry into snowball mass-production; gradual transition toward broader civilian &amp; industrial adoption.</li>
+  </ul>
+  <h2>Core Knowledge Base (Pillar Articles)</h2>
+  {render_pillar_links(pillars)}
+</div>
+"""
+        return base_layout("System Map", content, "en", "/map/")
+    else:
+        content = f"""
+<div class="card theme-cross">
+  <h1>全体相関図：エネルギー・資源・電池がつながる1つの構造</h1>
+  <p>核融合、南鳥島レアアース、全固体電池はバラバラの未来技術ではありません。地政学リスクと資源依存から脱却し、日本が自前で生き残るための「1つの巨大インフラ」として噛み合っています。</p>
+  <div class="map-grid">
+    <div class="map-box fusion">
+      <div class="map-step">STEP 1：心臓部（無限電力）</div>
+      <h3>核融合発電</h3>
+      <p>タダ同然の電力が手に入ることで、これまで電気代が高すぎて不可能だった精錬・CO2回収・完全自動工場が一気に現実化する。</p>
+    </div>
+    <div class="map-box rare">
+      <div class="map-step">STEP 2：血液（素材の完全自給）</div>
+      <h3>南鳥島レアアース＆精錬ハブ</h3>
+      <p>深海泥からレアアースと随伴金属（金・銀・銅・コバルト）を引き上げ、北部九州（宗像周辺〜大牟田）で精錬。中国の独占を無効化する。</p>
+    </div>
+    <div class="map-box battery">
+      <div class="map-step">STEP 3：筋肉（物理制約の破壊）</div>
+      <h3>全固体電池</h3>
+      <p>重さ・発熱・充電時間の壁を破壊し、エッジAI・ドローン・自律ロボットが本来のフルパワーで動き続ける時代を開く。</p>
+    </div>
+    <div class="map-box cross">
+      <div class="map-step">着地：日本の生存戦略</div>
+      <h3>九州要塞化＆地政学の転換</h3>
+      <p>熊本の半導体網と精錬ラインが合流。台湾有事の抑止力や、AI雇用崩壊・デフレ後の新しい社会構造へと直結する。</p>
+    </div>
+  </div>
+  <h2>最新タイムライン基準（2026年12月改定）</h2>
+  <ul class="timeline-list">
+    <li><strong>約10年後（2035年前後）：</strong>米国がAIデータセンター直結の消耗型トカマク炉を初稼働。中国も力技の巨大炉へ。日本は超伝導コイル・炉壁パーツ供給で外貨を稼ぐ。</li>
+    <li><strong>約15年後（2040年前後）：</strong>日本が24時間定常運転の本命「ヘリカル型（Helix KANATA等）」商用初号機を稼働。精錬・国家インフラ向けから段階投入。</li>
+    <li><strong>約20〜25年後（2045〜2050年頃）：</strong>スノーボール効果（自己複製的量産）の入り口。一般民間への本格普及はまだ過渡期。</li>
+  </ul>
+  <h2>基礎辞書（常設ピラー記事一覧）</h2>
+  {render_pillar_links(pillars)}
+</div>
+"""
+        return base_layout("全体相関図", content, "ja", "/en/map/")
+
+
 def main():
     vault_logs = json.loads(VAULT_FILE.read_text(encoding="utf-8")) if VAULT_FILE.exists() and VAULT_FILE.stat().st_size > 0 else []
     articles = []
@@ -454,11 +563,19 @@ def main():
     (PUBLIC_DIR / "podcast.xml").write_text(podcast_xml, encoding="utf-8")
 
     # 5. sitemap.xml & robots.txt
+    # 全体相関図（母艦ページ）の出力
+    (PUBLIC_DIR / "map").mkdir(parents=True, exist_ok=True)
+    (PUBLIC_DIR / "map" / "index.html").write_text(build_map_page(articles, "ja"), encoding="utf-8")
+    (PUBLIC_DIR / "en" / "map").mkdir(parents=True, exist_ok=True)
+    (PUBLIC_DIR / "en" / "map" / "index.html").write_text(build_map_page(articles, "en"), encoding="utf-8")
+
     urls = [
         f"{SITE_URL}/",
         f"{SITE_URL}/vault/",
         f"{SITE_URL}/en/",
         f"{SITE_URL}/en/vault/",
+        f"{SITE_URL}/map/",
+        f"{SITE_URL}/en/map/",
     ]
     for art in articles:
         urls.append(f"{SITE_URL}/articles/{art['file_stem']}/")
