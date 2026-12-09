@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日本政府が192億円投じる「ヘリカル型」の勝算：トカマクの泥沼から降りられない米中デスゲーム | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-04-nuclear-fusion-helix-kanata-2026/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-fusion">
+  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">核融合</span></div>
+  <h1>日本政府が192億円投じる「ヘリカル型」の勝算：トカマクの泥沼から降りられない米中デスゲーム</h1>
+  
+  <h2>1. 事実の整理：国策マネーの投入と2027年パイロット炉の衝撃</h2>
+<p>2026年後半、核融合開発を巡る日本の動きが一気に加速した。ヘリカル型核融合の商用化を目指すヘリカルフュージョンが日本政府から最大192億円の巨額支援を獲得。さらに国内57社が参画するAI設計の大型コンソーシアムが始動し、ベンチャーによる2027年のパイロット炉通電試験の予定が大手紙でも大々的に報じられた。ソフトバンクの孫正義氏が「15年以内に核融合がAIデータセンターの主力電源になる」と力説した通り、核融合はもはやSFの実験ではなく、AIの膨大な電力需要を支える国家防衛インフラへと急速に格上げされている。</p>
+<h2>2. 裏構造：「降りられないデスゲーム」と米中のトカマク型狂騒曲</h2>
+<p>なぜ今、これほど急ピッチで核融合に巨額マネーが注がれるのか。その背景には、AI進化の足かせとなっている「電力の物理的限界」と、米中が陥っている「降りられないデスゲーム」がある。</p>
+<p>米国はAI競争で中国に勝つため、3ヶ月から1年ごとに炉壁パーツを全交換する「消耗・使い捨て前提の突貫炉（トカマク型）」で無理やり発電させる実利主義に振り切っている。中国もサイズや安全性を度外視した力技の巨大炉で追随する。このレースに敗れれば、不良債権爆発と人口減少を抱える中国はソ型衰退（国家システムの焼き付き）を免れない。彼らにとって核融合の完成は、シーレーン封鎖の弱点を消し去り、14億人が国内完結型で生き残る「巨大な鎖国要塞」を完成させるための唯一の生存戦略なのだ。</p>
+<h2>3. 日本の選択：「部品のサプライヤー」から「ヘリカルの胴元」へ</h2>
+<p>しかし、米中のような消耗型のトカマク炉は、日本の厳しい安全基準や保守性、国民感情には到底合致しない。そこで日本が取っている戦略は極めて現実的かつ構造主義的だ。</p>
+<p>まずは米中のトカマク競争に対して超伝導コイルや炉壁パーツを売りまくって外貨を稼ぎ、保険をかける。その裏で、真の商業発電の本命とされる「24時間365日の連続定常運転」が可能なヘリカル型（Helix KANATA等）を、約15年後の2040年前後を見据えてじっくりと実証・商用化していく。PFNなどのAI企業も巻き込んだ設計高速化の仕組みは、日本が「下請けの王様」で終わらず、世界のエネルギー規格の胴元（プラットフォーマー）を狙うための二正面作戦にほかならない。</p>
+<h2>4. OSの予測とのズレ・死角：AI駆動による「タイムラインの前倒し」リスク</h2>
+<p>ここでMASTER OSの予測（日本初号機は2040年前後）を検証すると、一つ大きな死角が見えてくる。それは「AIによるシミュレーションの高速化」が、プラズマ制御の難しさを想定以上に早くクリアしてしまう可能性だ。</p>
+<p>トカマク型の最大の弱点であるプラズマの暴れを、高度AIがミリ秒単位で制御できるようになれば、日本が本命視するヘリカル型を待たずして、米中のトカマク型が突如として安定稼働してしまう「逆転現象」が起きうる。さらに、カナダのGeneral Fusion社が進める液体金属ピストン圧縮のような「第3の方式」がAI設計によって思わぬスピードで実用化されれば、日本のヘリカル戦略そのものが周回遅れになるリスクも孕んでいる。</p>
+<h2>5. 結論：こうなったら / ならなかったら</h2>
+<p>もし日本のヘリカル型がAI駆動の設計によって前倒しで確立され、世界標準のライセンスを握れば、日本はエネルギーの圧倒的な胴元となり、サプライチェーンの頂点に君臨する。逆に、米中のトカマク型＋AI制御のコンボに先を越され、日本が単なる「高価な部品の供給工場」に留まった場合、買い手市場の下請けとして経済的な首を絞められ、再び「茹でガエル状態」に逆戻りするだろう。192億円の国策マネーは、その致命的な未来を防ぐための、まさに瀬戸際の防衛投資なのだ。</p>
+  <h2>一次ソース</h2>
+  <ul><li><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVU1JWTV2RzhILU45WUU0RVp4WW16eFNwWFhhMFkwdE9fT0xmNXU3dXlRbUtUX0p5M2xGM2dSRkp4SU1Gc2FLaURjaERpU2R3M2tyYjVGNldsa1VPUjZ5VldvRERYUS1pWXNzYnJFYXRSU3g1Y3pjaXE5ZEFmUHBiRHpEcm10WnU2azN4LWxoSEc2cENONHgtQkZnTXdNVTFZYWdDZk95d2lSNUFzbjBBd0N2U3JBUHRB?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVU1JWTV2RzhILU45WUU0RVp4WW16eFNwWFhhMFkwdE9fT0xmNXU3dXlRbUtUX0p5M2xGM2dSRkp4SU1Gc2FLaURjaERpU2R3M2tyYjVGNldsa1VPUjZ5VldvRERYUS1pWXNzYnJFYXRSU3g1Y3pjaXE5ZEFmUHBiRHpEcm10WnU2azN4LWxoSEc2cENONHgtQkZnTXdNVTFZYWdDZk95d2lSNUFzbjBBd0N2U3JBUHRB?oc=5">一次ソース #1 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBOLXFkZGFYWEx4NTdQeER1REozaXZkSmFyWXZMdGFkendTX3AtSHRRbDVxZ1pNQ09UZEhNQ1U3cjhJM0pKUmg2VWdCTGlaeDcyczhuS2ZwcWZqUTE3WkJyVUtfN09mV0Vya29ITnNEMjB0REZE?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMidEFVX3lxTFBOLXFkZGFYWEx4NTdQeER1REozaXZkSmFyWXZMdGFkendTX3AtSHRRbDVxZ1pNQ09UZEhNQ1U3cjhJM0pKUmg2VWdCTGlaeDcyczhuS2ZwcWZqUTE3WkJyVUtfN09mV0Vya29ITnNEMjB0REZE?oc=5">一次ソース #2 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DYlFYZzlReXJobWhIMlhLLTlOMVNHLXBmeTlqM1hDT2NHV1FBYkJURlNBQmVubUJ5bUpoRzhXUjAxQUFvLW56QnJrMXd0TjBfZ0hCXzFZYnNhaDZndEE?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DYlFYZzlReXJobWhIMlhLLTlOMVNHLXBmeTlqM1hDT2NHV1FBYkJURlNBQmVubUJ5bUpoRzhXUjAxQUFvLW56QnJrMXd0TjBfZ0hCXzFZYnNhaDZndEE?oc=5">一次ソース #3 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFByaHBSTFkxMXk5eHVVVG9Ha3c3TUNGMmtuVW1xNWt5MWlDTTFpVW9NZzBlM2xidFI4NHBVN1ZLSkI3RExmME5KUnZpR1dKaWtabVVQYjJwQzBjX2lrRVlfNExrRmNqTjRCLWNkQzIyMlFQc1ZITk5MbFhwd1VDdTg?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMif0FVX3lxTFByaHBSTFkxMXk5eHVVVG9Ha3c3TUNGMmtuVW1xNWt5MWlDTTFpVW9NZzBlM2xidFI4NHBVN1ZLSkI3RExmME5KUnZpR1dKaWtabVVQYjJwQzBjX2lrRVlfNExrRmNqTjRCLWNkQzIyMlFQc1ZITk5MbFhwd1VDdTg?oc=5">一次ソース #4 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nMWdVbEpvRmhIUmRKZFFCZGVhYUttN1hnWlR4RV9BM3dmWGlJN0Nfb0NaUGZnTTdKOE5PS1MybFJJNEZlUFR2U0xMenJqemV5ZWlzUlBn?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nMWdVbEpvRmhIUmRKZFFCZGVhYUttN1hnWlR4RV9BM3dmWGlJN0Nfb0NaUGZnTTdKOE5PS1MybFJJNEZlUFR2U0xMenJqemV5ZWlzUlBn?oc=5">一次ソース #5 (news.google.com)</a></li></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

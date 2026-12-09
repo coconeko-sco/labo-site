@@ -30,6 +30,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-09",
+    "theme": "全固体電池",
+    "score": 7,
+    "title": "全固体電池の特許ランキングで日本企業11社がトップ20入り、中国勢を圧倒",
+    "summary": "次世代電池の特許競争において日本勢が健闘し、トップ20の過半数を占める快挙を達成。素材と基礎特許の優位性を死守している。",
+    "labo_memo": "「日本が素材を握っているから勝てる」という幻想は禁物だが、特許の要塞はまだ崩れていない。",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xa1V3TVdHalE5ZnRxQ3NZRmx4SGN6a1lqWjRydVRNNzFHaUtWQXc0OVBXWGxHSXp0bngzMVNYbi0tM2JZT3Iw?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-08",
     "theme": "核融合",
     "score": 8,
@@ -510,6 +520,16 @@
     "labo_memo_en": "While the US and China race with brute-force reactors, Japan is playing a dual-front game: profiting as the essential supplier of parts and materials."
   },
   {
+    "date": "2026-12-05",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "ファクトリアル・エナジー、ソルスティス全固体電池の顧客に6社目の大手自動車メーカーを追加",
+    "summary": "全固体電池開発のFactorialが大手自動車メーカーとの提携網をさらに拡大。供給先の囲い込みが着々と進行中。",
+    "labo_memo": "EVメーカー各社も、中国製リチウムイオンへの過度な依存を避けるための保険を急ピッチで確保中。",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWttaFRLWmFzVVFNN1FHcWpkbWxxaktfdF85c3c4VmhZTU1BVUo3dDR6Z1dIbjZEd28zbE1FaHB1S1pvell5YTQxR3kxbXI2OHhIcVpyRlZRS1ZoakhpMEI0V3FiTFJXMHA0UEhWTkRMTTlsMGh1TlRjSWxZRl9iSnB4QkY0ZUx5SzZJSDR4cV9rOEJPTDFkUklXRHRqcjdxSExSMGgxaVhxUHRvVHprT0hnVnd4T0JEZzVSWHo2VEdZMzFS0gHAAUFVX3lxTE4xUXY3bFpreGlScVNFbGxoMTREX1lMdl9xam0wN0lHU2FZU3ctOG5kUUdlbU1uRjZqTk92LXFiV0dkSElxSWpQMFU3WGNqQUtJR3A3YjZyQ3c2YUxGd2dxZTZKSXVNOUhHTGF6X3hpLWNsX1NfckRLUW9XNWxuQmdIZFVMcHR3RFBxOFJwMXNVbUYtXzZTVGRWb05aSjV1TkQ5dmMwbktqejVGZGpsdlhtWTcxby1sckVuV3Y0MzEyMg?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-04",
     "theme": "南鳥島レアアース",
     "score": 9,
@@ -588,6 +608,17 @@
     "labo_memo": "界面抵抗という永遠の課題に対するアプローチだが、量産耐性とコスト感が次の勝負所。",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNFo2bWhSa24xbWR3cC1lNGlFNjVlTG05OUNEbjlBS0x4bnMyRFdTa2pwWHhPaTBvTEpNMDNIcGp3cXJUMFQwX1F3VjZtaU5FU2N1RjFUUGxFZUhqNEUydllNOFJvNVdNcWd2d2ppUTN2MTVfRWhGaFR6ZlJ6Zmw3b01R?oc=5",
     "analyzed": false
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "核融合",
+    "score": 8,
+    "title": "日本の核融合スタートアップ、2027年にパイロット炉で通電試験へ（朝日新聞）",
+    "summary": "朝日新聞が国内ベンチャーによる2027年のパイロット炉稼働予定を大きく報道し、国内の関心を喚起。",
+    "labo_memo": "大手紙がここまで取り上げるようになったのは、核融合が単なるSFからリアルな国家防衛インフラに格上げされた証拠。",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DYlFYZzlReXJobWhIMlhLLTlOMVNHLXBmeTlqM1hDT2NHV1FBYkJURlNBQmVubUJ5bUpoRzhXUjAxQUFvLW56QnJrMXd0TjBfZ0hCXzFZYnNhaDZndEE?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-04-nuclear-fusion-helix-kanata-2026"
   },
   {
     "date": "2026-12-03",
@@ -747,6 +778,26 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-03",
+    "theme": "南鳥島レアアース",
+    "score": 4,
+    "title": "UBS、エヌビディア製AIチップの審査を背景に米中完全デカップリングは困難と指摘",
+    "summary": "AI半導体を巡る複雑な利害関係から、米中ハイテクの完全なデカップリングは現実的ではないとUBSが分析。相互依存の根深さを強調。",
+    "labo_memo": "綺麗ごとでは切れないシリコンの鎖がまだ両者を繋いでいる。",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzJuVUZZMW5YeFpPSnVwaHIxbE5DTmdHQ2dSX1BibUZnSGxTVXdMOU9uWXE3enNrcGZMZThpdWh4b2pHaWRoUFdsSlZaZGJhdzBObjR6MTMxN1BZRDhuQnFabWMtZnVqZU9YZ2xIbmd2dU9VX0FRS0xiOWVNWkhZV2hndWNIUG12X1Zn?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-03",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "日本の技術を世界の主役へ：トヨタと素材企業が切り拓く次世代EVと全固体電池の量産挑戦",
+    "summary": "自動車メーカーと国内素材産業がスクラムを組み、全固体電池の量産化という難題に挑むエコシステムの構築をレポート。",
+    "labo_memo": "九州などの国内基盤を含め、素材から完成車までの一気通貫を維持できるか。",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUM3ZzSWhUNkNwNUZfZFRpdDRpUlExY01ObEVjRVFMZFNteXM4RTJMQ1NPNEx3bUJwaTVveVFjRGhMbllpcW10TDQ0WW1JZHdfNm5yNw?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-02",
     "theme": "全固体電池",
     "score": 7,
@@ -866,6 +917,26 @@
     "article_slug": "2026-12-04-fusion-energy-57-companies-alliance-202612"
   },
   {
+    "date": "2026-12-01",
+    "theme": "核融合",
+    "score": 7,
+    "title": "戸田建設がトカマク型「Starlight Engine」へ出資し核融合プラント建設を支援",
+    "summary": "建設大手・戸田建設がStarlight Engineに出資。プラントの物理インフラ構築技術で核融合実証を後押しする。",
+    "labo_memo": "炉の設計だけでなく、巨大コンクリートや特殊シールドを扱う建設・ゼネコン業界もいよいよデスゲームに巻き込まれた。",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wR2hib2lZM0drLXVjTFgwd0NKQmZrMmtkZExELVNrY1k3Y0NBYnRHVzUzVlZ1bkEwR19BVDBIeWg3VGtDbEZRLUFUclBsQnBGMklj?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "トヨタのEV用電池福岡工場、3度目の稼働延期へ、用地は継続保有の意向",
+    "summary": "福岡におけるEV電池工場の稼働スケジュールが再び延期。需要の波やコスト最適化を見据え、慎重な立ち回りが続く。",
+    "labo_memo": "足元ではEVの普及スピードと投資回収のバランスに苦戦する、リアルな現場の事情。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpd2tKN3NSdDJEWTBCNEFrTHlSbGkyYkl5RVlHR0ZSSGtzWjA1QmdIel9DUFdZUUtQUjF4aGhxTlE3ZUppaEd5MmFENERpNm5laF8takxFSlhhbm9mMEJ2N19Kc0dHY1FkRUNfbFpocXJYZi11bEN2Y3g0NUM3dGM?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-11-30",
     "theme": "核融合",
     "score": 7,
@@ -888,6 +959,58 @@
     "article_slug": "2026-12-08-nuclear-fusion-2030s-death-game"
   },
   {
+    "date": "2026-11-30",
+    "theme": "核融合",
+    "score": 3,
+    "title": "次世代エネルギーとして注目される核融合発電の国内外の開発競争解説",
+    "summary": "日経新聞による核融合発電の基礎と世界的な開発動向の俯瞰記事。各国の実用化レースの現状を整理している。",
+    "labo_memo": "入門編の総括だが、そろそろ基礎の解説から資金とスピード勝負のリアリティに移行すべき。",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQWJYN082OXlhakkzdHBmdU5ZMXItVkJMcGF2QTVFTTR3NlZhVERiQmg5bXdDV05ZMDlHcEN0ZFZHcjVtdWV0Z0F3RGNCZzVXc09QNHN0aW9QbHdpYzlGcWVlWWlnVnZMdndMdA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "核融合",
+    "score": 8,
+    "title": "2030年代の核融合実証に向け57社が提携、AIを活用した設計加速へ",
+    "summary": "国内57社が参画し、AIを用いた発電施設設計の高速化を狙う大型コンソーシアムが始動。産経新聞報道。",
+    "labo_memo": "「日本は部品だけ」の茹でガエルを脱するため、産官学が死活をかけてプラットフォーム化を急ぐ象徴的な動き。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByaHBSTFkxMXk5eHVVVG9Ha3c3TUNGMmtuVW1xNWt5MWlDTTFpVW9NZzBlM2xidFI4NHBVN1ZLSkI3RExmME5KUnZpR1dKaWtabVVQYjJwQzBjX2lrRVlfNExrRmNqTjRCLWNkQzIyMlFQc1ZITk5MbFhwd1VDdTg?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-04-nuclear-fusion-helix-kanata-2026"
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "核融合",
+    "score": 8,
+    "title": "PFNとStarlight Engine、トカマク型「FAST」でAI駆動の発電プラント設計へ協業",
+    "summary": "Preferred NetworksとStarlight Engineが物理シミュレーションとAIを統合し、プラント設計技術の構築で協業を発表。",
+    "labo_memo": "AIと核融合の相互依存ループ。計算リソースを握るPFNの参戦で設計スピードが一段と跳ね上がる。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nMWdVbEpvRmhIUmRKZFFCZGVhYUttN1hnWlR4RV9BM3dmWGlJN0Nfb0NaUGZnTTdKOE5PS1MybFJJNEZlUFR2U0xMenJqemV5ZWlzUlBn?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-04-nuclear-fusion-helix-kanata-2026"
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "核融合",
+    "score": 7,
+    "title": "Starlight Engineの商用プラント実現に向けた出資の広がり",
+    "summary": "トカマク型商用プラントを目指すStarlight Engineへの出資相次ぐ。各産業からの支援が組織化の様相を呈す。",
+    "labo_memo": "日本のプレイヤーが連合体を組むスピード感は悪くないが、米中の「消耗戦炉」の突貫スピードに負けるな。",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52ajhqbGhLd1gzSEFqbWE3LU5OMVN4VWJuUFhPQjYxWmpXQm5tSlFEOUw5dG5hcWJZbHBjaEUwSDFDbmR5anpsUGU4aW0wOE5jcy1BT0pCbXhtTHFiM1Z2U2dMZ29INmxoNGlrVnZsUXBldw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "地政学",
+    "score": 5,
+    "title": "侵攻支援の北朝鮮兵に戦死者多数、派兵3年目のロシア関係の実態",
+    "summary": "ウクライナ侵攻を支援するためロシアへ派兵された北朝鮮軍兵士の多大な犠牲と、両国の生々しい協力関係を報道。",
+    "labo_memo": "裏の漁夫の利を狙う北朝鮮だが、その代償として兵士の消耗という血のコストを支払い続けている。",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBId3hhZ1Y5SENuazhLSjNnbWZwOWhmMUZNa0ZsOUdrelpqQkNJWEJzcDVjaWFVUzdHeWdTZ3ZwX2N1Q1BhYlc3QVJEN1o5UEFQVVZrOHE4cUQ1STItSC1GU1lZa2xvMDJT?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-11-27",
     "theme": "核融合",
     "score": 5,
@@ -899,6 +1022,16 @@
     "title_en": "Physicists Solve 44-Year-Old Nuclear Fusion Mystery",
     "summary_en": "Physicists have unraveled a mystery regarding fusion behavior that remained unexplained for 44 years.",
     "labo_memo_en": "A 44-year enigma solved. Higher theoretical resolution, combined with AI control, will accelerate progress further."
+  },
+  {
+    "date": "2026-11-27",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "日本向け中国産レアアースの供給が細る、EV・半導体製造装置業界に警戒警報",
+    "summary": "15年越しの脱中国の動きがある中、中国からのレアアース供給が急減し日本産業界が警戒。水面下で経済的な首締めが加速している。",
+    "labo_memo": "いつ実力行使されるかわからない「瀬戸際の牽制合戦」の現実化。",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcFhtVE5DOHBwLWFTcnBIX2F6dDJzRzlEZ19Db3VlQmRlUFV6X3YyY0h4N3U2b0FuWUs1WmRhWDlyLXJTam9rRmpSWFI5eWxMNWJqaHNYb2ZmQQ?oc=5",
+    "analyzed": false
   },
   {
     "date": "2026-11-25",
@@ -925,6 +1058,37 @@
     "analyzed": false
   },
   {
+    "date": "2026-11-23",
+    "theme": "核融合",
+    "score": 8,
+    "title": "ヘリカル型核融合プログラムへ1億2,000万ドルの巨額補助金を交付（NucNet）",
+    "summary": "日本が進めるヘリカル型核融合プログラムに対し、巨額の政府系補助金が投入され開発が強力にバックアップ。",
+    "labo_memo": "トカマクとは異なる「ヘリカル型（Helix KANATA系）」への国家予算投下。日本の独自路線の本気度が見える。",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWlNSkpoU3pYb3FiZ3hrcWc0WUJLNktSSldma3hNYXlTdTFsRkFqMmh0ang4Z1NNWDE1cVhjeU43VnByRnNrbGxyXzZUTUVNVmo1VXFBSmpTM0Y4NE5MM3RDcHFDZWluVlFXYVU3Y091aVlEaDVVY3lsU1JMb210QjF6YXJyeFhsMnBTbTdQTk5iUDN5MHNTVWcwaGxLVVEyQnpOcEI4Q2l5Ti1SZkE?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-21",
+    "theme": "核融合",
+    "score": 5,
+    "title": "先進炉・核融合・燃料取引に関するグローバル原子力ニュースまとめ",
+    "summary": "世界の次世代炉や核融合、燃料ディールの動向を網羅的にまとめた海外業界レポート。",
+    "labo_memo": "世界全体の熱量が着実に上がっていることを示す定点観測データ。",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3JzSWxQZVluWF9oazhCUnBjd1pFYzRwUkFjWUh2X1VuNG5ac2FJdVZIUDVLemVpQ0tpeXFremJSeWJvYmd0a2FBY3R6TG5ycWZvaUV4Nm1EWk50NjJ2U2FPWk42dThSWXpWR05laXVDVVVWeXIxQ0xTSjRKTHk2YzdXVm8ydW5aZ1BCVWlB?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-18",
+    "theme": "核融合",
+    "score": 9,
+    "title": "ヘリカルフュージョン、日本政府から最大192億円の巨額支援を獲得して商用化を加速",
+    "summary": "ヘリカル型核融合の商用化に向け、日本政府から最大192億円の大型資金調達に成功。約15年後の2040年前後を見据えた実証フェーズが一気に加速する。",
+    "labo_memo": "トカマク型で米中に先行される中、ヘリカルの本命が国策マネーでどこまで巻き返せるか注目。",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVU1JWTV2RzhILU45WUU0RVp4WW16eFNwWFhhMFkwdE9fT0xmNXU3dXlRbUtUX0p5M2xGM2dSRkp4SU1Gc2FLaURjaERpU2R3M2tyYjVGNldsa1VPUjZ5VldvRERYUS1pWXNzYnJFYXRSU3g1Y3pjaXE5ZEFmUHBiRHpEcm10WnU2azN4LWxoSEc2cENONHgtQkZnTXdNVTFZYWdDZk95d2lSNUFzbjBBd0N2U3JBUHRB?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-04-nuclear-fusion-helix-kanata-2026"
+  },
+  {
     "date": "2026-11-13",
     "theme": "全固体電池",
     "score": 5,
@@ -935,6 +1099,26 @@
     "analyzed": false
   },
   {
+    "date": "2026-11-12",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "全固体電池はアメリカの電池競争力を復活させることができるか、CEOが語る",
+    "summary": "米国の新興企業トップが、全固体電池こそが中国に奪われたバッテリー市場の主導権を奪還する切り札であると主張。",
+    "labo_memo": "米国もまた、中国のダンピング攻勢から逃れるために次世代技術への賭けを強めている。",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXViSHRza1BNdzlUbXFSbGoyUGtYQzh5ajVvSEtmbTFrUktPNlNld0ZhWkZVUS1zeV9TeHRQUHU3eDNXbTcyR055bnpPU0ViZEZaaVRnbncxcUo0dHZCTHQxNnVnQ1FoeXFxU2xvNFpHN1VPcGRETFlRSzY2T0tJbXo5djRtV1BFNzdKS0pyR0w?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-11",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "量子スケープ、1気圧で1000サイクルを実現した新型全固体電池「Osprey」を発表",
+    "summary": "QuantumScapeが低圧下での耐久性を大幅に高めた新型全固体セルを公開。実用化に向けた技術的マイルストーンをクリア。",
+    "labo_memo": "米国のベンチャー勢も負けじと実用化データを叩き出し、スピード勝負を仕掛けている。",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU08wLUlqaHNseWpvV2ViN3BoaUd6YUtuVTBNRmhuNDNwVlNRVnplTmNBWFVEZzJQd0dvclJkSkthNDZQVUtNT1NGTUdXbUMtTWF0VzZ0TmZQcWZNQThZMG1fMHdJajZCSXd2Q3hLbm5Lc2sxQVFjcWNRWmNhMGxGLTFfMF9vSVBZV3Rz?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-11-09",
     "theme": "核融合",
     "score": 4,
@@ -942,6 +1126,16 @@
     "summary": "過去に一度見切りをつけられた古いアプローチの核融合技術を、現代の計測・制御技術で再評価・再起動する試みが話題に。",
     "labo_memo": "王道トカマクの限界を突破するため、過去の引き出しまで総動員する泥臭い技術的ブレイクスルーの模索。",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJhNXluQ1FLNlNuNFN1dEh6NkJCWmIwX1lyOE5pNlNjSEQwMXQ0YWJuYm5wQUhxVEF1UUxVVWRyTVZzSXAyZEJ1N3hPaFFPMjcyUUpDbnQyWXJZMmRJN1lucDNkQ1RSejV1WnFGVnhwdC1DRG44eDJJYjFuSzl4cWdTT2NDNmV1SmRQVy1saXpVMDlWUjlJaWptbmFIY3BPZURpcWFR?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-06",
+    "theme": "核融合",
+    "score": 6,
+    "title": "ドイツと日本が核融合エネルギー分野での協力を大幅に強化",
+    "summary": "FIA（核融合産業協会）の枠組みのもと、日独間で核融合分野のパートナーシップが正式に深化。研究開発から産業化へのステップを共有する。",
+    "labo_memo": "シーレーンや化石燃料に頼らない別経済圏を作るための、地味だが必須の布石。",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0FFV0YxVzdSYmdJLWdmVi0yUTk0SW1GMlhDV0xSb08yWmJ3Z1BlODdvdnJISkk4NEl1cEVHekNEdk1lWFptblhick5kZkxldDVYZXdRUFEzSV9ucDZiOGF5eGNKejZhZkNxSFZjaW9qT1VieTFueVU5Q2xqa0kzb3JqYUhoanNmREJUeGs2bDRRTDh4ZndfVVdoQnRNQQ?oc=5",
     "analyzed": false
   },
   {
@@ -959,6 +1153,16 @@
     "labo_memo_en": "Materials informatics driven by AI and robotics. The key lies in how effectively this bridges labor shortages."
   },
   {
+    "date": "2026-11-03",
+    "theme": "核融合",
+    "score": 6,
+    "title": "日独首脳・関係会合に合わせ、両国の核融合企業が提携合意を締結",
+    "summary": "日本とドイツの核融合関連企業が協力協定を締結し、欧州と日本のサプライチェーン連携を強化。エネルギー安全保障の枠組みづくりが進む。",
+    "labo_memo": "中国の「お金の暴力」に対抗するため、西側技術同盟がジワジワと結束を固める動き。",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkQ0dVhzTlRoN212bDVoU19ON3llZkVUMjVXaFFXOHUyZXNOOHFzZnVVSmtXUVA3VC12QllWdC12a0ZURTZmRy1DMFlCT1FZQmhKNS00M2xNVGU2b0lTbEpJSUo4UENPc3JUSHNoSGhZc1Q1cGdyM3dWYlZ6ZFVlZUhoeFlHV1FHM09aYnVEV1hZWnNnd1hlcVYyRGlUU2NWcHQxLW9Ib3NLUFBYMjhr?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-10-31",
     "theme": "南鳥島レアアース",
     "score": 6,
@@ -969,6 +1173,66 @@
     "analyzed": false
   },
   {
+    "date": "2026-10-30",
+    "theme": "核融合",
+    "score": 8,
+    "title": "核融合とAIデータセンター特需で「つるはし」を売るフジクラの勝ち筋",
+    "summary": "JBpressにて、超伝導や配線など核融合・AIインフラで不可欠な部品を握る日本企業のサプライヤー戦略を解説。",
+    "labo_memo": "「素材だけ握れば勝てる」という甘えを捨て、過酷な買い手市場を生き抜くためのリアルなツルハシ戦略。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcHJqRldPcE9qX3Z5VGJJVXp2dmtpeUswM2REcUM2US10bnhDTnRyMDdVLVM2UjI1S1JPLUhyOEpxcXFLX3FZXzRvQk91LXpTZGRWNXJR?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-30",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "EV電池戦争：BYDとトヨタはどちらが優勢か、ゲームチェンジャー全固体電池の行方",
+    "summary": "安価なLFPで席巻するBYDに対し、全固体電池で逆転を狙うトヨタの戦略を比較。次世代技術が勝負の分かれ目となる。",
+    "labo_memo": "価格の中国製か、圧倒的性能の日本製か。EV市場のパラダイムシフトが迫る。",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3M1bGpJX05pTktYaWdYQjI4UUFRcHh4ZFFTTmdKQWFsb1JIckZJbDRfU0U2bU1jOG5vNXRwUnIzMWZWRTMtUmFlR1lySHYtam1PcGR2OVNzNUhTckdXYWdtWGFFWnNuZWxpX3ZOX194enJkTDRJajF0bG5XdGU4REcyaUhFUQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-29",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "「あと数年」が続く全固体電池、実際の商用化はいつになるのか",
+    "summary": "技術的ハードルとコストの壁に阻まれ、実用化の期待と遅延が繰り返される全固体電池の現状を冷静に分析。量産の難しさが浮き彫りに。",
+    "labo_memo": "期待先行の「茹でガエル状態」から抜け出し、泥臭い量産化プロセスの構築が問われている。",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zMW81aXg5eHpmcmMyMm5qeEQ4MXNsRExnV2xVV3RrLTNtVk5JZkZMMHBOdGhDaTdZVWwzd2hOc1JvVk5qSkVqTHEycGE2bEQyd0NrdTVvOXJmbFBSWkYzZnJqWGJEeWFmcmowcTZYMEo?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-20",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "日本の「中国フリー」レアアース構想、浮上する放射性物質処理の懸念",
+    "summary": "脱中国を目指す国産レアアース開発において、随伴する放射性物質の処理問題が新たなハードルに。環境・コスト面での重い課題。",
+    "labo_memo": "綺麗な夢の裏にある、ドブ板な処理コストの現実から目を背けるな。",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjlYZWpDOHhUOHJyNXZlazNIWnRyLWtGZDhfRVpRZlg4cy1oX3JfNjczZGpLY2o2QjRFNl9wWnp3bEVieU1vazYyalZvUERnTTFPTmJIZ2MtRG4wTU9rR0czZ2V0UTNIVVZsZF9QVlBCb3ctV1Ezc2VPN1FrLXh1cUNZeEZQVlYzT2J2UXlWR21ZUGNYTnJRSkhvUU1ZRkFtMFZtZFRNenFTM09DQ3VjYW8yNEM?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-19",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "南鳥島レアアースの早期商業化における最大の壁「精錬の脱中国依存」",
+    "summary": "採掘技術が進む一方で、国内の精錬インフラの欠如と中国のダンピング圧力が障壁に。中国の「お金の暴力」をどう封じるかが問われる。",
+    "labo_memo": "採掘できても精錬できなければ意味がない。茹でガエルからの脱却急務。",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2aV9yclU3cWhEWWg1SDM1N2h0UXlfOTBHZ0laVVE3aE9sSDItTXQ0Vzh5QlQ2QUR1WGtpYXlwMjNMR3o2ajh3TmEyVmpYN3gyR09RUkdEVEZ4aG8?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-19",
+    "theme": "全固体電池",
+    "score": 7,
+    "title": "トヨタが次世代方針を発表、「アリーン」搭載50車種展開と全固体電池の実用化へ",
+    "summary": "トヨタが次世代EVプラットフォーム「アリーン」の大規模展開と、全固体電池の実用化に向けたロードマップを推進。量産化への本気度を示す。",
+    "labo_memo": "アナウンスメントだけでなく、実際のサプライチェーンとコストダウンが勝負の肝。",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Kb0U3M1o1N2tjUUdlaHFxOW1BdVEzZlJPWm5mdHI4WEdlSWwtZ3B4R0hHTnBFVFFucVRpQ2plMzQ3QQ?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-10-18",
     "theme": "南鳥島レアアース",
     "score": 5,
@@ -976,6 +1240,66 @@
     "summary": "中国の資源支配が強まる中、南鳥島は日本の経済安全保障の最後の砦。開発の遅れはそのまま国家の脆弱性に直結する。",
     "labo_memo": "「シリコンの盾」を維持するための、資源という名の物理的防衛線。",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nck1Vc1lMOTVNbmhjQ19pNElTRnk1YmJORFMyaXJPMjV0dk9STEk2T3hkd0JpSTRFbHNKZzFRbUdVcnZVWUZYelQtaWNYSmNBQ1lMS0tR?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-16",
+    "theme": "地政学",
+    "score": 8,
+    "title": "TSMC熊本第2工場、3ナノに全面転換 国内初、AI需要見込む",
+    "summary": "熊本での第2工場計画を最先端の3ナノメートルプロセスへ全面転換し、国内初の先端AI半導体量産を目指す。",
+    "labo_memo": "九州・熊本が単なる地方都市から「シリコンの盾」の最前線基地へと強制的かつ急速に書き換わっている。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WZHdNRXZoZFV1OFpoaEdmTnJuZW1jdlVQOXV4Ry1JaVhGNDhSeGJwSld6cDNGcnRYUDdXeXlNOGR4Y0lrenQ5ZU9VSEtMUzRtYW96ZTZXNlE1NWNqTmVzbkJhcHl6SWs?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-07",
+    "theme": "全固体電池",
+    "score": 7,
+    "title": "トヨタの10年ロードマップを飛び越えたとする米国の全固体電池の衝撃",
+    "summary": "米国発の新しい全固体電池技術が、既存のロードマップを凌駕する性能と手軽さを示したとして海外メディアで話題に。",
+    "labo_memo": "「日本の10年計画をワープした」という威勢の良い謳い文句だが、量産の壁を越えられるかが見もの。",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWR5Z3VMUmNnUElfam1jbVJyd0dwZ3hfTEMtQ1RObmJHU01sQVc0MUdyMFR2Z1VaTTN1R0stLVJSMk05QmtVZndzLWpYWjdZSG1ZZkJHRTN6Tzgwa2ZaLU9wOFNqZjFHOTBhZGRDbkRLbnBZLW5KU3hmWjI4bVpZTlVvcnRYcVlpM3RmdjdNQTBQZWJaT0VhSEJNTnJhbzBKSDFuRA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-05",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "JX金属、国内レアアース精錬事業へ参入 トロノックスと共同調査開始",
+    "summary": "JX金属が国内でのレアアース精錬事業化に向け、トロノックスと共同調査を開始。国内精錬の空白地帯を埋めるための具体的な一歩。",
+    "labo_memo": "海外に丸投げしてきた精錬を国内回帰させる歴史的転換点。",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LRjFra3BaZnNFYllRM3RKZ2lRNDYxS3dNTUNWSWpOaElkS3M3TmktVWszY3Q4YklraEcyQ2pBdXpJR2JFR1VyYUxkOXVSUlZOM2c?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-09-29",
+    "theme": "核融合",
+    "score": 8,
+    "title": "日本の核融合スタートアップが2027年にパイロット炉で通電テスト開始（ロイター）",
+    "summary": "ロイターが日本発ベンチャーによる2027年のパイロット炉通電テスト計画を世界に向けて英語で速報。",
+    "labo_memo": "海外メディアも日本の動向を注視。2027年のテスト結果が日本の存在感を決める最初の審判の日。",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSmpVWDVlQVlqcWJjR2lScVJzb3lZLWNMbVpYSFVoOWJYTmwyWGlKRldkSmtEaTdETjBxTGd2TTFpcG1WM2kzOXpsaFhscnR3QUVYTmRDd1ZxeHdpcm82Rl9pUWRvRjFZOU05bzBJLV9xTE8wMHp2NkFmNENOZG9IUFhPenI4M2gwdGgzd2NHOXpOQ3hTby02VWdYQlNOZEhIT3llek51Wkp3Rk5TMEV4YllLYm5Lam9BN2RYd09Gczk?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-09-24",
+    "theme": "南鳥島レアアース",
+    "score": 4,
+    "title": "米中デカップリングがオーストラリア企業に意味するもの、ビジネスへの影響",
+    "summary": "資源国オーストラリアにとっての米中対立のインパクトと、サプライチェーン再編におけるビジネスチャンスの構造を解説。",
+    "labo_memo": "漁夫の利を狙うプレイヤーたちのポジション取りが激化している。",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2o2OUtkd2daUkh4dzNacklIUGFZUDFhODJCdmROelJiWTdXOEJxSEhzTnUwaWhDMzcyc2pta2piU3FiY0ctNnI3TjA5U1BOOTBxLW51dGNERGItWGQ5NTZLb1hDMGlxSEhTZDgtWGpjaFpUakFyNWNHZ0ZIdnpQR1BMRWd4LWZ1dnhMTTZVeEhNcHFuSVA4ZmJyQ0NjOEl6NldLVHRBazVTa0kwYkZDZUFkMXRhWGhIbG1nUFB3Q0l0ZWFYeEk5RQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-09-02",
+    "theme": "核融合",
+    "score": 7,
+    "title": "日本の核融合実証プロジェクトにヘリカル型アプローチが正式採択",
+    "summary": "国策の核融合実証プロジェクトにおいて、連続運転に強いヘリカル方式の優位性が認められ正式選定。",
+    "labo_memo": "消耗前提のトカマクとは違う高耐久路线。日本のインフラ堅実性が世界にどう評価されるか注目。",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEtVakozc21JUVdTZGUwRC1ZMHlPU2pSbkxobnNhV3pxdmY5dlFKdjhCMkdiamhkdldwUnVJOGVxWm9jeWIwcFRFbzU0SkRlVEJtcnl5VG5hMi1OQ3pjb1pWT3g2R25kVGhmLVJ1RlF2TGh0QkhFRjdqa2lSYTRZd2RLT0JIRTlrVmFTRDUxdHNxcXRXV3FVVUhxLURFM0dJbTZKZg?oc=5",
     "analyzed": false
   },
   {
@@ -1005,6 +1329,26 @@
     "title_en": "Japan's Rare Earth Development Plan Shapes Global Deep-Sea Mining Rules",
     "summary_en": "Analysis highlights how Japan's deep-sea rare earth development project is heavily influencing the formulation of global deep-sea mining regulations.",
     "labo_memo_en": "Beyond mere resource procurement, the aim is to establish international standards and block the rise of 'China standards'."
+  },
+  {
+    "date": "2026-08-27",
+    "theme": "地政学",
+    "score": 6,
+    "title": "【画像まとめ】北朝鮮“戦争特需”空前の好景気、2兆3000億円の収益か",
+    "summary": "ロシアへの軍事支援による「戦争特需」により、北朝鮮が空前の外貨収入と好景気に沸いている実態を特集。",
+    "labo_memo": "国際制裁の網の目を潜り抜け、血塗られたマネーで核・ミサイル開発の資金を荒稼ぎするデスゲームの勝者気取り。",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHhHX29fRDYzdm8xa2J4anVxWHJWS2diMGRXc3VqOW9LTzZna3BIbEI0bERvR2djS0pyRmV3dnh5ZEd0OU55RFlNQS1CZE5TRC1LblZERjBzUW5LUW1kam92M2dZUDROVElTMjc3d29hNUl2T29Ic0x0Zkp6dlVBQzdQZw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-08-24",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "全固体電池はゲームチェンジャーとなるか、自動車ジャーナリストが語る開発の舞台裏",
+    "summary": "トヨタの全固体電池開発の現在地と、EV市場全体に与えるインパクトについて専門家が多角的に解説。",
+    "labo_memo": "メディアの期待値と、現場の「あと一歩の壁」のギャップをどう埋めるか。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xNEtLa0kyTWRqVjBwSmE3SS14ZGd1T1ZKTjRXYUl2aEZzcXo1Rzd5RElRekNQTzVIMVJEZGlxNWxianRhSzF4T1IzQUVXZEk0V185TWpR?oc=5",
+    "analyzed": false
   },
   {
     "date": "2026-08-18",
@@ -1059,6 +1403,177 @@
     "labo_memo_en": "A flashpoint of geopolitics connecting global lines. A resource-poor Western collective defense framework."
   },
   {
+    "date": "2026-08-10",
+    "theme": "地政学",
+    "score": 4,
+    "title": "「この兵器はゴミだ」ロシアから不満、北朝鮮の軍需工場で23人を処刑・粛清",
+    "summary": "供与された北朝鮮製兵器の品質不良に対するロシア側の不満を受け、現地工場で大規模な粛清が行われたという報道。",
+    "labo_memo": "品質より数とスピードを優先する雑なサプライチェーンの歪みが、内側の恐怖政治をさらに先鋭化させている。",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VczZCZkVOVkxkWG52M0ZraFpLRXpDeHJRRkNhNGNrNnl5dkVBRXJyWFo4Qms3dzA3SS03bkFqY3B4Y2VYNmRfTnNmMHl1enc3VlNpWUpiTC1jaGNod2dNbnJTVjJ6VWhtcHR4clFNU09ROHV4Zk1N0gF8QVVfeXFMT3pyR3paUlo1Q3Z5bUg0UzhiRWphUlZCNlFvZllOVEw4MWJ6WHg3Y1B4elowQnpVS1Nnd05jOW0yVDNZQ1lSVWlVcGZ2Yjg4Vnp2WHpudnhCVUstb2xSR3c5SXpWRGIwcmpuRGtOZFZxdy1WeDVGUDAtbl90eA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-08-06",
+    "theme": "南鳥島レアアース",
+    "score": 4,
+    "title": "なぜ中国と米国は競争しながらも互いを必要とするのか",
+    "summary": "覇権を争いながらも経済的相互依存から抜け出せない米中の複雑な共生関係を分析。完全分離の難しさと終わらないデカップリングの攻防。",
+    "labo_memo": "降りられないデスゲームの泥沼で、お互いに首を絞め合っている状態。",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORFhOQ2lILXhVX1ZZbmJYOFNaanAyZktGMnptc1BSbW81SzhtUl9qREpYc2hZdWxWR3lWTVFHMWdNTUdVZmxONEtCZGQzaWlxeV96QW9GdDc5a2NHVFhCUzE5alAzZGtvOXBNemVRTnI2WXBOMDNodGIzQmxUaEFRTg?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-08-03",
+    "theme": "南鳥島レアアース",
+    "score": 5,
+    "title": "日本は本当に中国からデカップリングしつつあるのか？ その実態を検証",
+    "summary": "表面的な脱中国の掛け声と、実態としてのサプライチェーンの絡み合いのギャップを外交誌が分析。一筋縄ではいかない構造的ジレンマ。",
+    "labo_memo": "口では脱中国と言いながら、足元ではまだ麻薬のように依存している。",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxcVhYUkRsVng3UXpqdXJUWWd6WVB4Z0RxaGdwZ0pSeDNCQ0gxYkNMb2xJdlhQQUduWmFkVjc1OVN5MlVVVFctcHR2NTFsVGxtNjhZdVVfV21KX3VPSmJBN2FlUGZ3MWZsS0tmZTI4b2E?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-08-01",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "米国防総省、防衛産業のレアアースを中国から切り離す動きを加速",
+    "summary": "米国の安全保障上の急務として、防衛サプライチェーンから中国製レアアースを排除する動きが本格化。軍事費を絡めた強烈な引き金に。",
+    "labo_memo": "西側全体でブチ切れた巨額投資が、技術開発のスピードを強制加速させる。",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcTgteE9obFJQcDc3YThISUVNQ2t2NGpUR1JtdnlucE9qMEh4RW90RzZsWlU5b0o0V0l1TlByZG5vUUViM3luOUJFbzh3a2NoVTA1RXlxeDlCY0phUnNPa2dOZVY2bGExejk3WGVsTG9FZWJ0Tnl1eVpqbENZX1ljbUcyZld0UmJyX2V6NHlkY2JLLWFNb25Bd0o4TE9pT0U2d3ltZk9OalIxa0d0YW1wUk5RYzQyRUZoNWNWZDFOZGgwcDNVVDVn0gHHAUFVX3lxTE1HLVBxWDZqUHhmVXpUT3JWVElkNzM3MFhHcE4tQ3RXZXJRMW1leEpzVXpVdVFhaEY0SmV6YnVyMVVPUHJUOGpfUXQ2QzBwek1rc3ZjcXV2VW5DMERmR29odG4tNkhTeURxdVo4RmMxS29Va1FHaU1MNEl0djFXM29yanpwVGtrUjNDYzhUTVJYZ3QwaE9ici1iSDVOMnVjejdGdDd2UDhjVkd5XzB3Nm1FbzNzNUxsQk1QNHhyQVB6OEF3SFdZTDQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-08-01",
+    "theme": "地政学",
+    "score": 7,
+    "title": "地震直撃でもTSMCは熊本を見限らない、台湾外に増設する合理的な理由",
+    "summary": "地震リスクを抱えながらもTSMCが熊本への大型投資を継続・加速する、地政学的な合理性とリスクヘッジの背景。",
+    "labo_memo": "台湾本島の地政学的リスクを分散する「脱・単一障害点」としての九州の価値が、リスクを上回っている証拠。",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xYmRkb3UxbjlHbHg2YVBzRmljUVFSakFhdS1yR3gxN1pKeXJ5RTJGbkFid25KY2gzQzlvanJLRkdyM3dHQVNKMTRMM3JjcFB3Q3B1anFjcDhlQWs?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-07-31",
+    "theme": "地政学",
+    "score": 3,
+    "title": "【熊本地震】中国と台湾の真逆の反応、支援の台湾と冷淡な中国",
+    "summary": "過去の地震における台湾の心温まる支援と、中国の突き放すような対日姿勢の対比を浮き彫りにする。",
+    "labo_memo": "有事における信頼関係の差が、サプライチェーンや人的ネットワークの選択にダイレクトに跳ね返る。",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlSVBqRnFwb0pBelNFeklobDMtcWU5VkNXX1lkUHgzWWo1ajAxTUVBUWd4aEd1bDlrWHNhQlJacUpCZ2hQQTFoMXFIbHhVWHoyVndiSVRMZy1vUk9Cc1Q4?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-07-22",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "レアアース、磁石、そして中国の圧倒的なコントロール力の正体",
+    "summary": "単なる素材採掘にとどまらず、最終製品の磁石に至るまでの中国の垂直統合型支配の強靭さを解説。安易な楽観論を戒める内容。",
+    "labo_memo": "川上から川下まで握られた「巨大な鎖国要塞」の牙城は崩しにくい。",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdGw3aG9od2pTaE43dEpGbnRNTlU5TVE1WGx3cGpST05fV0R5NmNSQUx5b3NVSEZRMlhycTRXOHJCbUV1VzIxNmp0UFVLeG00UldodDllcWc0c0RUa2JqVU1hWHFQWmhCZW9z?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-07-21",
+    "theme": "核融合",
+    "score": 7,
+    "title": "核融合スタートアップが60億円を調達し実証炉の工学設計へ前進",
+    "summary": "材料技術を背景に核融合スタートアップが大規模な資金調達に成功し、実証炉の設計フェーズを加速。",
+    "labo_memo": "札束の殴り合いが始まるフェーズ。資金の枯渇こそが最大の敵であると証明している。",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45bjYzNllidkg4S1doVWl1OTlMNHlSODBpTkNIcldGdEhIVDFTU0lydUF3emg4YURkOU5OZXN0QTlsTy1NWUp2X2UzVEptWmxOUHBXenJwLVZDOGpYbWk0WEltRGtMajl0Q1lyYVdkcw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-07-14",
+    "theme": "核融合",
+    "score": 9,
+    "title": "孫正義氏「15年以内に核融合が天然ガスを代替しAIデータセンターの主力電源に」",
+    "summary": "ソフトバンク孫氏が、AIの電力需要を満たす決定打として15年以内の核融合普及を力強く予言。",
+    "labo_memo": "「AIの進化には核融合電力が必要」という全肯定。巨額マネーが動くタイムラインの強力なブースター。",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOLXFkZGFYWEx4NTdQeER1REozaXZkSmFyWXZMdGFkendTX3AtSHRRbDVxZ1pNQ09UZEhNQ1U3cjhJM0pKUmg2VWdCTGlaeDcyczhuS2ZwcWZqUTE3WkJyVUtfN09mV0Vya29ITnNEMjB0REZE?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-04-nuclear-fusion-helix-kanata-2026"
+  },
+  {
+    "date": "2026-07-12",
+    "theme": "地政学",
+    "score": 5,
+    "title": "北朝鮮弾薬のロシア移転とチッソの歴史から見る世界構造",
+    "summary": "北朝鮮のロシアへの物資供給と歴史的背景を重ね合わせ、現代の裏取引とサプライチェーンの闇を暴く論考。歴史の因果が現在の国際秩序をどう歪めているかを解説している。",
+    "labo_memo": "北朝鮮がロシアから技術と外貨を吸い上げる裏の漁夫の利枠であり、日本の安全保障上の圧力を高める不気味なシグナル。",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LeFZnUDdhNTBmQkc0bkI0UERFMXVQb04yUUMwVTlHTWV4U1pTOWY2b0NoeUFrMms3bTZsWFZhdktwUEdWWDJhM3VfWQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-07-10",
+    "theme": "地政学",
+    "score": 6,
+    "title": "「ロシア兵も吹き飛ばした」北朝鮮製弾薬、供与量が700万発超に、露軍使用の4割",
+    "summary": "ロシア軍が使用する弾薬の約4割が北朝鮮製に達し、その総供給量が700万発を超えたことを伝える軍事レポート。",
+    "labo_memo": "粗悪品と言われつつも、物量という「お金と数の暴力」でロシアの継戦能力を延命させる北朝鮮の闇取引。",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUo3bTJXcGlmN2NhZXF2eHYwaHd0QUhEdHlMLVFyM25xb2pwMmMwZm45el9JOXFXaUxIaDFYZDIzeHZkVUFwSHlYT2paUkp1OTBHMUVqcGpoZXJybjhybnR0R3NTNkdXMVdFYzc3YnZlenRaenRuM3JFakFtazJEOWM1QWFRdnBt?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-07-03",
+    "theme": "核融合",
+    "score": 7,
+    "title": "量研機構と東大、核融合プラズマの初期安定生成の仕組みを解明",
+    "summary": "日本の研究機関がプラズマ制御の難問である初期安定化のメカニズムを突き止め、学術・技術面で貢献。",
+    "labo_memo": "理論の日本、力技の米中。基礎研究の強みをどう商業化のスピードに直結させるかが日本の命運を握る。",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44RV8xb3VmVzlrT0Rvdld3dzFFZmMwU0NOenNRcVk2NUtlcjE2WmRBdS1GTTdFeXJjc3l5aDlCaGlMWWE4TElZMmt0T3JPTFNLaVk5YUNPT0Vab0VOMU55MFVWYlBSZGpMTTdabQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-25",
+    "theme": "地政学",
+    "score": 5,
+    "title": "バシー海峡と台湾有事、ソニーGの水戦略など（2026年6月25日版）",
+    "summary": "台湾有事の要衝であるバシー海峡の戦略的重要性と、半導体製造に不可欠な水資源確保の動きを解説。",
+    "labo_memo": "半導体は電気だけでなく「水と物流のシーレーン」を握られて即死する構造が見えている。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HX1JHWHliN3Jxb29PcHRxQ3ZXUnk1TWFCdl9ZLW0teW5Cb2ZWWHFJbXQ1YU1rZjQ1a2M4N3BUNFNLa0lvLUtoOWpnT0JVRWlPSnNDOHlPdXNvQlk4aUZuUGpzbFZNX2prbmc?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-21",
+    "theme": "地政学",
+    "score": 7,
+    "title": "【北朝鮮とロシアの軍事協力】核技術提供くすぶる疑惑、軍事同盟化と制裁骨抜き",
+    "summary": "露朝の急接近により、ロシアから北朝鮮への見返りとしての「核・ミサイル関連技術の提供」に対する警戒感が高まる。",
+    "labo_memo": "裏の漁夫の利で得た外貨と技術が、日本の頭上を狙うミサイルの精度を強制的に引き上げる最悪のタイムリミット。",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtMWJkMUNQOXFUeUduLXlVQ1doZVB6WXNOTUdIOFZJek9vU0tVZlNTMFRlRGtSWHg2N21JeDhZaWJzR3Z1UzF3dldiN0xjNjM5VDVkUGlvRnlnRGRBekE?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-21",
+    "theme": "地政学",
+    "score": 7,
+    "title": "【北朝鮮とロシアの軍事協力】核技術提供くすぶる疑惑、軍事同盟化と制裁骨抜き（西日本新聞）",
+    "summary": "西日本新聞が報じる、露朝の軍事同盟化と国連制裁の骨抜き化、そして日本に迫る安全保障上の深刻な脅威。",
+    "labo_memo": "欧州の戦争が、北朝鮮の武装強化を通じて日本の足元の防衛プレッシャーをダイレクトに跳ね上げている構造の証明。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KdDRLUVZTcEVlQzZiZTZzNWdta0ZMM1B3ZE4xMW9GalY3cS1Na21qeVNJNHhhaGotSUFtZ2F2LVNHRmVFdW5CSmNta2dIdnpyZmp0cnF3?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-21",
+    "theme": "地政学",
+    "score": 6,
+    "title": "北露軍事協力の深化と核技術提供の疑惑",
+    "summary": "北朝鮮とロシアの軍事同盟化が進み、国連制裁の骨抜きと核技術提供への警戒感が強まる。両国の結びつきがアジアの安全保障に深刻なリスクをもたらしている。",
+    "labo_memo": "北朝鮮が裏の漁夫の利でちゃっかり技術と外貨を稼ぐ最悪の構図であり、日本側の防衛・エネルギーのタイムリミットを急速に縮める外圧となる。",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yWERYb0hWVHVFa0JHd3ZEX2hMTXh2SXdhT09SZVJIejNOVWI5Vm9jTG1OMkxNalJjNWZWdTd2M1NvTnpRZ0VDV1NFX2NUQQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-19",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "EV向け全固体電池の量産化が相次ぐ中、トヨタは優位性を維持できるか",
+    "summary": "世界各国で全固体電池の量産化に向けた動きが加速する中、先行するトヨタのポジションと競合の突き上げを専門メディアが分析。",
+    "labo_memo": "基礎技術の日本 vs スピードと資金の米中という構図がここでも鮮明。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bTB4dEdHVkJsY083dVBVY0djWWRGMGpMU29GZXBIYUlnWVQzX1JXRUNKNnNIY2Q0ZWF5T3VPWXF6SHZDOFNLTkROdWRXZTlhNGU0QzhnZHpqdzZQNnVCT01PMjV1MTQ?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-06-17",
     "theme": "核融合",
     "score": 4,
@@ -1070,6 +1585,36 @@
     "title_en": "Fusion Energy - US Department of Energy",
     "summary_en": "Official portal information on fusion energy policies and related programs by the US Department of Energy.",
     "labo_memo_en": "Fundamental infrastructure for US national strategy. The source of heavy budget allocations aimed at directly powering AI."
+  },
+  {
+    "date": "2026-06-17",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "トヨタの全固体電池ロードマップ：現実と噂の検証",
+    "summary": "次世代EVの切り札とされるトヨタの全固体電池開発について、現実的なスケジュールと噂の乖離を検証する記事。",
+    "labo_memo": "期待先行の技術だが、量産スノーボールの起爆剤になるかはまだ慎重に見極める必要がある。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WlJRdy1GREFlUmtySFdxZHBTc0xMZzVxbkVubTQ5emlISHRIR0hTTGg0WmMwekxycDdDd0daeTlFYjM2Tkp4NEEyZElndjJscDN6YnBHTEYtZVIxQ1BoMGFnTmU1eEk?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-08",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "住友鉱山と双日、東南アジアをターゲットにした「脱・中国レアアース」模索",
+    "summary": "中国依存からの脱却を目指し、住友鉱山や双日が東南アジアでの調達ルート開拓へ動く。自由市場を避けた別枠の安全保障調達の模索。",
+    "labo_memo": "中国に頼らない別経済圏を作るための泥臭い外堀埋め。",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWWZoOEtLYVRVVmUxV2Y4SE1WZGgySmxBdXNNdnZIMWtLcDJZcjhSMGV3SjZ3dVJVdjZQb3UzYkJoME1DdExGM0lhb3pwU3B1VEd3bzEyMk1WTUk?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-06-03",
+    "theme": "地政学",
+    "score": 6,
+    "title": "台湾マネーなぜ熊本に殺到？ 原因はTSMCだけじゃない「避難」の動き",
+    "summary": "TSMC進出にとどまらず、地政学的リスクを避けて台湾の資本や人材が熊本周辺へ続々と流入している実態をレポート。",
+    "labo_memo": "熊本・大牟田周辺の衣食住や不動産マーケットが、文字通り台湾マネーによって異次元に書き換わっている。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1na3lYcldaUnBYN0hkUEpJeHZzNDdCNVI3bldJX3ZWbEZHNi0yVmdPRkZwVTdSMkUyWjI5M1poR2lLRmVFT3pESFlfVU5mQUtHMi0tdnpsZGFKWXNtZ0RXOWllUkI5U3c?oc=5",
+    "analyzed": false
   },
   {
     "date": "2026-06-01",
@@ -1100,6 +1645,26 @@
     "labo_memo_en": "The structural destiny of an island nation devoid of land resources, forcing it to look toward the sea."
   },
   {
+    "date": "2026-05-01",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "ゲームチェンジャー「南鳥島レアアース泥」 構造的課題から見る脱中国の難しさ",
+    "summary": "東大の専門家が南鳥島泥のポテンシャルと、それを阻むサプライチェーンの現実を解説。技術があっても経済合理性の壁が立ち塞がる。",
+    "labo_memo": "浪漫で終わらせず、国家予算と規制で無理やりルートを通す覚悟が必要。",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54NUl6VVhHUG0zNm1PUmUzUTI5eHgyZFU3YTl1NWtRbWxWS2Vzd1N1TEh3SFE4YVN5dkFxRkVTWG5FUDVLVUNTNXhmajJQeW02?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-04-21",
+    "theme": "核融合",
+    "score": 6,
+    "title": "2030年代の実用発電を目指す日本発スタートアップの挑戦（エネフロ解説）",
+    "summary": "日本発の核融合ベンチャーの動向と、2030年代実用化に向けたロードマップを分かりやすく整理。",
+    "labo_memo": "綺麗にまとまっているが、米中の「お金の暴力と破れかぶれの突貫炉」にどう対抗するかの視点が欲しい。",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aWjhIRXc5eWtTZGFBbUd1MDFKUU9NSTR0Zm5NcWRXQ09KMmN5TVFJTFI1cTFibVlVRTJtM3hJTkFEY0M2R1gyMUN3dFNVdw?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-03-01",
     "theme": "南鳥島レアアース",
     "score": 9,
@@ -1128,6 +1693,46 @@
     "labo_memo_en": "China's high-stakes 'death game'—lose, and 1.4 billion people become boiled frogs trapped inside a fortress of self-imposed isolation."
   },
   {
+    "date": "2026-02-28",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "政府、中国依存度ゼロへアフリカでのレアアース鉱山開発計画を始動",
+    "summary": "南鳥島沖の開発と並行し、政府主導でアフリカでの鉱山開発を支援。中国のサプライチェーン支配を迂回する多角的な包囲網の形成。",
+    "labo_memo": "南鳥島だけでなくアフリカも押さえる二段構えの資源安全保障。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9paE1UYlRETzc3LW5SVDdfV1FPanhtOTZ3NnF0anBOby00TW10TUItLXZHUXU0MHdPdlc1RTY1RzJwbklDbFBsczRWUXhWMG9HVUFGMnhfWENLMDgwa3k3LVJkbHI0X28?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-02-13",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "三井金属、九州にレアアース研究拠点を開設 南鳥島資源の供給網強化へ",
+    "summary": "三井金属が九州に南鳥島沖レアアースの供給網強化に向けた研究拠点を新設。マクロから超ローカルへの着地として九州が実務のハブ化。",
+    "labo_memo": "九州（熊本・大牟田周辺）が脱中国サプライチェーンの最前線基地に化す。",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84UXEycVpyZFQxR1VScXpSUjlnRWphLThFRkhtVlBnWklZbnhqc0dnNzE1aXhNcHhDR3ZLR09mWHBaaHJId2dvYmFPU1FsWGtIdUV1ODZVUExIY3FYRGx4c0FrWEZWX0hici0zZw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-02-04",
+    "theme": "地政学",
+    "score": 8,
+    "title": "TSMCが熊本での3ナノ半導体生産計画前倒し、2028年までに関係者",
+    "summary": "熊本工場での先端3ナノ半導体の生産開始時期を2028年までに前倒しする方針が関係者への取材で判明。",
+    "labo_memo": "世界的なAI需要の爆発に合わせ、日本のインフラと行政が驚異的なスピードで前倒し適応させられている。",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wWHhhWVZoVWpJMXMzcmo4SjVWMUtmLUljdWFSQU5Ra2F3bWxUUU1QeExscVkzYllqMzMxRjN4eHBUeXhrSUJScGRqS0QzV2ItNHBicndkbjVqeVduS1A1WHNhOGpyR0hBZUYwbGpMLUNPZU1qZ1Bz?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-02-03",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "重要鉱物のサプライチェーン、なぜ「脱・中国依存」は一筋縄ではいかないのか",
+    "summary": "圧倒的な精錬シェアとコスト競争力を握る中国からの離脱が困難な理由を解説。自由市場の論理では中国のダンピングに太刀打ちできない現実。",
+    "labo_memo": "経済ナチス化を恐れず、非効率でも別枠の採算構造を作るしかない。",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wZ0hVcGJ6SGxjbnRIWExhUzNZOGlnYUk4aHUwTDhnUVZFTWVPZGwyV0hSdkx1WWd4S3p2S3AzVWtSeDlzSTU4UzBEWU9DMnc2XzRxUm1pLXB2ZFFQRm9ZYVAzUVIxVGhFSko4REliTFFkVmEwYlpj?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-02-02",
     "theme": "南鳥島レアアース",
     "score": 5,
@@ -1140,6 +1745,16 @@
     "title_en": "Japan Recovers Rare Earth-Rich Mud from Seabed to Reduce Dependence on China",
     "summary_en": "The Associated Press details Japan's successful retrieval of rare earth mud from the ocean floor, aimed at lowering its reliance on China.",
     "labo_memo_en": "Shifting from the technical demonstration phase into infrastructure investment for social implementation and commercialization."
+  },
+  {
+    "date": "2025-09-04",
+    "theme": "地政学",
+    "score": 6,
+    "title": "「半導体のキーパーソン」台湾・劉鏡清氏単独インタビュー、台湾有事と半導体",
+    "summary": "台湾の要人が台湾有事のリスクや世界の半導体産業の未来について本音を語ったインタビュー記事。",
+    "labo_memo": "当事者たちが語る「降りられないデスゲーム」のリアルな温度感がここに詰まっている。",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90cU5RS0gzWUhlQVltZXhjMDBRbzUxTWFjZ1l1alkxc3VqYmVWUlhCbTV4NlA0RGtpX0xiNzM0dXBVeUhSbm9CSE5pVVhCZ0RzdXNmb1hYU1VPTnhWZWd2cGotUmZmRWpfcC1mVWt2d0hCQ2Nqd1h5M19KWnc?oc=5",
+    "analyzed": false
   },
   {
     "date": "2025-06-01",
@@ -1336,6 +1951,16 @@
     "title_en": "Toyota Announces Breakthrough in Solid-State Battery 'Liquefaction' Technology and 2027-2028 Commercialization Roadmap",
     "summary_en": "Announcing a technological breakthrough in the manufacturing process that drastically enhances battery durability, Toyota redefined its schedule, pulling forward the market launch of solid-state battery-powered EVs to 2027–2028.",
     "labo_memo_en": "A high-stakes bluff to shake off skeptical market views. Victory or defeat will be decided only when the actual hardware hits the market."
+  },
+  {
+    "date": "2023-04-25",
+    "theme": "地政学",
+    "score": 5,
+    "title": "台湾有事でTSMCはどうなる？米中覇権争いの結末『半導体戦争』著者の予測",
+    "summary": "世界的ベストセラー『半導体戦争』の著者が、台湾有事におけるTSMCの運命と米中衝突の結末を読み解く。",
+    "labo_memo": "万が一の際、シリコンのサプライチェーンがいかに脆い砂上の楼閣であるかを再認識させられる。",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0ydGg0Zi1aMUdfbVhLQVdmR0hRRkFLd1NCMnZaWEhlWjhoQ1NpU2NLaHBkOGdIWklUYjc2LUMtT0VuX05jRzNleW5OTko?oc=5",
+    "analyzed": false
   },
   {
     "date": "2023-04-01",
