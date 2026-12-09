@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CO2の「万能レゴブロック」化と人工ガソリン・食の革命：作れるもの／作れないものの二極化 | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-cross">
+  <div class="meta"><span class="date-badge">2026-12-09</span> <span class="tag">クロス分析</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
+  <h1>CO2の「万能レゴブロック」化と人工ガソリン・食の革命：作れるもの／作れないものの二極化</h1>
+  <audio controls src="/audio/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution.mp3"></audio>
+  <h3>CO2が悪者から「万能レゴブロック」へ変わる日</h3>
+<p>これまでの脱炭素論争は「いかにCO2を減らすか」という引き算の思想で縛られていた。しかし、約10年後（2035年前後）から実用化が始まる核融合炉の無限電力が、その常識を根底からひっくり返す。電力コストの壁によってこれまで採算が合わなかった大気直接回収（DAC）が一気に現実味を帯び、大気中のCO2から炭素と酸素を取り出し、海水の電気分解による水素と組み合わせることで、石油を1滴も掘らずにプラスチック、化学繊維、合成ゴム、そして人工ガソリン（e-fuel）を無限に生み出す「カーボン・リサイクル」の時代が到来する。</p>
+<h3>「作れるもの」と「代わりがきかないもの」の二極化</h3>
+<p>この文明のパラダイムシフトによって、未来の資源構造は「作れるもの」と「絶対に代わりがきかないもの」の2つに完全に二極化する。</p>
+<p>1. <strong>無限に増やせるもの（炭素ベース・ソフト側）</strong>：エネルギー、燃料、プラスチック、繊維、食料原料。これらは核融合の電力と空気中のCO2さえあれば無限に合成できるため、将来的には完全にコモディティ化し、生存コストを劇的に押し下げる。</p>
+<p>2. <strong>絶対に代わりがきかないもの（金属・レアメタルベース・ハード側）</strong>：リチウム、コバルト、ネオジム、半導体基板、超伝導素材。これらは原子そのものであり、化学合成では絶対に代わりがきかないため、未来社会でも別格の価値を持ち続ける。ただし、無限の電力があれば都市鉱山や海水からの「100%完全リサイクル」が可能になり、資源争奪戦のルールそのものが書き換わる。</p>
+<h3>人工ガソリンの「ステルス粗利」と食料革命の現実</h3>
+<p>人工ガソリン（e-fuel）は、水素スタンドのような新規インフラを必要とせず、既存の地下タンクや給油ノズルをそのまま使える「ドロップイン燃料」であるため、切り替えコストがほぼゼロという圧倒的な強みを持つ。しかし、原価がどれほど下がっても、国はこれまでの開発費回収やガソリン税財源を守るため、裏で安い人工ガソリンを混ぜつつ店頭価格を据え置く「ステルス粗利」の期間が数年間続くことになる。大幅な値下げは、政権崩壊手前のガス抜きカードとしてしか切られない。</p>
+<p>また、食料の分野でも同様の二極化が進む。背が低く鮮度が命の葉物野菜やイチゴ、陸上養殖は、国内の無人・垂直農場（棚型工場）で100%自給される。最初は激しい価格競争（消耗戦）が起きるが、数社に集約された後は「1玉80〜100円前後」の暗黙の価格維持に落ち着く。一方で、小麦やトウモロコシのように効率の悪い作物は平時は海外から激安輸入し、有事のみCO2＋水＋核融合電力の「化学合成食料」でバックアップするハイブリッド戦略が採られる。</p>
+<h3>30〜40年後の食と社会の完全分離</h3>
+<p>30〜40年後（2056〜2066年頃）には青色LEDと培養肉・分子合成技術が融合し、平日の「作業としての栄養補給（充電感覚の数十円ゼリー）」と、休日の「娯楽としての本物の料理」へと、食の役割が完全に分離する。無限電力とカーボン・リサイクルが生み出すのは、資源の枯渇におびえる「茹でガエル状態」の社会ではなく、物質の制約から解放された新たな階層化とサバイバルの現実である。</p>
+  <h2>一次ソース</h2>
+  <ul></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>

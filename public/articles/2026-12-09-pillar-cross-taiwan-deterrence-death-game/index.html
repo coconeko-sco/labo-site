@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台湾有事の「確率低下」逆転仮説：核融合・AIデスゲームとシリコンの盾のリアル | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-09-pillar-cross-taiwan-deterrence-death-game/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-cross">
+  <div class="meta"><span class="date-badge">2026-12-09</span> <span class="tag">クロス分析</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
+  <h1>台湾有事の「確率低下」逆転仮説：核融合・AIデスゲームとシリコンの盾のリアル</h1>
+  <audio controls src="/audio/2026-12-09-pillar-cross-taiwan-deterrence-death-game.mp3"></audio>
+  <h3>全体像の整理：戦争より「デスゲーム」を選ばざるを得ない中国</h3>
+<p>これまで「台湾有事は今すぐ起きる」と叫ばれてきたが、足元の地政学と技術の力学は静かな変異を起こしている。中国は経済失速と不良債権の爆発という内側の極端な疲弊を抱えており、習近平体制は統制と安全保障優先への転換を余儀なくされている。そんな中、日米がAIと核融合という「3大テーマ」へ巨額の国家予算を投じ始めた。ここで中国が負ければ、統治正当性の喪失と人口減少のタイムリミットが重なり、ソ連型衰退（国家システムの焼き付き）へ一直線に落ち込む。この「降りられないデスゲーム」に焦った中国は、リスクの高い軍事侵攻よりも、AI・核融合レースへリソースを吸い寄せざるを得なくなっている。皮肉にも、これが台湾有事の「確率低下」を引き起こす強力な抑止力として働き始めている。</p>
+<h3>物理・経済の裏構造：シリコンの盾と日台半導体の棲み分け</h3>
+<p>中国の武力侵攻を思いとどまらせているもう一つの要因が「シリコンの盾」の構造的深化だ。台湾本家のTSMCが握る最先端（2nm〜3nm）は、世界のAIとスマホを支える絶対不可侵の要塞である。さらに、日本国内では「熊本TSMC（12nm〜40nm）」が日本の製造業を止めない実利ラインとして稼働し、北海道の「ラピダス（千歳・2nm）」が中国から最も遠い物理的距離を活かした二重の保険として機能している。もし中国が無理やり侵攻すれば、工場爆破やキルスイッチによる無力化だけでなく、西側からの完全金融遮断によって自国のAI・核融合レースからの脱落が確定する。グレーゾーン戦略（アナコンダ戦略）で海を塞ごうにも、自国の港や経済も同時にブーメランとして死ぬため、派手な実力行使に踏み切れない。</p>
+<h3>成功シナリオ：核融合がもたらす抑止の完成と「巨大な鎖国要塞」</h3>
+<p>もしこのまま日米がサプライチェーンを完全に切り離し（完全デカップリング）、約10年後の2035年前後からアメリカがトカマク型データセンター直結炉を稼働させ、約15年後の2040年前後に日本がヘリカル型の商用初号機を投入できれば、物理的帝国主義の時代は完全に終わる。海水から無限のエネルギーが得られる世界では、中東の石油やシーレーンを武力で握る意味が消え失せる。中国側も、仮に覇権を逃したとしても、核融合によるエネルギー自給さえ完成すれば14億人が国内完結型で生き残る「巨大な鎖国要塞」として体制を維持できるため、お互いに「戦争するより技術とエネルギーで生き残る方が合理的」という冷徹なゲーム均衡に収まる。</p>
+<h3>リスクと代替案：独裁政権の暴発リスクと「お役所仕事」の罠</h3>
+<p>もちろん楽観視は禁物である。独裁政権特有の「情報の歪み」や「振り上げた手を下ろせない建前」により、最悪のタイミングで偶発的な暴発が起きるリスクはゼロにならない。また、最大の敵は海外の脅威ではなく、日本国内固有の「お役所仕事・保身・合意形成の遅さ」である。米国のハシゴ外し対策として、初期投資を回収した後に都市鉱山100%完全リサイクルへスムーズに接続できるかどうかが、日本の国家存続を分ける最後の分水嶺となる。</p>
+  <h2>一次ソース</h2>
+  <ul></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>
