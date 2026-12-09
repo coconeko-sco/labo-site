@@ -8,7 +8,7 @@
   :root {
     --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
     --accent:#38bdf8; --border:#334155;
-    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
   }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
   header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
@@ -25,6 +25,7 @@
   .card.theme-rare { border-left-color:var(--c-rare); }
   .card.theme-fusion { border-left-color:var(--c-fusion); }
   .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
 
   .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
   .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
@@ -32,8 +33,10 @@
   .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
   .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
   .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
   .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
 
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
   .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
   .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
   .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
@@ -47,6 +50,7 @@
   .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
   .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
   .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
 
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
@@ -94,7 +98,7 @@
 <main class="wrap">
 
 <div class="card theme-battery">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h1>「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地</h1>
   <audio controls src="/audio/2026-12-08-solid-state-battery-geopolitical-race-202612.mp3"></audio>
   <h2>事実の整理：特許総合力とモジュール実装のリアル</h2>

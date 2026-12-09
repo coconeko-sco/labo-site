@@ -8,7 +8,7 @@
   :root {
     --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
     --accent:#38bdf8; --border:#334155;
-    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
   }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
   header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
@@ -25,6 +25,7 @@
   .card.theme-rare { border-left-color:var(--c-rare); }
   .card.theme-fusion { border-left-color:var(--c-fusion); }
   .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
 
   .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
   .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
@@ -32,8 +33,10 @@
   .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
   .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
   .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
   .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
 
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
   .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
   .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
   .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
@@ -47,6 +50,7 @@
   .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
   .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
   .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
 
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
@@ -121,7 +125,7 @@
   <h3>核融合発電、世界で開発競争加速／欧州、２施設着工を表明</h3>
   <p>欧州が核融合発電の新たな戦略のもと、2つの施設の着工を表明した。AIデータセンターの膨大な電力需要に対応するため、世界的な開発スピードが一段と加速している。</p>
   <div class="memo">💡 ラボの一言：AIの進化と核融合電力が直結する「降りられないデスゲーム」の象徴。西側全体の巨額投資が強制加速している。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yZDJHT29US3dBX2tIMEZBY2xIQlYxMTNiNTJqV1UwWHU0bnBjN25FNkV3VTR0dU44cHYzdGNhMzF2clBLOEV2XzJud2hISTJnNUZvZXFjdw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yZDJHT29US3dBX2tIMEZBY2xIQlYxMTNiNTJqV1UwWHU0bnBjN25FNkV3VTR0dU44cHYzdGNhMzF2clBLOEV2XzJud2hISTJnNUZvZXFjdw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="8">
@@ -133,7 +137,7 @@
   <h3>【全固体電池関連技術】グローバルスコア総合力 トップ3はトヨタ自動車、パナソニックHD、LG ENERGY SOLUTION</h3>
   <p>全固体電池に関するグローバル特許・技術の総合力ランキングで、トヨタ自動車とパナソニックHDが上位を占めた。次世代EVやヒューマノイドロボット向けの心臓部を巡る知財覇権争いが続いている。</p>
   <div class="memo">💡 ラボの一言：シリコンの盾を守り抜くための技術的優位。中国のダンピングに対抗する数少ない牙城。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQ2JvcXRLclhVMEVGZU1lbnk3LTRkQ1ItVjl5ZGZrd1l0VDBoeGd1TGctWXVnUks1OWZwbGVHR2REZDZGWlFITTBnNVl6U1loMHRTTm9QTkxoaVNpVU9sMlo4VFh0RXA1aTZDS19PRHM0UUU?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQ2JvcXRLclhVMEVGZU1lbnk3LTRkQ1ItVjl5ZGZrd1l0VDBoeGd1TGctWXVnUks1OWZwbGVHR2REZDZGWlFITTBnNVl6U1loMHRTTm9QTkxoaVNpVU9sMlo4VFh0RXA1aTZDS19PRHM0UUU?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="6">
@@ -169,7 +173,7 @@
   <h3>マクセルの社員が、公益社団法人 電気化学会 電池技術委員会主催の電池討論会にて「電池技術委員会賞」を受賞</h3>
   <p>マクセルの研究員が電池技術に関する功績で学会賞を受賞し、技術的蓄積が評価された。</p>
   <div class="memo">💡 ラボの一言：現場の地道な技術者の努力には敬意を表すが、国全体のスピード感とマネーの桁が足りない。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1CM3VXOGduQ0RpdTdkSzE3ZkV2UFQ0MEwzLW1EX3RUSUh2SVZpc01vZ0t0LW1QOWsxZ1NRUjBSVHlERnY2X2pIX0pMNXhXMFZhNWNvUXE4WHo5OGNKQUc2eDBLejNDd3YwVlVMam84b0xydw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1CM3VXOGduQ0RpdTdkSzE3ZkV2UFQ0MEwzLW1EX3RUSUh2SVZpc01vZ0t0LW1QOWsxZ1NRUjBSVHlERnY2X2pIX0pMNXhXMFZhNWNvUXE4WHo5OGNKQUc2eDBLejNDd3YwVlVMam84b0xydw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="7">
@@ -253,7 +257,7 @@
   <h3>中国、2030年までの全固体電池量産を目指す――CATLはその困難さを熟知</h3>
   <p>中国が2030年までの全固体電池の量産化を掲げる中、CATLなどの主要企業はその技術的困難さと製造の壁を認めている。単純な「お金の暴力」だけでは解決できない物理の壁が立ちはだかる。</p>
   <div class="memo">💡 ラボの一言：中国の内側が抱える疲弊と、一筋縄ではいかないマテリアルサイエンスの限界を示す好例。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMHdSSlB5c2FveWEyOVpRWkdLcE53TkMybEtsSDNVVWhpVzhETTkzWEgzYjB3a05BZXk1S09MbGcyRmhYdThQNUxiRGJvclV0X1BUWnBnRlgtclFNajFLNmxvY1puS2I0ejJrOVpFTDdCcGFFdlE?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMHdSSlB5c2FveWEyOVpRWkdLcE53TkMybEtsSDNVVWhpVzhETTkzWEgzYjB3a05BZXk1S09MbGcyRmhYdThQNUxiRGJvclV0X1BUWnBnRlgtclFNajFLNmxvY1puS2I0ejJrOVpFTDdCcGFFdlE?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="8">
@@ -265,7 +269,7 @@
   <h3>核融合発電の重要金属「ベリリウム」製造販売の共同事業検討へ 大平洋金属とMiRESSOが基本合意 青森県</h3>
   <p>大平洋金属とMiRESSOが青森県を拠点に、核融合炉に不可欠な重要金属「ベリリウム」の製造販売に向けた共同事業の検討を開始した。炉壁やブランキング等に必須となる国産の素材サプライチェーン構築に向けた具体的な一歩。</p>
   <div class="memo">💡 ラボの一言：「日本が素材を止めれば作れない」という甘えを捨て、実用炉のハードウェアを支える不可欠な下請けの王様を固める布石。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRUdkx2YWVUcG0tcFRiblhuOWJIdkJyVFE1UHdidHBuNGFlY2duSVAycFhub2RJejdRbDZDbGV6RHpvNGVNcEdtX1g4dmJuUnRYa3BSemlLY1VxZnZEcWY3bTBTR1ZGZ0djY3ZFN05ONFQ1R3F2d2VrYk40eWM?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fast-alliance-beryllium-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRUdkx2YWVUcG0tcFRiblhuOWJIdkJyVFE1UHdidHBuNGFlY2duSVAycFhub2RJejdRbDZDbGV6RHpvNGVNcEdtX1g4dmJuUnRYa3BSemlLY1VxZnZEcWY3bTBTR1ZGZ0djY3ZFN05ONFQ1R3F2d2VrYk40eWM?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fast-alliance-beryllium-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="7">
@@ -277,7 +281,7 @@
   <h3>サムスン、ヒューマノイドに全固体電池…ロボットで先に「夢のバッテリー」韓中競争</h3>
   <p>サムスン電子をはじめとする韓国勢が、EV市場に先駆けてヒューマノイドロボット向けに全固体電池の投入を急ぐ動きを加速させている。中韓の激しい開発競争の中で、いかに早期に実用環境へモジュールを組み込むかが焦点となっている。</p>
   <div class="memo">💡 ラボの一言：「力技のAI」から「省電力エッジAI×ロボット」への移行を見据え、バッテリーの主導権争いがロボット領域へシフトしている。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uay1YeFVESlBZMkw2RnYyRnVIWlFQaGpLNUJ2UXdxaUwyMW9hT0dqSXd3SFpYell2cEdLUGV0emdjb04tVTBXTUZzemRzYkpIaVhnV2NmdFdVSU5m?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uay1YeFVESlBZMkw2RnYyRnVIWlFQaGpLNUJ2UXdxaUwyMW9hT0dqSXd3SFpYell2cEdLUGV0emdjb04tVTBXTUZzemRzYkpIaVhnV2NmdFdVSU5m?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="6">
@@ -301,7 +305,7 @@
   <h3>トヨタの航続距離1,200km超の全固体電池、その本当のストーリー</h3>
   <p>トヨタが掲げる長航続距離の全固体電池の現実味と開発の裏側について海外メディアが解説。</p>
   <div class="memo">💡 ラボの一言：期待値ばかり先行しているが、いつ量産ラインに乗り、コスト競争力を持つかが全ての鍵。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOMllaeHhLb09OajZ3TXNRM2M0OGJhVk5yY1U1cFJ5bkRoaW1pNktyTzdLNVRsaGwxeHBCYzhaS1VZSkhYVUhyTV9OdktLOUR5WDBNSmFhakRWZjRURkRQYlg0RnE3Zk50SVk1S2t0dXIxQi1qaHotbld3WTd4TDE5MVdB?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOMllaeHhLb09OajZ3TXNRM2M0OGJhVk5yY1U1cFJ5bkRoaW1pNktyTzdLNVRsaGwxeHBCYzhaS1VZSkhYVUhyTV9OdktLOUR5WDBNSmFhakRWZjRURkRQYlg0RnE3Zk50SVk1S2t0dXIxQi1qaHotbld3WTd4TDE5MVdB?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="4">
@@ -313,7 +317,7 @@
   <h3>全固体電池とは何か、なぜ今これほど注目されているのか？</h3>
   <p>次世代バッテリーの本命とされる全固体電池の基本仕組みと業界の熱狂の理由を総括。</p>
   <div class="memo">💡 ラボの一言：EVのゲームチェンジャー。だが製造プロセスの壁を越えられないと絵に描った餅に終わる。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW45VlFsZmxrcU9vRVZ4UzZfVldTY3B5Y0p4bEI3Wm5ub2lSX0pPM1pweFcxV21FYUtfdzdiUUh2OVhiZnNZTnZTUlpnNERWZG1rSjJKUjJtZEpDTzdXNC1Ib1FRMnFDRkZFdEw2Z3RRVFVrYk51Y2xsbkRMVnNqNkkwbmxHVlpsSnlTQ0Z1cFI?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW45VlFsZmxrcU9vRVZ4UzZfVldTY3B5Y0p4bEI3Wm5ub2lSX0pPM1pweFcxV21FYUtfdzdiUUh2OVhiZnNZTnZTUlpnNERWZG1rSjJKUjJtZEpDTzdXNC1Ib1FRMnFDRkZFdEw2Z3RRVFVrYk51Y2xsbkRMVnNqNkkwbmxHVlpsSnlTQ0Z1cFI?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="6">
@@ -326,7 +330,7 @@
   <p>電池開発のFactorialが大手自動車メーカーとの提携を新たに発表し、次世代電池の実用化を急ぐ。
 サプライチェーンの再編と技術囲い込みの動きが活発化。</p>
   <div class="memo">💡 ラボの一言：提携網から外れたプレイヤーは、将来的にチャイナ・スタンダードか西側の買い手市場で下請け化する運命。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="4">
@@ -339,7 +343,7 @@
   <p>新興バイクメーカーが全固体電池の搭載を謳う電動車両の販売計画を表明したものの、条件や制約が存在する。
 ニッチ市場からのボトムアップな実装テストの動き。</p>
   <div class="memo">💡 ラボの一言：まずは小規模モビリティやエッジデバイスから実証の数とデータを稼ぐフェーズ。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWl3N2pMYjc5blBKMUI2cDBybnE0VGFrajJ5aW50MGd1eGxaWG10NDRNbnZ6Zzdya3dPaWRXWXBLRUlqb2gtclBHZExqY1pXb1RnZlh1Njkwa2Fkdmpac0I4djhUOGdkQk1qN1Zib21JM0kzdXV2Skpzd0JwZGVfalNRRmhYRnBiOElIYVBLN3R5cTE2aG9hQXpwS3J1TnQ4QmxEcnluNmlDMHdtZHpvNWpkMnNWSHpwMWh0UTdXN2hHNTE5ekZsRDZXcnU4emtpS292Q0VB?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWl3N2pMYjc5blBKMUI2cDBybnE0VGFrajJ5aW50MGd1eGxaWG10NDRNbnZ6Zzdya3dPaWRXWXBLRUlqb2gtclBHZExqY1pXb1RnZlh1Njkwa2Fkdmpac0I4djhUOGdkQk1qN1Zib21JM0kzdXV2Skpzd0JwZGVfalNRRmhYRnBiOElIYVBLN3R5cTE2aG9hQXpwS3J1TnQ4QmxEcnluNmlDMHdtZHpvNWpkMnNWSHpwMWh0UTdXN2hHNTE5ekZsRDZXcnU4emtpS292Q0VB?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="6">
@@ -375,7 +379,7 @@
   <h3>核融合発電に57社が参画、総事業費1兆円規模の計画で民間企業はどこまでリスクを負うのか</h3>
   <p>日本国内で57社が参画する総事業費1兆円規模の核融合発電プロジェクトが動き出す。民間企業が背負うリスクやサプライチェーンの役割分担が問われる中、次世代エネルギーの主導権争いが本格化している。</p>
   <div class="memo">💡 ラボの一言：米中のトカマク型突貫レースとは一線を画し、日本が目指す「ヘリカル型」の胴元プラットフォーマーへの布石。茹でガエル状態を回避できるか。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSFhPdjQ3aFU1Y0pXa1hmZ0U2QWpuVG54bHQ3LUpoXzFmVVEyVzZhUkxnaU5tYTd2UGxVMV95d1oxUnZZZWF2NWM3cEhmWWRIdGIxSjFB?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSFhPdjQ3aFU1Y0pXa1hmZ0U2QWpuVG54bHQ3LUpoXzFmVVEyVzZhUkxnaU5tYTd2UGxVMV95d1oxUnZZZWF2NWM3cEhmWWRIdGIxSjFB?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="6">
@@ -388,7 +392,7 @@
   <p>多くの企業が全固体EV電池の実用化に苦戦しており、量産化へのハードルの高さが浮き彫りになっている。
 技術的なブレイクスルーと製造プロセスの確立にはまだ時間がかかる見込み。</p>
   <div class="memo">💡 ラボの一言：綺麗事のロードマップでは乗り切れない、物理の壁という「降りられないデスゲーム」。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmpiNE9XaXZwZ3ZEclFyOE02b1gtemxTbGNabGZKYURoWURMTEdGbXBBNkwwU083WldELVgwQkk3LVVDckVCMGxaTjNaXzVRamZ0R3RTdWJ6YXVRTWhrR1BiYUVCTVh3YXdjaTlHMWxneFA1WmpGeGdOQ1FBSkliSDJnRENFalo4Ukdn?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmpiNE9XaXZwZ3ZEclFyOE02b1gtemxTbGNabGZKYURoWURMTEdGbXBBNkwwU083WldELVgwQkk3LVVDckVCMGxaTjNaXzVRamZ0R3RTdWJ6YXVRTWhrR1BiYUVCTVh3YXdjaTlHMWxneFA1WmpGeGdOQ1FBSkliSDJnRENFalo4Ukdn?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="8">
@@ -400,7 +404,7 @@
   <h3>中西副長官「日本の技術が世界を支える分野と痛感」核融合発電技術を視察</h3>
   <p>政府高官が国内の核融合開発拠点を相次いで視察し、国家戦略としてのバックアップを強調した。部品供給から実証フェーズへと移行する日本のサプライチェーンに注目が集まる。</p>
   <div class="memo">💡 ラボの一言：「部品の下請け」で終わるリスクと、ヘリカル型で胴元を取るための政治的意志の擦り合わせ局面。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE84cHF3ODA3VE9rdmVzVVp1b3kwS3FCd1AtQ3dzQy1WR05sbG85ZmdRTWVnNWljVnNUYThiS2YtVXUta1Zzc2U0RWFvaU5QRVNZcTB3WXFZZ2dpM1lYcnJlZFlwc3AzUzhFUnFBUkotS0pwd9IBd0FVX3lxTFBYdU5WWnJRMlFhWEpUbHN4MzJoWEJSVmU1MWFSMk1tcFVpc1RGVXlmODdBb1NvOE1wdlkwNlk1bXdUSUw4MG1fR05qNHRLRS1VQThDbEpCd3NDc3ZIdnRVZ280bEs4RzMxYlNxWmdyQWNSb2NWYzlv?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE84cHF3ODA3VE9rdmVzVVp1b3kwS3FCd1AtQ3dzQy1WR05sbG85ZmdRTWVnNWljVnNUYThiS2YtVXUta1Zzc2U0RWFvaU5QRVNZcTB3WXFZZ2dpM1lYcnJlZFlwc3AzUzhFUnFBUkotS0pwd9IBd0FVX3lxTFBYdU5WWnJRMlFhWEpUbHN4MzJoWEJSVmU1MWFSMk1tcFVpc1RGVXlmODdBb1NvOE1wdlkwNlk1bXdUSUw4MG1fR05qNHRLRS1VQThDbEpCd3NDc3ZIdnRVZ280bEs4RzMxYlNxWmdyQWNSb2NWYzlv?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="5">
@@ -472,7 +476,7 @@
   <h3>日本が3千億円投じ南鳥島レアアース開発、5カ年計画で中国依存脱却を目指す</h3>
   <p>日本政府は南鳥島沖のレアアース開発に向け、5カ年計画で3000億円規模の国家プロジェクトを本格始動させる。中国の資源支配とダンピングによる経済的な首締めから脱却し、国産サプライチェーンの構築を急ぐ。</p>
   <div class="memo">💡 ラボの一言：「お金の暴力」を仕掛ける中国の足元を断ち切るため、日本がようやく実務的なデカップリングに舵を切った。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVTBOMGhYWEtDZ3JZYTdZZ2JlXzZwNE96ZHZ2UlRDZ2tuR3V5dlg2VzRfSV9SV3BZOVhLdmIyaGNjRE52ZEp2bXFMNXd6bkVLZUM3NEg3VFpoSWFGWGxodDBucHhlV0hPNUFkWlhPd3FoaHdr?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVTBOMGhYWEtDZ3JZYTdZZ2JlXzZwNE96ZHZ2UlRDZ2tuR3V5dlg2VzRfSV9SV3BZOVhLdmIyaGNjRE52ZEp2bXFMNXd6bkVLZUM3NEg3VFpoSWFGWGxodDBucHhlV0hPNUFkWlhPd3FoaHdr?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="9">
@@ -486,7 +490,7 @@
 水深5,700mからの引き揚げ技術を実証経由から社会実装フェーズへと大きく格上げする。
 中国の経済ナチス化・禁輸リスクに対する決定的な安全保障の掛け捨て保険として本格始動する。</p>
   <div class="memo">💡 ラボの一言：お役所ブレーキを強制解除して国家総動員体制に入る、まさに「落ちない鎖国要塞」への最初の鉄板インフラ投資。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb00tVzMzQVNweEFlRWhfcnVpX0h2OG10T3daZ0x3VHRwYTZwdUZBempZbE9DcmctLWlvQXVCNEZQbTJ4YldKRk5wd3A5UnJOdFpwa2pVNmZRdDB2VVhQdmR4TFpkbXRGVzlqWGRZeW5hbGM1UThWSGlnM0JDS3M?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb00tVzMzQVNweEFlRWhfcnVpX0h2OG10T3daZ0x3VHRwYTZwdUZBempZbE9DcmctLWlvQXVCNEZQbTJ4YldKRk5wd3A5UnJOdFpwa2pVNmZRdDB2VVhQdmR4TFpkbXRGVzlqWGRZeW5hbGM1UThWSGlnM0JDS3M?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="7">
@@ -498,7 +502,7 @@
   <h3>日本、中国依存脱却に向けた5カ年計画で南鳥島のレアアース開発に3,000億円を投入へ</h3>
   <p>日本が中国への依存度引き下げに向け、5カ年計画で南鳥島レアアース開発に3000億円を投じる方針を海外メディアも速報。</p>
   <div class="memo">💡 ラボの一言：海外からも「日本が本気でサプライチェーンのデカップリングに動き出した」と警戒・注目されている。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBubV9wdm5iQ2Y0Mk0wREJPRTRKUE5naU5NeUE0RjlXZWh4VmxuVHNJZ1JaS1dWek8wQnNaUHlUUDFQTkctR3FZZTVBdFQ5b3VIaS16LXJkQmRyQ3JpaFQ4YkpaaWFoTUlpSExRNzJfVTZTcllzU2c?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBubV9wdm5iQ2Y0Mk0wREJPRTRKUE5naU5NeUE0RjlXZWh4VmxuVHNJZ1JaS1dWek8wQnNaUHlUUDFQTkctR3FZZTVBdFQ5b3VIaS16LXJkQmRyQ3JpaFQ4YkpaaWFoTUlpSExRNzJfVTZTcllzU2c?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -510,7 +514,7 @@
   <h3>EU、核融合エネルギー戦略を始動</h3>
   <p>EUが独自の核融合エネルギー戦略を正式に始動させ、研究開発と産業化への舵を切った。</p>
   <div class="memo">💡 ラボの一言：日独のヘリカル型で組む欧州勢も動き出した。米中トカマクの物量作戦に対抗できるか。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="5">
@@ -522,7 +526,7 @@
   <h3>Seoul National Universityと福州大学の共同研究チーム、全固体電池の商用化の障壁「接触難題」を解決</h3>
   <p>韓中の共同研究チームが全固体電池の最大の壁である界面の接触不良問題を解決したと発表。</p>
   <div class="memo">💡 ラボの一言：隣国同士も嫌々ながら手を組んで実用化を急いでいる。日本もうかうかしてられない。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1zRzhXdk0yZ0tObnVvR2hYdkNVTHJHUk0tMmdtWXIwTkRwMC0tNTc3TW1sYUp4aUptTmVQUlBvcExCb1NRMi1NR0lGUkM3dWhfRkRvRm81anlPWl9OUWhMb2VWNWNiR094N0szNTY0QWtPM2t3?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1zRzhXdk0yZ0tObnVvR2hYdkNVTHJHUk0tMmdtWXIwTkRwMC0tNTc3TW1sYUp4aUptTmVQUlBvcExCb1NRMi1NR0lGUkM3dWhfRkRvRm81anlPWl9OUWhMb2VWNWNiR094N0szNTY0QWtPM2t3?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="5">
@@ -546,7 +550,7 @@
   <h3>レアアース開発に3000億円 南鳥島沖、国産化へ加速政府</h3>
   <p>日本政府は南鳥島沖の海底レアアース開発に向け、約3000億円を投じる方針を固めた。中国への依存脱却と国産化を急ぐ国家大規模プロジェクトとして、サプライチェーンの強靭化を狙う。</p>
   <div class="memo">💡 ラボの一言：「お金の暴力」を仕掛ける中国の包囲網を突破するための完全デカップリングへの一歩。足元の九州インフラへの波及も視野に入る。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKdkNhSjlDbVVmZE9SV2xQbUxUVHhVeng0NXJnWTNfb1FnbE51SDJsejBmTDZJZnIyYWZtVEpONEExXzJQc2Y1eHBkdjBydUNBTWgzSGVMNEFSQlRubTRWVjRn?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKdkNhSjlDbVVmZE9SV2xQbUxUVHhVeng0NXJnWTNfb1FnbE51SDJsejBmTDZJZnIyYWZtVEpONEExXzJQc2Y1eHBkdjBydUNBTWgzSGVMNEFSQlRubTRWVjRn?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="8">
@@ -558,7 +562,7 @@
   <h3>エネルギー密度450Wh/kgの硫化物系全固体電池。Factorialがトップ10自動車メーカーと挑む「Solstice」実車パック統合の構造</h3>
   <p>米Factorialがエネルギー密度450Wh/kgを誇る硫化物系全固体電池「Solstice」の自動車メーカー向け実車パック統合プロセスを公開した。EVの航続距離と安全性の限界を突破する次世代モビリティの切り札として実用化が急ピッチで進む。</p>
   <div class="memo">💡 ラボの一言：次世代文明を支えるエネルギーの器として、EVやヒューマノイドの足元を固めるマスト技術。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms2VUtpaE1pRXpKRF9SZEZYdHVSa3BHMWpWVFFyZkZOZkdoNVZzWEFHSEdGcXh2Snh2YVdkdGItSW53RXFmQzRFT2FxTlpBV0tRNEx3VFAxc1pPQ3l2TDY4M0VmTHhrcV9UZjBFSFdQRTVRMmpNU3VwU0IzaTg?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms2VUtpaE1pRXpKRF9SZEZYdHVSa3BHMWpWVFFyZkZOZkdoNVZzWEFHSEdGcXh2Snh2YVdkdGItSW53RXFmQzRFT2FxTlpBV0tRNEx3VFAxc1pPQ3l2TDY4M0VmTHhrcV9UZjBFSFdQRTVRMmpNU3VwU0IzaTg?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="9">
@@ -570,7 +574,7 @@
   <h3>南鳥島レアアース開発 政府投資へ - Yahoo!ニュース</h3>
   <p>政府が南鳥島沖の海底レアアース開発に向け約3000億円を投資する方針を固めた。中国への依存脱却を目指す国家プロジェクトが本格化する。</p>
   <div class="memo">💡 ラボの一言：ついに財務省もブチ切れて国費投入か。中国の「お金の暴力」を跳ね返す完全デカップリングの第一歩。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SmlPUjNwdlVybFNITW1MZHllZndDUm1fRjMxTll0UTRFWjBaNzM0YzdOcUtrWkdOclczRlBmVEFNUm53amFQVlBqRDNIaGRT?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SmlPUjNwdlVybFNITW1MZHllZndDUm1fRjMxTll0UTRFWjBaNzM0YzdOcUtrWkdOclczRlBmVEFNUm53amFQVlBqRDNIaGRT?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -582,7 +586,7 @@
   <h3>東洋エンジ株が一時10.9%高 「政府がレアアース開発に3000億円」報道 - 日本経済新聞</h3>
   <p>南鳥島沖レアアース開発への政府3000億円投資報道を受け、関連銘柄の東洋エンジニアリング株が一時急騰した。</p>
   <div class="memo">💡 ラボの一言：市場もすかさず反応。こういうインフラ投資のマネーフローを見逃すな。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1hY3ppR3ZWOTczeF96dFI4Z1dhRUphTml1cDlXa0t2dTBRcElyX1k1RWVMc0dDRFpDU3pLeWhNOG5kSzRPeWtNSjJtZGFjbjZ4RER1THNyeTByT0NSV1ZGS1pqY3RfLVdUNGtuVw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1hY3ppR3ZWOTczeF96dFI4Z1dhRUphTml1cDlXa0t2dTBRcElyX1k1RWVMc0dDRFpDU3pLeWhNOG5kSzRPeWtNSjJtZGFjbjZ4RER1THNyeTByT0NSV1ZGS1pqY3RfLVdUNGtuVw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="8">
@@ -594,7 +598,7 @@
   <h3>【速報】南鳥島沖のレアアース開発に3千億円投資 - 47NEWS</h3>
   <p>日本政府が南鳥島沖の海底からのレアアース採掘に向け、3000億円規模の予算を投じる方針であることが判明した。</p>
   <div class="memo">💡 ラボの一言：水深6000mの世界最深部からの採掘。失敗できない国家の威信をかけたデスゲーム。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rb0hlYXVLc3lMdXdFMGc2alVhUEtKS1hIS2h0LUFLb0xXTW01NlNRVTNKQVVFTFloRlVBUDMwN3d3TGlGVG1GM2tjYw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rb0hlYXVLc3lMdXdFMGc2alVhUEtKS1hIS2h0LUFLb0xXTW01NlNRVTNKQVVFTFloRlVBUDMwN3d3TGlGVG1GM2tjYw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -606,7 +610,7 @@
   <h3>東洋エンジは大幅高、南鳥島沖レアアース開発に政府３０００億円投資と報道 - 株探</h3>
   <p>政府の南鳥島レアアース開発への大型投資報道を受け、関連するエンジニアリング関連株に買いが集中した。</p>
   <div class="memo">💡 ラボの一言：期待感だけでなく、実際のプラント建設や採掘船の手配までやり切れるかが勝負。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UWW9PSW9pS2Y5QmsySk9EWFJXTU5wUFJqUERyS2VxUzV6NWV3Mk1SbUVXR05EUTl6dTZtTDd6Z2Q1QzZrSUkwcmZhSVVkU3BHUElSMTJTc3RDNC1YRnFzSw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UWW9PSW9pS2Y5QmsySk9EWFJXTU5wUFJqUERyS2VxUzV6NWV3Mk1SbUVXR05EUTl6dTZtTDd6Z2Q1QzZrSUkwcmZhSVVkU3BHUElSMTJTc3RDNC1YRnFzSw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="8">
@@ -618,7 +622,7 @@
   <h3>【動画】レアアース国産化へ加速 南鳥島開発に3000億円投資で調整「国家大規模プロジェクト」 - 産経ニュース</h3>
   <p>中国の輸出管理に対抗し、日本政府が南鳥島沖レアアースの国産化に向け3000億円の大型投資に踏み切る調整に入った。</p>
   <div class="memo">💡 ラボの一言：「脱・中国依存」の掛け声から、実利的なサプライチェーン再構築への明確なシフト。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1OOFhfdTdEaHFaXy16YkE4aDdzaDZhcGtGaFlBcVBQYmtrTW01M2dPbXVMaS1TTXQwZkdLYVk2Mm91ajJleTlmRHkwUnZrMlo5clpmTC1PUmttS3hYdi1aYVRTXzVWRTNVV0E4bXNlTE9fWTE4VHc?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1OOFhfdTdEaHFaXy16YkE4aDdzaDZhcGtGaFlBcVBQYmtrTW01M2dPbXVMaS1TTXQwZkdLYVk2Mm91ajJleTlmRHkwUnZrMlo5clpmTC1PUmttS3hYdi1aYVRTXzVWRTNVV0E4bXNlTE9fWTE4VHc?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="7">
@@ -630,7 +634,7 @@
   <h3>日本、孤島の沖合でのレアアース開発に3000億円規模を検討</h3>
   <p>日本政府が遠隔島しょ部沖でのレアアース開発に向け、3000億円の拠出を検討していると毎日新聞が英語で速報。</p>
   <div class="memo">💡 ラボの一言：国際社会へ向けた「中国の経済威圧には絶対に屈しない」という明確なシグナル。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQUFGNVFiWmpNeEo3ZV9hMlFZekNqWWQxTU8zQl9zSnlsNU8wdEtvVm5QdmpWY2ZDXzRIQnhGcFJoWVlPVFpVdzNMT3RLTFBsUmd4SjBUUXBod0JBZEEyY0ctR1hvYlMtV0lyaDI0MzljRzQ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQUFGNVFiWmpNeEo3ZV9hMlFZekNqWWQxTU8zQl9zSnlsNU8wdEtvVm5QdmpWY2ZDXzRIQnhGcFJoWVlPVFpVdzNMT3RLTFBsUmd4SjBUUXBod0JBZEEyY0ctR1hvYlMtV0lyaDI0MzljRzQ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -642,7 +646,7 @@
   <h3>核融合エネルギー：研究をリードするEU、イノベーションを推進する中国、投資額トップの米国</h3>
   <p>欧州が研究リード、中国がイノベーション推進、米国が巨額投資という核融合の三極構造を分析。</p>
   <div class="memo">💡 ラボの一言：まさに世界を二分するデスゲーム。日本は蚊帳の外に置かれないよう立ち回れ。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -666,7 +670,7 @@
   <h3>核融合発電へ57社が結集、日本製鉄や三菱重工ら12業種が参画</h3>
   <p>核融合の商用化を目指し、日本の製造業が結集。サプライチェーンを国内で完結させる「巨大な鎖国要塞」の布石。</p>
   <div class="memo">💡 ラボの一言：部品供給で外貨を稼ぎつつ、ヘリカル型で世界規格を狙う二正面作戦の司令塔。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hai1aSUozVmlrMXZ3U3ZWbW5rSE01YTluYTkyMVotaGV1dElXbXZ1UW54Mk1zYnRQSXVheTBHMlBsSUZROEtqdTFmOXJqaEN1TnE1MjRuQzI0M2l4aExZdlJzUnRHZFJp?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hai1aSUozVmlrMXZ3U3ZWbW5rSE01YTluYTkyMVotaGV1dElXbXZ1UW54Mk1zYnRQSXVheTBHMlBsSUZROEtqdTFmOXJqaEN1TnE1MjRuQzI0M2l4aExZdlJzUnRHZFJp?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="7">
@@ -678,7 +682,7 @@
   <h3>シェフラーが5MPa加圧の車載全固体電池モジュールを公開、ヒューマノイド向けも</h3>
   <p>独シェフラーが適切な加圧機構を備えた車載・ヒューマノイド向けの全固体電池モジュールを公開した。実用化に向けたハードウェア側の実装デザインが具体化しつつある。</p>
   <div class="memo">💡 ラボの一言：エッジAIと自律ロボットを動かす次世代電源のインフラ構築が進む。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMUtpc19uLVhPMFV0SFBtSmNOeGRUQVRpNC1UbTN1aW9jNWg0c2g4YU51QlljZ0pUWnpYQ29KNjRDQUVDeWVmbFpSZ1MycU12blA2YWZLSFZiV3I2clhEalVoQXY1TUJCSnd6Vkl6WQ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMUtpc19uLVhPMFV0SFBtSmNOeGRUQVRpNC1UbTN1aW9jNWg0c2g4YU51QlljZ0pUWnpYQ29KNjRDQUVDeWVmbFpSZ1MycU12blA2YWZLSFZiV3I2clhEalVoQXY1TUJCSnd6Vkl6WQ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="9">
@@ -690,7 +694,7 @@
   <h3>核融合発電の実証へ「FAST Alliance」発足 関電や三菱重工など57社</h3>
   <p>関電や三菱重工など国内企業57社が参画する総事業費1兆円規模の「FAST Alliance」が発足した。日本の強みである超伝導コイルや特殊材料の技術を結集し、実証炉の早期実現とグローバル規格の握り込みを目指す。</p>
   <div class="memo">💡 ラボの一言：トカマクの消耗戦で外貨を稼ぎつつ、ヘリカルの胴元を狙う二正面作戦の国内インフラがいよいよ本格始動。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9KYlBjVXVSbFNaVUJ1T0pSME1LYXllb1RUQjVBcHJZSHl2ZnVMeUhfYnJrdUNmRDJNeVFFN1BhQXJFZzV3aUhpUEhNNFJid19IM0tBZ0E3TjRxQlpvRElwUEMtVEFoQXE0aXQ4NUYya3oxbmtSVW5nWTZ2WGxQaUk?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fast-alliance-beryllium-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9KYlBjVXVSbFNaVUJ1T0pSME1LYXllb1RUQjVBcHJZSHl2ZnVMeUhfYnJrdUNmRDJNeVFFN1BhQXJFZzV3aUhpUEhNNFJid19IM0tBZ0E3TjRxQlpvRElwUEMtVEFoQXE0aXQ4NUYya3oxbmtSVW5nWTZ2WGxQaUk?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-fast-alliance-beryllium-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="7">
@@ -702,7 +706,7 @@
   <h3>全固体ナトリウムイオン電池、エネルギー密度でLIB超え</h3>
   <p>レアメタル依存度を大幅に下げる全固体ナトリウムイオン電池が従来の車載リチウムイオン電池（LIB）を超えるエネルギー密度を達成した。サプライチェーンの完全な脱中国化を果たすための代替技術として実証研究が急伸している。</p>
   <div class="memo">💡 ラボの一言：中国のレアメタル囲い込みを無効化する「別枠の経済圏」を作るための極めて重要なカード。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrOVJFX3NiYkphc2FFbzVVTjA1N0pSNW5QMGdGUFJXZlhGem9venlwSkVYZDdZTVhlR3AwdHVtNmJ2WDBVOTZ0bWRTTzJIbmhJM19ZNTFJNkVya1F1cDFNemZ5Qmw3Ums?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrOVJFX3NiYkphc2FFbzVVTjA1N0pSNW5QMGdGUFJXZlhGem9venlwSkVYZDdZTVhlR3AwdHVtNmJ2WDBVOTZ0bWRTTzJIbmhJM19ZNTFJNkVya1F1cDFNemZ5Qmw3Ums?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="10">
@@ -751,7 +755,7 @@
   <p>主要自動車メーカーの過半数が、特定の有力な全固体電池開発企業へ集中的に投資・提携を行っている。
 生き残りをかけたサプライチェーンの陣取りが水面下で加速中。</p>
   <div class="memo">💡 ラボの一言：勝者にしか旨味がない「勝者総取り」の残酷なゲームに突入している証左。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -763,7 +767,7 @@
   <h3>京大発ベンチャー主導、核融合発電実現へ57社が結集</h3>
   <p>産学連携で核融合の商用化を推進。日本の技術力を結集し、次世代エネルギーのプラットフォーマーを目指す。</p>
   <div class="memo">💡 ラボの一言：大企業がベンチャーのスピード感に追従できるか、組織の壁を壊せるかが鍵。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE15czdUSGQ3b2p4X05GR0NrYmxJUXMyeE9BZjlZZUdMdVJscDVMdGZDUVRheHRCUDRVZ21Edy1DUHBDb2RDSlVvU1laVnNqOVVwY1E?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE15czdUSGQ3b2p4X05GR0NrYmxJUXMyeE9BZjlZZUdMdVJscDVMdGZDUVRheHRCUDRVZ21Edy1DUHBDb2RDSlVvU1laVnNqOVVwY1E?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -775,7 +779,7 @@
   <h3>国産核融合発電の社会実装へ、AI設計を活用し2030年の実証を目指す</h3>
   <p>AIによる設計最適化を武器に、2030年の実証運転を目指す。核融合とAIの相互依存ループを日本国内で確立する試み。</p>
   <div class="memo">💡 ラボの一言：AIによる設計短縮が、日本の「慎重さ」という弱点を補えるかが勝負の分かれ目。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yYXlab1VjTDJ3VlNabko3SUt0UU1lWkVwOFVFeFB1cnBjaTMwamlRd2JGNnlHN1RxeWJuMWtPcDJYUTE1YzJ3aU15dDhEVjA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yYXlab1VjTDJ3VlNabko3SUt0UU1lWkVwOFVFeFB1cnBjaTMwamlRd2JGNnlHN1RxeWJuMWtPcDJYUTE1YzJ3aU15dDhEVjA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -812,7 +816,7 @@
   <p>米国で加圧機構を不要とする新たな全固体電池技術が開発され、エネルギー密度と寿命の向上が期待されている。
 製造コストと複雑性を下げるゲームチェンジャーとなる可能性。</p>
   <div class="memo">💡 ラボの一言：「加圧の呪縛」を解く技術が出れば、一気にスノーボール効果（自己複製的量産）のトリガーが引かれる。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXRxbU5UOTlnTHVlR08yU00zeWtKS1ZlMnF6T2ZXb1YwQVVoZUJyTkNJVjdsZzNGVHo5aGlhaXB6T3lYaUd6VWs1ZkZJVTN6b21qZWJkUFRsUHBPM0hVd0dHVHhmbWh5OXRWNVpwN0tXZW1KYXhxWEVmLWl0SENmOFhQRU56aUE?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXRxbU5UOTlnTHVlR08yU00zeWtKS1ZlMnF6T2ZXb1YwQVVoZUJyTkNJVjdsZzNGVHo5aGlhaXB6T3lYaUd6VWs1ZkZJVTN6b21qZWJkUFRsUHBPM0hVd0dHVHhmbWh5OXRWNVpwN0tXZW1KYXhxWEVmLWl0SENmOFhQRU56aUE?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="6">
@@ -848,7 +852,7 @@
   <h3>全固体電池材料の探索を支えるロボット実験システムを開発 - AIST： 産業技術総合研究所</h3>
   <p>産総研が全固体電池の新材料探索を自動化・加速させるロボット実験システムを開発した。</p>
   <div class="memo">💡 ラボの一言：AIとロボットによるマテリアルズ・インフォマティクス。人手不足をこれでどう補うかが勝負。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDQ5bk5YYTVrV2U3MEtSZVNlSWZtUXZERnFFZDB0ZUxER3lWVjZndkFDdDFFdlBGUFlNeWRyQjVqMm5WVTlyVFlmNmpXcENybmNWbGt2cmQ3MDNTeTdHUmI0SGRCOVRzak9FQ3JkTmtFVmR4Zkhubk9Mb2t6dHYyaVdOOA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDQ5bk5YYTVrV2U3MEtSZVNlSWZtUXZERnFFZDB0ZUxER3lWVjZndkFDdDFFdlBGUFlNeWRyQjVqMm5WVTlyVFlmNmpXcENybmNWbGt2cmQ3MDNTeTdHUmI0SGRCOVRzak9FQ3JkTmtFVmR4Zkhubk9Mb2t6dHYyaVdOOA?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="5">
@@ -884,7 +888,7 @@
   <h3>日本のレアアース開発計画、世界の深海採掘ルールに示唆を与える</h3>
   <p>日本の深日海底レアアース開発プロジェクトが、世界の深日採掘ルール策定に大きな示唆を与えていると解説。</p>
   <div class="memo">💡 ラボの一言：単なる資源調達にとどまらず、国際ルールの標準化（チャイナ・スタンダードの阻止）を狙う。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQTG1kUlN2R0x6aXJPeG9nUUpWMlRuZnpZV1YwUlVJRmhpbURVbkpBbGJ3YzhyOFNYdnc3blRXeWRHdmRQTDhYUmwtSzFDaVl6Z2dUdFVORi1kNlJ3N1FRbmlsRXNoUFdDbUVwRE1sZV91MjJwd2ZFQlJybmZOVjdYd2ZsTEdONGNFUzJhbUpiekZJT05NU3kwUVBYTkh3NEhW?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQTG1kUlN2R0x6aXJPeG9nUUpWMlRuZnpZV1YwUlVJRmhpbURVbkpBbGJ3YzhyOFNYdnc3blRXeWRHdmRQTDhYUmwtSzFDaVl6Z2dUdFVORi1kNlJ3N1FRbmlsRXNoUFdDbUVwRE1sZV91MjJwd2ZFQlJybmZOVjdYd2ZsTEdONGNFUzJhbUpiekZJT05NU3kwUVBYTkh3NEhW?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="4">
@@ -908,7 +912,7 @@
   <h3>日本の忘れられた島が脚光を浴びている</h3>
   <p>かつて忘れ去られていた絶海の孤島・南鳥島が、日本の経済安全保障の最前線として脚光を浴びていることをブルームバーグが特集。</p>
   <div class="memo">💡 ラボの一言：世界の投資家も、日本の排他的経済水域（EEZ）に眠る宝の山に目を光らせている。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzJkejdtTFhWRnRiRldBR19VeXNzR0N2VGN2YjNBNlR2alBGUl9GSHpOMUs1c19NZmR6QUhIV2pBMm54bjJyV1puU05KMElvcC1tMUx2M19uSzdHeDdrdk50MlRDbUY3TldRRF9MeGthZmc4cGFMRlBhVVBvaG5uY2tWMFBBM3dxR1gyVzgxQ1YtTmlhMGxDWlBEc3ROZUF3X21odkUyRDJPR3pBTlVlRnRDMDRyUW1QVHA0bTNFdXgwWkE?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzJkejdtTFhWRnRiRldBR19VeXNzR0N2VGN2YjNBNlR2alBGUl9GSHpOMUs1c19NZmR6QUhIV2pBMm54bjJyV1puU05KMElvcC1tMUx2M19uSzdHeDdrdk50MlRDbUY3TldRRF9MeGthZmc4cGFMRlBhVVBvaG5uY2tWMFBBM3dxR1gyVzgxQ1YtTmlhMGxDWlBEc3ROZUF3X21odkUyRDJPR3pBTlVlRnRDMDRyUW1QVHA0bTNFdXgwWkE?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -920,7 +924,7 @@
   <h3>日米、中国に対抗するため世界最深の海底鉱山を計画</h3>
   <p>日米がタッグを組み、中国包囲網の一環として世界最深の海底鉱山プロジェクトを計画しているとジャパンタイムズが報道。</p>
   <div class="memo">💡 ラボの一言：水深6000メートルの過酷な環境。技術的難易度は高いが、これをやり切らなければ永久に中国の「下請け」から抜け出せない。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUd0S1ZJYkpJaUdUMzNaLUQyeUd5QmlvMEJqbVhKdXBQTVFLTEJMWDBXamlMT0JIWXEtQVIxaW5FZ3ljekhib2ctM2tFTW1ocmVCVTJGTTJ1OWNtUF94NTFqN1Z6VENqamVmVzdQd0RNY3ZVZTRjUWVIaWh2SFdIVnVnMVpXekU?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUd0S1ZJYkpJaUdUMzNaLUQyeUd5QmlvMEJqbVhKdXBQTVFLTEJMWDBXamlMT0JIWXEtQVIxaW5FZ3ljekhib2ctM2tFTW1ocmVCVTJGTTJ1OWNtUF94NTFqN1Z6VENqamVmVzdQd0RNY3ZVZTRjUWVIaWh2SFdIVnVnMVpXekU?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="5">
@@ -932,7 +936,7 @@
   <h3>日米、中国に対抗するため水深6キロでレアアース採掘へ</h3>
   <p>日米が中国に対抗するため、水深6000mの海底レアアース採掘計画を進めているとウクライナメディアが報道。</p>
   <div class="memo">💡 ラボの一言：地政学の火種が繋がる世界線。資源なき西側の共同防衛体制。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjhXdzlyQzJrd1RwYklYejA1RWZOcUtFX0E0OEhoaGktVzFYRmtfVkRBTTdvRGNEMnlhRXE0bWJEVDk5UWk2S2stLUJyaktJNk5WZ3NKUXJ1ZVFfUEZDLWhUWFJMbV9RQlpSQ2EwbVAwbmNwa1BvV3R4QWVvN0t3YWQwbFFGRzZOUEtoTjZKRS0yU1ZNNjYxUklJeWhvTG8yeDlINmZiUmE2TVF40gGrAUFVX3lxTE5KNXVueGV3b1YwcjNONWN2M1Q0V1locUl1SkdpemJvLWl2N3hqQVBLRGhmMlZMUGhIaUp0NGdiNUI4cnFJZUdrY1dhZFZ2czljZFlHSEhvTW1xeTlsSWRqNzJhT2dMcWtxZ3ZlN0gxeWxLaXR6SXdBdkFFSkhzWEdIZGRQZElXalFJa3IyWHJGeC1ESUx3YXFvWDNqWk5BamlKd1lLNW5tLThWcw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjhXdzlyQzJrd1RwYklYejA1RWZOcUtFX0E0OEhoaGktVzFYRmtfVkRBTTdvRGNEMnlhRXE0bWJEVDk5UWk2S2stLUJyaktJNk5WZ3NKUXJ1ZVFfUEZDLWhUWFJMbV9RQlpSQ2EwbVAwbmNwa1BvV3R4QWVvN0t3YWQwbFFGRzZOUEtoTjZKRS0yU1ZNNjYxUklJeWhvTG8yeDlINmZiUmE2TVF40gGrAUFVX3lxTE5KNXVueGV3b1YwcjNONWN2M1Q0V1locUl1SkdpemJvLWl2N3hqQVBLRGhmMlZMUGhIaUp0NGdiNUI4cnFJZUdrY1dhZFZ2czljZFlHSEhvTW1xeTlsSWRqNzJhT2dMcWtxZ3ZlN0gxeWxLaXR6SXdBdkFFSkhzWEdIZGRQZElXalFJa3IyWHJGeC1ESUx3YXFvWDNqWk5BamlKd1lLNW5tLThWcw?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="4">
@@ -968,7 +972,7 @@
   <h3>日本、レアアース独立を目指して海洋へ</h3>
   <p>中国依存からの脱却を目指し、日本が海洋資源であるレアアース開発に活路を見出す背景を詳報。</p>
   <div class="memo">💡 ラボの一言：陸上資源を持たない島国の宿命。海を見据えざるを得ない構造的必然性。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTnUwa2xUSThtRkx6by16OGNoX3c1RzJ2UWw4LUhrSkpGZU5UYWxma2xySU5sMHhVZmZLMzRtcnBCbzBIRFZESG1sNEFZWVdaUS1YYQ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTnUwa2xUSThtRkx6by16OGNoX3c1RzJ2UWw4LUhrSkpGZU5UYWxma2xySU5sMHhVZmZLMzRtcnBCbzBIRFZESG1sNEFZWVdaUS1YYQ?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="9">
@@ -1004,7 +1008,7 @@
   <h3>日本、中国依存低減のため海底からレアアースを豊富に含む泥を回収</h3>
   <p>日本が中国への依存低下を目指し、海底からのレアアース泥回収に成功した実績をAP通信が詳報。</p>
   <div class="memo">💡 ラボの一言：技術実証のフェーズから、いよいよ社会実装・商業化のインフラ投資フェーズへシフト中。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXk5eWVmRldNcjgwSVp5TTAtZGx2UEw0S25SbHZTM3VVUVFIdFJFWjNIdkQ3Z05DLURjV0N2bk13YWo5TU9ibENudmhqTnpwVHVJRFAtTmZuWEVxZmVZMXVHSmNsZ0JGVW0temdaU1U1QW5RTElkVVdySzJYbkVIMTdsbER6QWEya3ZyYk5kbUlXT2lKSlo4?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 深掘り考察＆音声へ</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXk5eWVmRldNcjgwSVp5TTAtZGx2UEw0S25SbHZTM3VVUVFIdFJFWjNIdkQ3Z05DLURjV0N2bk13YWo5TU9ibENudmhqTnpwVHVJRFAtTmZuWEVxZmVZMXVHSmNsZ0JGVW0temdaU1U1QW5RTElkVVdySzJYbkVIMTdsbER6QWEya3ZyYk5kbUlXT2lKSlo4?oc=5" target="_blank" rel="noopener">🔗 元記事リンク</a> ／ <a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 深掘り考察へ</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="9">

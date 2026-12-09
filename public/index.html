@@ -8,7 +8,7 @@
   :root {
     --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
     --accent:#38bdf8; --border:#334155;
-    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
   }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
   header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
@@ -25,6 +25,7 @@
   .card.theme-rare { border-left-color:var(--c-rare); }
   .card.theme-fusion { border-left-color:var(--c-fusion); }
   .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
 
   .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
   .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
@@ -32,8 +33,10 @@
   .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
   .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
   .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
   .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
 
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
   .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
   .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
   .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
@@ -47,6 +50,7 @@
   .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
   .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
   .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
 
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
@@ -97,105 +101,105 @@
 <p class="meta">ニュースの「なんで？」を構造から読み解く、核融合・南鳥島レアアース・全固体電池のリサーチログ。</p>
 
 <div class="card theme-battery">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地</a></h2>
   <audio controls src="/audio/2026-12-08-solid-state-battery-geopolitical-race-202612.mp3"></audio>
   <p><a href="/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-battery">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-solid-state-toyota-idemitsu-vs-china/">トヨタ・出光 vs 中国勢（CATL/BYD）：特許網とサプライチェーンから見る2027〜2030年決戦</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-solid-state-toyota-idemitsu-vs-china.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-solid-state-toyota-idemitsu-vs-china/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-battery">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/">硫化物系 vs 酸化物系：全固体電池の素材戦争と「量産化の壁」の正体</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-solid-state-sulfide-vs-oxide.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-battery">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/">全固体電池が変える世界：EVからドローン・AIロボット・インフラ波及の全構造</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-solid-state-beyond-ev-drones-robots.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-rare">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-rare-earth-self-sufficiency-impact/">レアアース完全自給の衝撃：EV・半導体・防衛産業のサプライチェーンはどう書き換わるか</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-rare-earth-self-sufficiency-impact.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-rare-earth-self-sufficiency-impact/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-rare">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-rare-earth-minamitorishima-6000m-mining/">水深6,000mからの揚泥技術：南鳥島レアアース開発の物理的ハードルと採算ライン</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-rare-earth-minamitorishima-6000m-mining.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-rare-earth-minamitorishima-6000m-mining/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-rare">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">南鳥島レアアース</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/">中国レアアース覇権の正体：採掘ではなく「精錬・分離プロセス」を握る構造と日本の突破口</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-rare-earth-china-refining-bottleneck.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-fusion">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser/">トカマク型 vs ヘリカル型：方式ごとの構造と「日本がヘリカル型に賭ける理由」</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-fusion">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-fusion-superconducting-coil-supply-chain/">核融合の真のボトルネック：超伝導コイル・炉壁素材と日本のサプライチェーン覇権</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-fusion-superconducting-coil-supply-chain.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-fusion-superconducting-coil-supply-chain/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-fusion">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-pillar-fusion-ai-datacenter-power-timeline/">AIデータセンター電力爆発と核融合タイムライン：2030年代の電力覇権を握るのは誰か</a></h2>
   <audio controls src="/audio/2026-12-08-pillar-fusion-ai-datacenter-power-timeline.mp3"></audio>
   <p><a href="/articles/2026-12-08-pillar-fusion-ai-datacenter-power-timeline/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-rare">
-  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">南鳥島レアアース</span></div>
+  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">南鳥島レアアース</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">南鳥島レアアースに3000億円：日本が踏み込む「降りられないデスゲーム」の正体</a></h2>
   <audio controls src="/audio/2026-12-08-minamitorishima-rare-earth-3000oku-investment.mp3"></audio>
   <p><a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-rare">
-  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">南鳥島レアアース</span></div>
+  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">南鳥島レアアース</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">日本が3000億円で仕掛ける「南鳥島レアアース」逆転の要塞化：中国のダンピングを叩き折る国家総動員</a></h2>
   <audio controls src="/audio/2026-12-08-minamitorishima-rare-earth-3000oku-202612.mp3"></audio>
   <p><a href="/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-fusion">
-  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span></div>
+  <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">総事業費1兆円と欧州の着工ラッシュ：核融合という「降りられないデスゲーム」の現在地</a></h2>
   <audio controls src="/audio/2026-12-08-fusion-global-race-1-trillion-yen.mp3"></audio>
   <p><a href="/articles/2026-12-08-fusion-global-race-1-trillion-yen/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-fusion">
-  <div class="meta"><span class="date-badge">2026-12-07</span> <span class="tag">核融合</span></div>
+  <div class="meta"><span class="date-badge">2026-12-07</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-08-fast-alliance-beryllium-202612/">1兆円規模「FAST Alliance」始動と青森ベリリウム連合：日本が狙う「下請けの王様」と二正面作戦の勝算</a></h2>
   <audio controls src="/audio/2026-12-08-fast-alliance-beryllium-202612.mp3"></audio>
   <p><a href="/articles/2026-12-08-fast-alliance-beryllium-202612/">記事を読む →</a></p>
 </div>
 
 <div class="card theme-fusion">
-  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">核融合</span></div>
+  <div class="meta"><span class="date-badge">2026-12-04</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h2><a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">核融合発電へ57社が結集：米中デスゲームと日本の「二正面作戦」の勝算</a></h2>
   <audio controls src="/audio/2026-12-04-fusion-energy-57-companies-alliance-202612.mp3"></audio>
   <p><a href="/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">記事を読む →</a></p>

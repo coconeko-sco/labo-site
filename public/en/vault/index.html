@@ -8,7 +8,7 @@
   :root {
     --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
     --accent:#38bdf8; --border:#334155;
-    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
   }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
   header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
@@ -25,6 +25,7 @@
   .card.theme-rare { border-left-color:var(--c-rare); }
   .card.theme-fusion { border-left-color:var(--c-fusion); }
   .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
 
   .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
   .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
@@ -32,8 +33,10 @@
   .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
   .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
   .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
   .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
 
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
   .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
   .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
   .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
@@ -47,6 +50,7 @@
   .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
   .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
   .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
 
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
@@ -121,7 +125,7 @@
   <h3>Global Fusion Development Accelerates; Europe Announces Construction of Two Facilities</h3>
   <p>Under a new fusion energy strategy, Europe has announced the construction of two facilities. Driven by the massive power demands of AI data centers, global development speeds are accelerating significantly.</p>
   <div class="memo">💡 Labo Note: A symbol of the inescapable death game directly linking AI evolution to fusion power. Massive investments by the West are being forcibly accelerated.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yZDJHT29US3dBX2tIMEZBY2xIQlYxMTNiNTJqV1UwWHU0bnBjN25FNkV3VTR0dU44cHYzdGNhMzF2clBLOEV2XzJud2hISTJnNUZvZXFjdw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fusion-global-race-1-trillion-yen/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yZDJHT29US3dBX2tIMEZBY2xIQlYxMTNiNTJqV1UwWHU0bnBjN25FNkV3VTR0dU44cHYzdGNhMzF2clBLOEV2XzJud2hISTJnNUZvZXFjdw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fusion-global-race-1-trillion-yen/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="8">
@@ -133,7 +137,7 @@
   <h3>Global Score Leaders in All-Solid-State Battery Tech: Toyota, Panasonic HD, LG Energy Solution</h3>
   <p>Toyota and Panasonic HD top the global ranking for comprehensive patent and technology strength in all-solid-state batteries, as intellectual property supremacy battles intensify over the core components for next-gen EVs and humanoid robots.</p>
   <div class="memo">💡 Labo Note: Technological superiority to defend the silicon shield. One of the few remaining bastions against Chinese dumping.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQ2JvcXRLclhVMEVGZU1lbnk3LTRkQ1ItVjl5ZGZrd1l0VDBoeGd1TGctWXVnUks1OWZwbGVHR2REZDZGWlFITTBnNVl6U1loMHRTTm9QTkxoaVNpVU9sMlo4VFh0RXA1aTZDS19PRHM0UUU?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GQ2JvcXRLclhVMEVGZU1lbnk3LTRkQ1ItVjl5ZGZrd1l0VDBoeGd1TGctWXVnUks1OWZwbGVHR2REZDZGWlFITTBnNVl6U1loMHRTTm9QTkxoaVNpVU9sMlo4VFh0RXA1aTZDS19PRHM0UUU?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="6">
@@ -169,7 +173,7 @@
   <h3>Maxell Employee Receives &#x27;Battery Technology Committee Award&#x27; at Electrochemical Society Symposium</h3>
   <p>A Maxell researcher was honored with an academic society award for achievements in battery technology, recognizing the company&#x27;s technical accumulation.</p>
   <div class="memo">💡 Labo Note: I respect the steady efforts of frontline engineers, but the country lacks the overall sense of speed and scale of capital.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1CM3VXOGduQ0RpdTdkSzE3ZkV2UFQ0MEwzLW1EX3RUSUh2SVZpc01vZ0t0LW1QOWsxZ1NRUjBSVHlERnY2X2pIX0pMNXhXMFZhNWNvUXE4WHo5OGNKQUc2eDBLejNDd3YwVlVMam84b0xydw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1CM3VXOGduQ0RpdTdkSzE3ZkV2UFQ0MEwzLW1EX3RUSUh2SVZpc01vZ0t0LW1QOWsxZ1NRUjBSVHlERnY2X2pIX0pMNXhXMFZhNWNvUXE4WHo5OGNKQUc2eDBLejNDd3YwVlVMam84b0xydw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="7">
@@ -253,7 +257,7 @@
   <h3>China Aims for Solid-State Battery Mass Production by 2030—CATL Well Aware of the Difficulties</h3>
   <p>As China sets a goal for all-solid-state battery mass production by 2030, major players like CATL acknowledge the severe technical hurdles and manufacturing walls. Physical barriers that cannot be solved by sheer financial force alone are emerging.</p>
   <div class="memo">💡 Labo Note: A prime example illustrating the internal fatigue of China and the unyielding limits of materials science.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMHdSSlB5c2FveWEyOVpRWkdLcE53TkMybEtsSDNVVWhpVzhETTkzWEgzYjB3a05BZXk1S09MbGcyRmhYdThQNUxiRGJvclV0X1BUWnBnRlgtclFNajFLNmxvY1puS2I0ejJrOVpFTDdCcGFFdlE?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMHdSSlB5c2FveWEyOVpRWkdLcE53TkMybEtsSDNVVWhpVzhETTkzWEgzYjB3a05BZXk1S09MbGcyRmhYdThQNUxiRGJvclV0X1BUWnBnRlgtclFNajFLNmxvY1puS2I0ejJrOVpFTDdCcGFFdlE?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="8">
@@ -265,7 +269,7 @@
   <h3>Taiheiyo Cement and MiRESSO to Explore Joint Venture for Beryllium Production and Sales for Fusion Power</h3>
   <p>Taiheiyo Cement and MiRESSO have reached a basic agreement to explore a joint venture in Aomori Prefecture for the production and sales of beryllium, a critical metal essential for fusion reactors, marking a concrete step toward building a domestic supply chain for reactor walls and blanketing.</p>
   <div class="memo">💡 Labo Note: A stepping stone to shed the naive assumption that &#x27;they cannot build it without Japanese materials&#x27; and solidify the indispensable tier-1 suppliers supporting practical reactor hardware.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRUdkx2YWVUcG0tcFRiblhuOWJIdkJyVFE1UHdidHBuNGFlY2duSVAycFhub2RJejdRbDZDbGV6RHpvNGVNcEdtX1g4dmJuUnRYa3BSemlLY1VxZnZEcWY3bTBTR1ZGZ0djY3ZFN05ONFQ1R3F2d2VrYk40eWM?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fast-alliance-beryllium-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRUdkx2YWVUcG0tcFRiblhuOWJIdkJyVFE1UHdidHBuNGFlY2duSVAycFhub2RJejdRbDZDbGV6RHpvNGVNcEdtX1g4dmJuUnRYa3BSemlLY1VxZnZEcWY3bTBTR1ZGZ0djY3ZFN05ONFQ1R3F2d2VrYk40eWM?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fast-alliance-beryllium-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="7">
@@ -277,7 +281,7 @@
   <h3>Samsung Puts All-Solid-State Batteries in Humanoids... Korea-China Race for &#x27;Dream Battery&#x27; Shifts to Robots</h3>
   <p>Led by Samsung Electronics, South Korean firms are accelerating efforts to deploy all-solid-state batteries in humanoid robots ahead of the EV market. The focus centers on how quickly modules can be integrated into practical environments amid intense Sino-Korean development competition.</p>
   <div class="memo">💡 Labo Note: Anticipating a shift from &#x27;brute-force AI&#x27; to &#x27;low-power edge AI and robotics,&#x27; the battle for battery dominance is pivoting to the robotics sector.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uay1YeFVESlBZMkw2RnYyRnVIWlFQaGpLNUJ2UXdxaUwyMW9hT0dqSXd3SFpYell2cEdLUGV0emdjb04tVTBXTUZzemRzYkpIaVhnV2NmdFdVSU5m?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uay1YeFVESlBZMkw2RnYyRnVIWlFQaGpLNUJ2UXdxaUwyMW9hT0dqSXd3SFpYell2cEdLUGV0emdjb04tVTBXTUZzemRzYkpIaVhnV2NmdFdVSU5m?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="6">
@@ -301,7 +305,7 @@
   <h3>The True Story Behind Toyota&#x27;s Solid-State Battery with Over 1,200km Range</h3>
   <p>Foreign media dissect the feasibility and behind-the-scenes development of Toyota&#x27;s long-range all-solid-state battery.</p>
   <div class="memo">💡 Labo Note: Expectations are running high, but when it hits the mass production line and achieves cost competitiveness remains the ultimate key.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOMllaeHhLb09OajZ3TXNRM2M0OGJhVk5yY1U1cFJ5bkRoaW1pNktyTzdLNVRsaGwxeHBCYzhaS1VZSkhYVUhyTV9OdktLOUR5WDBNSmFhakRWZjRURkRQYlg0RnE3Zk50SVk1S2t0dXIxQi1qaHotbld3WTd4TDE5MVdB?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOMllaeHhLb09OajZ3TXNRM2M0OGJhVk5yY1U1cFJ5bkRoaW1pNktyTzdLNVRsaGwxeHBCYzhaS1VZSkhYVUhyTV9OdktLOUR5WDBNSmFhakRWZjRURkRQYlg0RnE3Zk50SVk1S2t0dXIxQi1qaHotbld3WTd4TDE5MVdB?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="4">
@@ -313,7 +317,7 @@
   <h3>What Is an All-Solid-State Battery, and Why Is It Attracting So Much Attention Now?</h3>
   <p>A comprehensive overview of the fundamental mechanics of all-solid-state batteries—hailed as the next-generation battery favorite—and the reasons for industry enthusiasm.</p>
   <div class="memo">💡 Labo Note: The EV game-changer. However, if it fails to clear the manufacturing process barrier, it will remain a pie in the sky.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW45VlFsZmxrcU9vRVZ4UzZfVldTY3B5Y0p4bEI3Wm5ub2lSX0pPM1pweFcxV21FYUtfdzdiUUh2OVhiZnNZTnZTUlpnNERWZG1rSjJKUjJtZEpDTzdXNC1Ib1FRMnFDRkZFdEw2Z3RRVFVrYk51Y2xsbkRMVnNqNkkwbmxHVlpsSnlTQ0Z1cFI?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW45VlFsZmxrcU9vRVZ4UzZfVldTY3B5Y0p4bEI3Wm5ub2lSX0pPM1pweFcxV21FYUtfdzdiUUh2OVhiZnNZTnZTUlpnNERWZG1rSjJKUjJtZEpDTzdXNC1Ib1FRMnFDRkZFdEw2Z3RRVFVrYk51Y2xsbkRMVnNqNkkwbmxHVlpsSnlTQ0Z1cFI?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="6">
@@ -325,7 +329,7 @@
   <h3>Factorial Signs Development Agreements with Global Automakers to Advance Solid-State Battery Tech</h3>
   <p>Battery developer Factorial announced new partnerships with major automakers to fast-track the commercialization of next-gen batteries, as supply chain restructuring and technology hoarding accelerate.</p>
   <div class="memo">💡 Labo Note: Players left out of the partnership network are destined to become subcontractors under either China Standards or a Western buyers&#x27; market.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="4">
@@ -337,7 +341,7 @@
   <h3>EV Startup Teases Practical Solid-State Battery Motorcycle, With Conditions</h3>
   <p>An emerging motorcycle manufacturer announced plans to sell an electric vehicle powered by an all-solid-state battery, subject to certain conditions and limitations, signaling bottom-up implementation testing from niche markets.</p>
   <div class="memo">💡 Labo Note: A phase to accumulate validation data and use cases starting from small mobility and edge devices.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWl3N2pMYjc5blBKMUI2cDBybnE0VGFrajJ5aW50MGd1eGxaWG10NDRNbnZ6Zzdya3dPaWRXWXBLRUlqb2gtclBHZExqY1pXb1RnZlh1Njkwa2Fkdmpac0I4djhUOGdkQk1qN1Zib21JM0kzdXV2Skpzd0JwZGVfalNRRmhYRnBiOElIYVBLN3R5cTE2aG9hQXpwS3J1TnQ4QmxEcnluNmlDMHdtZHpvNWpkMnNWSHpwMWh0UTdXN2hHNTE5ekZsRDZXcnU4emtpS292Q0VB?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWl3N2pMYjc5blBKMUI2cDBybnE0VGFrajJ5aW50MGd1eGxaWG10NDRNbnZ6Zzdya3dPaWRXWXBLRUlqb2gtclBHZExqY1pXb1RnZlh1Njkwa2Fkdmpac0I4djhUOGdkQk1qN1Zib21JM0kzdXV2Skpzd0JwZGVfalNRRmhYRnBiOElIYVBLN3R5cTE2aG9hQXpwS3J1TnQ4QmxEcnluNmlDMHdtZHpvNWpkMnNWSHpwMWh0UTdXN2hHNTE5ekZsRDZXcnU4emtpS292Q0VB?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="6">
@@ -373,7 +377,7 @@
   <h3>57 Companies Join 1 Trillion Yen Fusion Project: How Much Risk Will Private Enterprises Shoulder?</h3>
   <p>A 1 trillion yen domestic fusion power project involving 57 Japanese companies is moving forward. As the risks borne by private enterprises and supply chain roles are questioned, the struggle for next-generation energy dominance enters a serious phase.</p>
   <div class="memo">💡 Labo Note: Diverging from the US-Chinese tokamak blitz race, this is a stepping stone for Japan to aim as the platform powerhouse for the &#x27;helical&#x27; approach. Can we avoid the boiled-frog state?</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSFhPdjQ3aFU1Y0pXa1hmZ0U2QWpuVG54bHQ3LUpoXzFmVVEyVzZhUkxnaU5tYTd2UGxVMV95d1oxUnZZZWF2NWM3cEhmWWRIdGIxSjFB?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fusion-global-race-1-trillion-yen/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSFhPdjQ3aFU1Y0pXa1hmZ0U2QWpuVG54bHQ3LUpoXzFmVVEyVzZhUkxnaU5tYTd2UGxVMV95d1oxUnZZZWF2NWM3cEhmWWRIdGIxSjFB?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fusion-global-race-1-trillion-yen/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="6">
@@ -385,7 +389,7 @@
   <h3>Most Companies Struggle: The Inconvenient Truth About Solid-State EV Batteries</h3>
   <p>Many companies are struggling to commercialize solid-state EV batteries, highlighting the steep hurdles to mass production. Technical breakthroughs and established manufacturing processes will still take time.</p>
   <div class="memo">💡 Labo Note: The &#x27;inescapable death game&#x27; of physical walls that cannot be overcome by idealistic roadmaps.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmpiNE9XaXZwZ3ZEclFyOE02b1gtemxTbGNabGZKYURoWURMTEdGbXBBNkwwU083WldELVgwQkk3LVVDckVCMGxaTjNaXzVRamZ0R3RTdWJ6YXVRTWhrR1BiYUVCTVh3YXdjaTlHMWxneFA1WmpGeGdOQ1FBSkliSDJnRENFalo4Ukdn?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmpiNE9XaXZwZ3ZEclFyOE02b1gtemxTbGNabGZKYURoWURMTEdGbXBBNkwwU083WldELVgwQkk3LVVDckVCMGxaTjNaXzVRamZ0R3RTdWJ6YXVRTWhrR1BiYUVCTVh3YXdjaTlHMWxneFA1WmpGeGdOQ1FBSkliSDJnRENFalo4Ukdn?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="8">
@@ -397,7 +401,7 @@
   <h3>Deputy Minister Nakanishi: &#x27;Japan&#x27;s Technology is the Global Backbone&#x27; After Fusion Energy Inspection</h3>
   <p>Government officials are touring domestic fusion development hubs, signaling a shift from component supply to full-scale demonstration as a national strategy.</p>
   <div class="memo">💡 Labo Note: The critical juncture: moving beyond mere &#x27;subcontractor&#x27; status to securing geopolitical leverage via helical-type reactor dominance.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE84cHF3ODA3VE9rdmVzVVp1b3kwS3FCd1AtQ3dzQy1WR05sbG85ZmdRTWVnNWljVnNUYThiS2YtVXUta1Zzc2U0RWFvaU5QRVNZcTB3WXFZZ2dpM1lYcnJlZFlwc3AzUzhFUnFBUkotS0pwd9IBd0FVX3lxTFBYdU5WWnJRMlFhWEpUbHN4MzJoWEJSVmU1MWFSMk1tcFVpc1RGVXlmODdBb1NvOE1wdlkwNlk1bXdUSUw4MG1fR05qNHRLRS1VQThDbEpCd3NDc3ZIdnRVZ280bEs4RzMxYlNxWmdyQWNSb2NWYzlv?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fusion-global-race-1-trillion-yen/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE84cHF3ODA3VE9rdmVzVVp1b3kwS3FCd1AtQ3dzQy1WR05sbG85ZmdRTWVnNWljVnNUYThiS2YtVXUta1Zzc2U0RWFvaU5QRVNZcTB3WXFZZ2dpM1lYcnJlZFlwc3AzUzhFUnFBUkotS0pwd9IBd0FVX3lxTFBYdU5WWnJRMlFhWEpUbHN4MzJoWEJSVmU1MWFSMk1tcFVpc1RGVXlmODdBb1NvOE1wdlkwNlk1bXdUSUw4MG1fR05qNHRLRS1VQThDbEpCd3NDc3ZIdnRVZ280bEs4RzMxYlNxWmdyQWNSb2NWYzlv?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fusion-global-race-1-trillion-yen/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="5">
@@ -469,7 +473,7 @@
   <h3>Japan Allocates 300 Billion Yen for Minami-Torishima Rare Earth Development to End China Dependency</h3>
   <p>A five-year, 300 billion yen national project to develop seabed rare earths, aiming to break free from Chinese resource dominance and predatory pricing.</p>
   <div class="memo">💡 Labo Note: Japan is finally pivoting to practical decoupling to cut the legs out from under China&#x27;s &#x27;financial warfare&#x27;.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVTBOMGhYWEtDZ3JZYTdZZ2JlXzZwNE96ZHZ2UlRDZ2tuR3V5dlg2VzRfSV9SV3BZOVhLdmIyaGNjRE52ZEp2bXFMNXd6bkVLZUM3NEg3VFpoSWFGWGxodDBucHhlV0hPNUFkWlhPd3FoaHdr?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVTBOMGhYWEtDZ3JZYTdZZ2JlXzZwNE96ZHZ2UlRDZ2tuR3V5dlg2VzRfSV9SV3BZOVhLdmIyaGNjRE52ZEp2bXFMNXd6bkVLZUM3NEg3VFpoSWFGWGxodDBucHhlV0hPNUFkWlhPd3FoaHdr?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="9">
@@ -481,7 +485,7 @@
   <h3>Government to Invest 300 Billion Yen in Minami-Torishima Rare Earth Development Over Five Years</h3>
   <p>The government is accelerating seabed rare earth extraction, moving from demonstration to social implementation as a strategic insurance policy against Chinese embargo risks.</p>
   <div class="memo">💡 Labo Note: Bypassing bureaucratic inertia for a national mobilization effort; the first step toward an impregnable, self-sufficient fortress.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb00tVzMzQVNweEFlRWhfcnVpX0h2OG10T3daZ0x3VHRwYTZwdUZBempZbE9DcmctLWlvQXVCNEZQbTJ4YldKRk5wd3A5UnJOdFpwa2pVNmZRdDB2VVhQdmR4TFpkbXRGVzlqWGRZeW5hbGM1UThWSGlnM0JDS3M?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb00tVzMzQVNweEFlRWhfcnVpX0h2OG10T3daZ0x3VHRwYTZwdUZBempZbE9DcmctLWlvQXVCNEZQbTJ4YldKRk5wd3A5UnJOdFpwa2pVNmZRdDB2VVhQdmR4TFpkbXRGVzlqWGRZeW5hbGM1UThWSGlnM0JDS3M?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-investment/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="7">
@@ -493,7 +497,7 @@
   <h3>Japan Launches 300 Billion Yen Five-Year Plan for Rare Earths to Reduce China Reliance</h3>
   <p>International media reports on Japan&#x27;s 300 billion yen investment in Minami-Torishima as a strategic move to decouple from China.</p>
   <div class="memo">💡 Labo Note: Global observers are taking note: Japan is finally serious about supply chain decoupling.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBubV9wdm5iQ2Y0Mk0wREJPRTRKUE5naU5NeUE0RjlXZWh4VmxuVHNJZ1JaS1dWek8wQnNaUHlUUDFQTkctR3FZZTVBdFQ5b3VIaS16LXJkQmRyQ3JpaFQ4YkpaaWFoTUlpSExRNzJfVTZTcllzU2c?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBubV9wdm5iQ2Y0Mk0wREJPRTRKUE5naU5NeUE0RjlXZWh4VmxuVHNJZ1JaS1dWek8wQnNaUHlUUDFQTkctR3FZZTVBdFQ5b3VIaS16LXJkQmRyQ3JpaFQ4YkpaaWFoTUlpSExRNzJfVTZTcllzU2c?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -505,7 +509,7 @@
   <h3>EU Launches Fusion Energy Strategy</h3>
   <p>The EU has officially launched its fusion energy strategy, pivoting toward R&amp;D and industrialization.</p>
   <div class="memo">💡 Labo Note: European players, aligned with Japan&#x27;s helical approach, are moving. Can they counter the sheer scale of the US-China tokamak efforts?</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="5">
@@ -517,7 +521,7 @@
   <h3>Seoul National University and Fuzhou University Solve &#x27;Contact Problem&#x27; in Solid-State Batteries</h3>
   <p>A joint South Korean-Chinese research team claims to have solved the interface contact issue, a major barrier to solid-state battery commercialization.</p>
   <div class="memo">💡 Labo Note: Even neighbors are begrudgingly collaborating to win the race; Japan cannot afford to be complacent.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1zRzhXdk0yZ0tObnVvR2hYdkNVTHJHUk0tMmdtWXIwTkRwMC0tNTc3TW1sYUp4aUptTmVQUlBvcExCb1NRMi1NR0lGUkM3dWhfRkRvRm81anlPWl9OUWhMb2VWNWNiR094N0szNTY0QWtPM2t3?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1zRzhXdk0yZ0tObnVvR2hYdkNVTHJHUk0tMmdtWXIwTkRwMC0tNTc3TW1sYUp4aUptTmVQUlBvcExCb1NRMi1NR0lGUkM3dWhfRkRvRm81anlPWl9OUWhMb2VWNWNiR094N0szNTY0QWtPM2t3?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="5">
@@ -541,7 +545,7 @@
   <h3>Government Accelerates Rare Earth Development with 300 Billion Yen Investment</h3>
   <p>A massive national project to develop seabed rare earths off Minami-Torishima to strengthen supply chains and reduce dependence on China.</p>
   <div class="memo">💡 Labo Note: A step toward total decoupling to break China&#x27;s encirclement. Potential for significant spillover into Kyushu&#x27;s infrastructure.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKdkNhSjlDbVVmZE9SV2xQbUxUVHhVeng0NXJnWTNfb1FnbE51SDJsejBmTDZJZnIyYWZtVEpONEExXzJQc2Y1eHBkdjBydUNBTWgzSGVMNEFSQlRubTRWVjRn?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKdkNhSjlDbVVmZE9SV2xQbUxUVHhVeng0NXJnWTNfb1FnbE51SDJsejBmTDZJZnIyYWZtVEpONEExXzJQc2Y1eHBkdjBydUNBTWgzSGVMNEFSQlRubTRWVjRn?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="8">
@@ -553,7 +557,7 @@
   <h3>Factorial&#x27;s 450Wh/kg Solid-State Battery: Integrating &#x27;Solstice&#x27; with Top Automakers</h3>
   <p>US-based Factorial reveals the integration process for its 450Wh/kg sulfide-based &#x27;Solstice&#x27; battery, aiming to push the limits of EV range and safety.</p>
   <div class="memo">💡 Labo Note: A foundational technology for the next civilization, essential for the future of EVs and humanoid robotics.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms2VUtpaE1pRXpKRF9SZEZYdHVSa3BHMWpWVFFyZkZOZkdoNVZzWEFHSEdGcXh2Snh2YVdkdGItSW53RXFmQzRFT2FxTlpBV0tRNEx3VFAxc1pPQ3l2TDY4M0VmTHhrcV9UZjBFSFdQRTVRMmpNU3VwU0IzaTg?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms2VUtpaE1pRXpKRF9SZEZYdHVSa3BHMWpWVFFyZkZOZkdoNVZzWEFHSEdGcXh2Snh2YVdkdGItSW53RXFmQzRFT2FxTlpBV0tRNEx3VFAxc1pPQ3l2TDY4M0VmTHhrcV9UZjBFSFdQRTVRMmpNU3VwU0IzaTg?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="9">
@@ -565,7 +569,7 @@
   <h3>Government to Invest in Minami-Torishima Rare Earth Development</h3>
   <p>The government has finalized a 300 billion yen investment plan for seabed rare earth development, marking the start of a national project to end reliance on China.</p>
   <div class="memo">💡 Labo Note: The Ministry of Finance has finally greenlit the spending. The first step in a total decoupling strategy to neutralize China&#x27;s &#x27;financial violence&#x27;.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SmlPUjNwdlVybFNITW1MZHllZndDUm1fRjMxTll0UTRFWjBaNzM0YzdOcUtrWkdOclczRlBmVEFNUm53amFQVlBqRDNIaGRT?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SmlPUjNwdlVybFNITW1MZHllZndDUm1fRjMxTll0UTRFWjBaNzM0YzdOcUtrWkdOclczRlBmVEFNUm53amFQVlBqRDNIaGRT?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -577,7 +581,7 @@
   <h3>Toyo Engineering Shares Surge 10.9% on Rare Earth Development News</h3>
   <p>Shares of Toyo Engineering spiked following reports of the government&#x27;s 300 billion yen investment in Minami-Torishima rare earth development.</p>
   <div class="memo">💡 Labo Note: The market is reacting instantly. Watch the money flow into these critical infrastructure projects.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1hY3ppR3ZWOTczeF96dFI4Z1dhRUphTml1cDlXa0t2dTBRcElyX1k1RWVMc0dDRFpDU3pLeWhNOG5kSzRPeWtNSjJtZGFjbjZ4RER1THNyeTByT0NSV1ZGS1pqY3RfLVdUNGtuVw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1hY3ppR3ZWOTczeF96dFI4Z1dhRUphTml1cDlXa0t2dTBRcElyX1k1RWVMc0dDRFpDU3pLeWhNOG5kSzRPeWtNSjJtZGFjbjZ4RER1THNyeTByT0NSV1ZGS1pqY3RfLVdUNGtuVw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="8">
@@ -589,7 +593,7 @@
   <h3>Y300 Billion Investment for Rare Earth Development off Minamitorishima</h3>
   <p>The Japanese government is set to allocate around 300 billion yen in budget targeting seabed rare earth mining off Minamitorishima.</p>
   <div class="memo">💡 Labo Note: Extraction at the world&#x27;s deepest point of 6,000 meters. A high-stakes national prestige gamble where failure is not an option.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rb0hlYXVLc3lMdXdFMGc2alVhUEtKS1hIS2h0LUFLb0xXTW01NlNRVTNKQVVFTFloRlVBUDMwN3d3TGlGVG1GM2tjYw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rb0hlYXVLc3lMdXdFMGc2alVhUEtKS1hIS2h0LUFLb0xXTW01NlNRVTNKQVVFTFloRlVBUDMwN3d3TGlGVG1GM2tjYw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -601,7 +605,7 @@
   <h3>Toyo Engineering Surges on Reports of Government&#x27;s Y300B Minamitorishima Rare Earth Investment</h3>
   <p>Following reports of the government&#x27;s massive rare earth investment, buying concentrated on related engineering stocks.</p>
   <div class="memo">💡 Labo Note: The real test is whether firms can deliver beyond expectations—handling actual plant construction and mining vessel procurement.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UWW9PSW9pS2Y5QmsySk9EWFJXTU5wUFJqUERyS2VxUzV6NWV3Mk1SbUVXR05EUTl6dTZtTDd6Z2Q1QzZrSUkwcmZhSVVkU3BHUElSMTJTc3RDNC1YRnFzSw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UWW9PSW9pS2Y5QmsySk9EWFJXTU5wUFJqUERyS2VxUzV6NWV3Mk1SbUVXR05EUTl6dTZtTDd6Z2Q1QzZrSUkwcmZhSVVkU3BHUElSMTJTc3RDNC1YRnFzSw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="8">
@@ -613,7 +617,7 @@
   <h3>Push for Domestic Rare Earths Accelerates: Y300B Minamitorishima Project Framed as National Scale</h3>
   <p>In response to China&#x27;s export controls, the Japanese government is moving to invest 300 billion yen toward domestic rare earth production off Minamitorishima.</p>
   <div class="memo">💡 Labo Note: A clear shift from mere rhetoric of &#x27;de-risking from China&#x27; to pragmatic supply chain restructuring.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1OOFhfdTdEaHFaXy16YkE4aDdzaDZhcGtGaFlBcVBQYmtrTW01M2dPbXVMaS1TTXQwZkdLYVk2Mm91ajJleTlmRHkwUnZrMlo5clpmTC1PUmttS3hYdi1aYVRTXzVWRTNVV0E4bXNlTE9fWTE4VHc?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1OOFhfdTdEaHFaXy16YkE4aDdzaDZhcGtGaFlBcVBQYmtrTW01M2dPbXVMaS1TTXQwZkdLYVk2Mm91ajJleTlmRHkwUnZrMlo5clpmTC1PUmttS3hYdi1aYVRTXzVWRTNVV0E4bXNlTE9fWTE4VHc?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="7">
@@ -625,7 +629,7 @@
   <h3>Japan Considers Y300 Billion Scale for Rare Earth Development in Remote Island Waters</h3>
   <p>The Mainichi Shimbun reported in English that the Japanese government is considering a 300 billion yen outlay for rare earth development in remote waters.</p>
   <div class="memo">💡 Labo Note: A clear signal to the international community that Japan will never yield to China&#x27;s economic coercion.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQUFGNVFiWmpNeEo3ZV9hMlFZekNqWWQxTU8zQl9zSnlsNU8wdEtvVm5QdmpWY2ZDXzRIQnhGcFJoWVlPVFpVdzNMT3RLTFBsUmd4SjBUUXBod0JBZEEyY0ctR1hvYlMtV0lyaDI0MzljRzQ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQUFGNVFiWmpNeEo3ZV9hMlFZekNqWWQxTU8zQl9zSnlsNU8wdEtvVm5QdmpWY2ZDXzRIQnhGcFJoWVlPVFpVdzNMT3RLTFBsUmd4SjBUUXBod0JBZEEyY0ctR1hvYlMtV0lyaDI0MzljRzQ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -637,7 +641,7 @@
   <h3>Fusion Energy: EU Leads Research, China Drives Innovation, US Tops Investment</h3>
   <p>An analysis of the tripartite nuclear fusion structure featuring Europe leading research, China driving innovation, and the US pouring in massive investments.</p>
   <div class="memo">💡 Labo Note: A true bipolar death game. Japan must navigate skillfully to avoid being left out in the cold.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -661,7 +665,7 @@
   <h3>核融合発電へ57社が結集、日本製鉄や三菱重工ら12業種が参画</h3>
   <p>核融合の商用化を目指し、日本の製造業が結集。サプライチェーンを国内で完結させる「巨大な鎖国要塞」の布石。</p>
   <div class="memo">💡 Labo Note: 部品供給で外貨を稼ぎつつ、ヘリカル型で世界規格を狙う二正面作戦の司令塔。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hai1aSUozVmlrMXZ3U3ZWbW5rSE01YTluYTkyMVotaGV1dElXbXZ1UW54Mk1zYnRQSXVheTBHMlBsSUZROEtqdTFmOXJqaEN1TnE1MjRuQzI0M2l4aExZdlJzUnRHZFJp?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hai1aSUozVmlrMXZ3U3ZWbW5rSE01YTluYTkyMVotaGV1dElXbXZ1UW54Mk1zYnRQSXVheTBHMlBsSUZROEtqdTFmOXJqaEN1TnE1MjRuQzI0M2l4aExZdlJzUnRHZFJp?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="7">
@@ -673,7 +677,7 @@
   <h3>Schaeffler Unveils 5MPa Pressurized Solid-State Battery Module for EVs and Humanoids</h3>
   <p>Germany&#x27;s Schaeffler revealed an automotive and humanoid-targeted solid-state battery module equipped with an appropriate pressurization mechanism. Hardware implementation design for commercialization is steadily taking shape.</p>
   <div class="memo">💡 Labo Note: Infrastructure building for next-generation power sources to run edge AI and autonomous robots is advancing.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMUtpc19uLVhPMFV0SFBtSmNOeGRUQVRpNC1UbTN1aW9jNWg0c2g4YU51QlljZ0pUWnpYQ29KNjRDQUVDeWVmbFpSZ1MycU12blA2YWZLSFZiV3I2clhEalVoQXY1TUJCSnd6Vkl6WQ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMUtpc19uLVhPMFV0SFBtSmNOeGRUQVRpNC1UbTN1aW9jNWg0c2g4YU51QlljZ0pUWnpYQ29KNjRDQUVDeWVmbFpSZ1MycU12blA2YWZLSFZiV3I2clhEalVoQXY1TUJCSnd6Vkl6WQ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="9">
@@ -685,7 +689,7 @@
   <h3>&#x27;FAST Alliance&#x27; Formed with 57 Companies Including Kansai Electric and MHI for Fusion Power Demonstration</h3>
   <p>The &#x27;FAST Alliance,&#x27; boasting a total project scale of 1 trillion yen and participation from 57 domestic firms like Kansai Electric and Mitsubishi Heavy Industries, has been launched. It aims to accelerate the realization of demonstration reactors and seize global standards by leveraging Japan&#x27;s strengths in superconducting coils and special materials.</p>
   <div class="memo">💡 Labo Note: The domestic infrastructure for a dual-front strategy—earning foreign currency through the tokamak war of attrition while targeting the helical helm—is finally activating in earnest.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9KYlBjVXVSbFNaVUJ1T0pSME1LYXllb1RUQjVBcHJZSHl2ZnVMeUhfYnJrdUNmRDJNeVFFN1BhQXJFZzV3aUhpUEhNNFJid19IM0tBZ0E3TjRxQlpvRElwUEMtVEFoQXE0aXQ4NUYya3oxbmtSVW5nWTZ2WGxQaUk?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fast-alliance-beryllium-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9KYlBjVXVSbFNaVUJ1T0pSME1LYXllb1RUQjVBcHJZSHl2ZnVMeUhfYnJrdUNmRDJNeVFFN1BhQXJFZzV3aUhpUEhNNFJid19IM0tBZ0E3TjRxQlpvRElwUEMtVEFoQXE0aXQ4NUYya3oxbmtSVW5nWTZ2WGxQaUk?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-fast-alliance-beryllium-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="7">
@@ -697,7 +701,7 @@
   <h3>All-Solid-State Sodium-Ion Batteries Surpass LIBs in Energy Density</h3>
   <p>Solid-state sodium-ion batteries, which drastically reduce dependence on rare metals, have achieved higher energy density than conventional automotive lithium-ion batteries (LIBs). Empirical research is surging as an alternative technology to achieve complete decoupling from China in the supply chain.</p>
   <div class="memo">💡 Labo Note: A critical trump card to build a &#x27;separate economic bloc&#x27; that neutralizes China&#x27;s rare metal encirclement.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrOVJFX3NiYkphc2FFbzVVTjA1N0pSNW5QMGdGUFJXZlhGem9venlwSkVYZDdZTVhlR3AwdHVtNmJ2WDBVOTZ0bWRTTzJIbmhJM19ZNTFJNkVya1F1cDFNemZ5Qmw3Ums?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrOVJFX3NiYkphc2FFbzVVTjA1N0pSNW5QMGdGUFJXZlhGem9venlwSkVYZDdZTVhlR3AwdHVtNmJ2WDBVOTZ0bWRTTzJIbmhJM19ZNTFJNkVya1F1cDFNemZ5Qmw3Ums?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="10">
@@ -745,7 +749,7 @@
   <h3>Six of the World&#x27;s Top Ten Automakers Wager on Specific Solid-State Battery Makers</h3>
   <p>A majority of major automakers are intensively investing in and partnering with specific, influential solid-state battery developers. A subsurface battle for supply chain turf is accelerating for survival.</p>
   <div class="memo">💡 Labo Note: Evidence of entering a brutal &#x27;winner-take-all&#x27; game where only the victors reap the rewards.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -757,7 +761,7 @@
   <h3>京大発ベンチャー主導、核融合発電実現へ57社が結集</h3>
   <p>産学連携で核融合の商用化を推進。日本の技術力を結集し、次世代エネルギーのプラットフォーマーを目指す。</p>
   <div class="memo">💡 Labo Note: 大企業がベンチャーのスピード感に追従できるか、組織の壁を壊せるかが鍵。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE15czdUSGQ3b2p4X05GR0NrYmxJUXMyeE9BZjlZZUdMdVJscDVMdGZDUVRheHRCUDRVZ21Edy1DUHBDb2RDSlVvU1laVnNqOVVwY1E?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE15czdUSGQ3b2p4X05GR0NrYmxJUXMyeE9BZjlZZUdMdVJscDVMdGZDUVRheHRCUDRVZ21Edy1DUHBDb2RDSlVvU1laVnNqOVVwY1E?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -769,7 +773,7 @@
   <h3>国産核融合発電の社会実装へ、AI設計を活用し2030年の実証を目指す</h3>
   <p>AIによる設計最適化を武器に、2030年の実証運転を目指す。核融合とAIの相互依存ループを日本国内で確立する試み。</p>
   <div class="memo">💡 Labo Note: AIによる設計短縮が、日本の「慎重さ」という弱点を補えるかが勝負の分かれ目。</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yYXlab1VjTDJ3VlNabko3SUt0UU1lWkVwOFVFeFB1cnBjaTMwamlRd2JGNnlHN1RxeWJuMWtPcDJYUTE1YzJ3aU15dDhEVjA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yYXlab1VjTDJ3VlNabko3SUt0UU1lWkVwOFVFeFB1cnBjaTMwamlRd2JGNnlHN1RxeWJuMWtPcDJYUTE1YzJ3aU15dDhEVjA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="7">
@@ -805,7 +809,7 @@
   <h3>US: Novel Solid-State Batteries Achieved High Energy Density and Long Lifespan Without Pressurization</h3>
   <p>New solid-state battery technology requiring no pressurization mechanism has been developed in the US, promising improvements in energy density and lifespan. It could become a game-changer by reducing manufacturing costs and complexity.</p>
   <div class="memo">💡 Labo Note: If a technology breaks the &#x27;curse of pressurization,&#x27; it will instantly trigger a snowball effect (self-replicating mass production).</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXRxbU5UOTlnTHVlR08yU00zeWtKS1ZlMnF6T2ZXb1YwQVVoZUJyTkNJVjdsZzNGVHo5aGlhaXB6T3lYaUd6VWs1ZkZJVTN6b21qZWJkUFRsUHBPM0hVd0dHVHhmbWh5OXRWNVpwN0tXZW1KYXhxWEVmLWl0SENmOFhQRU56aUE?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXRxbU5UOTlnTHVlR08yU00zeWtKS1ZlMnF6T2ZXb1YwQVVoZUJyTkNJVjdsZzNGVHo5aGlhaXB6T3lYaUd6VWs1ZkZJVTN6b21qZWJkUFRsUHBPM0hVd0dHVHhmbWh5OXRWNVpwN0tXZW1KYXhxWEVmLWl0SENmOFhQRU56aUE?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-battery" data-theme="全固体電池" data-score="6">
@@ -841,7 +845,7 @@
   <h3>AIST Develops Robotic Experiment System to Support Solid-State Battery Material Discovery</h3>
   <p>The National Institute of Advanced Industrial Science and Technology (AIST) has developed a robotic experimentation system that automates and accelerates the search for new solid-state battery materials.</p>
   <div class="memo">💡 Labo Note: Materials informatics driven by AI and robotics. The key lies in how effectively this bridges labor shortages.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDQ5bk5YYTVrV2U3MEtSZVNlSWZtUXZERnFFZDB0ZUxER3lWVjZndkFDdDFFdlBGUFlNeWRyQjVqMm5WVTlyVFlmNmpXcENybmNWbGt2cmQ3MDNTeTdHUmI0SGRCOVRzak9FQ3JkTmtFVmR4Zkhubk9Mb2t6dHYyaVdOOA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDQ5bk5YYTVrV2U3MEtSZVNlSWZtUXZERnFFZDB0ZUxER3lWVjZndkFDdDFFdlBGUFlNeWRyQjVqMm5WVTlyVFlmNmpXcENybmNWbGt2cmQ3MDNTeTdHUmI0SGRCOVRzak9FQ3JkTmtFVmR4Zkhubk9Mb2t6dHYyaVdOOA?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="5">
@@ -877,7 +881,7 @@
   <h3>Japan&#x27;s Rare Earth Development Plan Shapes Global Deep-Sea Mining Rules</h3>
   <p>Analysis highlights how Japan&#x27;s deep-sea rare earth development project is heavily influencing the formulation of global deep-sea mining regulations.</p>
   <div class="memo">💡 Labo Note: Beyond mere resource procurement, the aim is to establish international standards and block the rise of &#x27;China standards&#x27;.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQTG1kUlN2R0x6aXJPeG9nUUpWMlRuZnpZV1YwUlVJRmhpbURVbkpBbGJ3YzhyOFNYdnc3blRXeWRHdmRQTDhYUmwtSzFDaVl6Z2dUdFVORi1kNlJ3N1FRbmlsRXNoUFdDbUVwRE1sZV91MjJwd2ZFQlJybmZOVjdYd2ZsTEdONGNFUzJhbUpiekZJT05NU3kwUVBYTkh3NEhW?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQTG1kUlN2R0x6aXJPeG9nUUpWMlRuZnpZV1YwUlVJRmhpbURVbkpBbGJ3YzhyOFNYdnc3blRXeWRHdmRQTDhYUmwtSzFDaVl6Z2dUdFVORi1kNlJ3N1FRbmlsRXNoUFdDbUVwRE1sZV91MjJwd2ZFQlJybmZOVjdYd2ZsTEdONGNFUzJhbUpiekZJT05NU3kwUVBYTkh3NEhW?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="4">
@@ -901,7 +905,7 @@
   <h3>Japan&#x27;s Forgotten Island Gains Global Limelight</h3>
   <p>Bloomberg features the remote, once-forgotten island of Minamitorishima as a frontline outpost for Japan&#x27;s economic security.</p>
   <div class="memo">💡 Labo Note: Global investors are closely eyeing the treasure trove sleeping within Japan&#x27;s Exclusive Economic Zone (EEZ).</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzJkejdtTFhWRnRiRldBR19VeXNzR0N2VGN2YjNBNlR2alBGUl9GSHpOMUs1c19NZmR6QUhIV2pBMm54bjJyV1puU05KMElvcC1tMUx2M19uSzdHeDdrdk50MlRDbUY3TldRRF9MeGthZmc4cGFMRlBhVVBvaG5uY2tWMFBBM3dxR1gyVzgxQ1YtTmlhMGxDWlBEc3ROZUF3X21odkUyRDJPR3pBTlVlRnRDMDRyUW1QVHA0bTNFdXgwWkE?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzJkejdtTFhWRnRiRldBR19VeXNzR0N2VGN2YjNBNlR2alBGUl9GSHpOMUs1c19NZmR6QUhIV2pBMm54bjJyV1puU05KMElvcC1tMUx2M19uSzdHeDdrdk50MlRDbUY3TldRRF9MeGthZmc4cGFMRlBhVVBvaG5uY2tWMFBBM3dxR1gyVzgxQ1YtTmlhMGxDWlBEc3ROZUF3X21odkUyRDJPR3pBTlVlRnRDMDRyUW1QVHA0bTNFdXgwWkE?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="6">
@@ -913,7 +917,7 @@
   <h3>Japan and US Plan World&#x27;s Deepest Seafloor Mine to Counter China</h3>
   <p>The Japan Times reports that Japan and the US are teaming up to plan the world&#x27;s deepest seafloor mining project as part of an encirclement strategy against China.</p>
   <div class="memo">💡 Labo Note: Operating at a grueling depth of 6,000 meters. The technical hurdles are immense, but failure means remaining a permanent subcontractor to China.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUd0S1ZJYkpJaUdUMzNaLUQyeUd5QmlvMEJqbVhKdXBQTVFLTEJMWDBXamlMT0JIWXEtQVIxaW5FZ3ljekhib2ctM2tFTW1ocmVCVTJGTTJ1OWNtUF94NTFqN1Z6VENqamVmVzdQd0RNY3ZVZTRjUWVIaWh2SFdIVnVnMVpXekU?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUd0S1ZJYkpJaUdUMzNaLUQyeUd5QmlvMEJqbVhKdXBQTVFLTEJMWDBXamlMT0JIWXEtQVIxaW5FZ3ljekhib2ctM2tFTW1ocmVCVTJGTTJ1OWNtUF94NTFqN1Z6VENqamVmVzdQd0RNY3ZVZTRjUWVIaWh2SFdIVnVnMVpXekU?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="5">
@@ -925,7 +929,7 @@
   <h3>Japan and US to Mine Rare Earths at 6,000-Meter Depth to Counter China</h3>
   <p>Ukrainian media reports that Japan and the US are advancing joint plans to mine deep-sea rare earths at a depth of 6,000 meters to counter China.</p>
   <div class="memo">💡 Labo Note: A flashpoint of geopolitics connecting global lines. A resource-poor Western collective defense framework.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjhXdzlyQzJrd1RwYklYejA1RWZOcUtFX0E0OEhoaGktVzFYRmtfVkRBTTdvRGNEMnlhRXE0bWJEVDk5UWk2S2stLUJyaktJNk5WZ3NKUXJ1ZVFfUEZDLWhUWFJMbV9RQlpSQ2EwbVAwbmNwa1BvV3R4QWVvN0t3YWQwbFFGRzZOUEtoTjZKRS0yU1ZNNjYxUklJeWhvTG8yeDlINmZiUmE2TVF40gGrAUFVX3lxTE5KNXVueGV3b1YwcjNONWN2M1Q0V1locUl1SkdpemJvLWl2N3hqQVBLRGhmMlZMUGhIaUp0NGdiNUI4cnFJZUdrY1dhZFZ2czljZFlHSEhvTW1xeTlsSWRqNzJhT2dMcWtxZ3ZlN0gxeWxLaXR6SXdBdkFFSkhzWEdIZGRQZElXalFJa3IyWHJGeC1ESUx3YXFvWDNqWk5BamlKd1lLNW5tLThWcw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjhXdzlyQzJrd1RwYklYejA1RWZOcUtFX0E0OEhoaGktVzFYRmtfVkRBTTdvRGNEMnlhRXE0bWJEVDk5UWk2S2stLUJyaktJNk5WZ3NKUXJ1ZVFfUEZDLWhUWFJMbV9RQlpSQ2EwbVAwbmNwa1BvV3R4QWVvN0t3YWQwbFFGRzZOUEtoTjZKRS0yU1ZNNjYxUklJeWhvTG8yeDlINmZiUmE2TVF40gGrAUFVX3lxTE5KNXVueGV3b1YwcjNONWN2M1Q0V1locUl1SkdpemJvLWl2N3hqQVBLRGhmMlZMUGhIaUp0NGdiNUI4cnFJZUdrY1dhZFZ2czljZFlHSEhvTW1xeTlsSWRqNzJhT2dMcWtxZ3ZlN0gxeWxLaXR6SXdBdkFFSkhzWEdIZGRQZElXalFJa3IyWHJGeC1ESUx3YXFvWDNqWk5BamlKd1lLNW5tLThWcw?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="4">
@@ -961,7 +965,7 @@
   <h3>Japan Turns to the Ocean in Pursuit of Rare Earth Independence</h3>
   <p>Detailed report on the backdrop of Japan seeking a lifeline in ocean-based rare earth development to break away from dependence on China.</p>
   <div class="memo">💡 Labo Note: The structural destiny of an island nation devoid of land resources, forcing it to look toward the sea.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTnUwa2xUSThtRkx6by16OGNoX3c1RzJ2UWw4LUhrSkpGZU5UYWxma2xySU5sMHhVZmZLMzRtcnBCbzBIRFZESG1sNEFZWVdaUS1YYQ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTnUwa2xUSThtRkx6by16OGNoX3c1RzJ2UWw4LUhrSkpGZU5UYWxma2xySU5sMHhVZmZLMzRtcnBCbzBIRFZESG1sNEFZWVdaUS1YYQ?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-rare" data-theme="南鳥島レアアース" data-score="9">
@@ -997,7 +1001,7 @@
   <h3>Japan Recovers Rare Earth-Rich Mud from Seabed to Reduce Dependence on China</h3>
   <p>The Associated Press details Japan&#x27;s successful retrieval of rare earth mud from the ocean floor, aimed at lowering its reliance on China.</p>
   <div class="memo">💡 Labo Note: Shifting from the technical demonstration phase into infrastructure investment for social implementation and commercialization.</div>
-  <div class="meta"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXk5eWVmRldNcjgwSVp5TTAtZGx2UEw0S25SbHZTM3VVUVFIdFJFWjNIdkQ3Z05DLURjV0N2bk13YWo5TU9ibENudmhqTnpwVHVJRFAtTmZuWEVxZmVZMXVHSmNsZ0JGVW0temdaU1U1QW5RTElkVVdySzJYbkVIMTdsbER6QWEya3ZyYk5kbUlXT2lKSlo4?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">🎧 Deep-Dive Analysis</a></div>
+  <div class="meta"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXk5eWVmRldNcjgwSVp5TTAtZGx2UEw0S25SbHZTM3VVUVFIdFJFWjNIdkQ3Z05DLURjV0N2bk13YWo5TU9ibENudmhqTnpwVHVJRFAtTmZuWEVxZmVZMXVHSmNsZ0JGVW0temdaU1U1QW5RTElkVVdySzJYbkVIMTdsbER6QWEya3ZyYk5kbUlXT2lKSlo4?oc=5" target="_blank" rel="noopener">🔗 Source</a> ／ <a href="/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/">📄 Deep-Dive Analysis</a></div>
 </div>
 
 <div class="card vault-item theme-fusion" data-theme="核融合" data-score="9">

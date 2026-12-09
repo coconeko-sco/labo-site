@@ -17,6 +17,7 @@ THEME_EN_MAP = {
     "南鳥島レアアース": "Minamitorishima Rare Earths",
     "核融合": "Nuclear Fusion",
     "全固体電池": "Solid-State Batteries",
+    "クロス分析": "Cross-Theme Analysis",
 }
 
 
@@ -27,6 +28,8 @@ def theme_class(theme: str) -> str:
         return "theme-fusion"
     if "電池" in theme:
         return "theme-battery"
+    if "クロス" in theme:
+        return "theme-cross"
     return "theme-default"
 
 
@@ -102,7 +105,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   :root {{
     --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
     --accent:#38bdf8; --border:#334155;
-    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
   }}
   body {{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }}
   header {{ background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }}
@@ -119,6 +122,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   .card.theme-rare {{ border-left-color:var(--c-rare); }}
   .card.theme-fusion {{ border-left-color:var(--c-fusion); }}
   .card.theme-battery {{ border-left-color:var(--c-battery); }}
+  .card.theme-cross {{ border-left-color:var(--c-cross); }}
 
   .meta {{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }}
   .date-badge {{ color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }}
@@ -126,8 +130,10 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   .theme-rare .tag {{ background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }}
   .theme-fusion .tag {{ background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }}
   .theme-battery .tag {{ background:#34d39922; color:var(--c-battery); border-color:#34d39966; }}
+  .theme-cross .tag {{ background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }}
   .theme-default .tag {{ background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }}
 
+  .audio-badge {{ padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }}
   .score-badge {{ padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }}
   .score-badge.mid {{ color:#e2e8f0; border-color:#64748b; }}
   .score-badge.high {{ color:#fde047; border-color:#eab30888; background:#eab3081a; }}
@@ -141,6 +147,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 {{ color:var(--c-rare); }}
   .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 {{ color:var(--c-fusion); }}
   .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 {{ color:var(--c-battery); }}
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 {{ color:var(--c-cross); }}
 
   a {{ color:var(--accent); text-decoration:none; }}
   a:hover {{ text-decoration:underline; }}
@@ -218,7 +225,7 @@ def build_vault_page(vault_logs: list, lang: str):
 
         if v.get("article_slug"):
             art_href = f"/en/articles/{v['article_slug']}/" if is_en else f"/articles/{v['article_slug']}/"
-            art_label = "🎧 Deep-Dive Analysis" if is_en else "🎧 深掘り考察＆音声へ"
+            art_label = "📄 Deep-Dive Analysis" if is_en else "📄 深掘り考察へ"
             art_link = f' ／ <a href="{art_href}">{art_label}</a>'
         else:
             art_link = ""
@@ -328,10 +335,15 @@ def main():
         articles.append(d)
 
     # 1. 個別記事ページ（日本語・英語）
+    audio_count = 0
     for art in articles:
         stem = art["file_stem"]
         tcls = theme_class(art.get("theme", ""))
-        mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if art.get("mp3_file") else ""
+        has_mp3 = bool(art.get("mp3_file"))
+        if has_mp3:
+            audio_count += 1
+        mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if has_mp3 else ""
+        audio_badge_ja = ' <span class="audio-badge">🎧 特選ラジオ</span>' if has_mp3 else ""
         sources_html = "".join(
             f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener" title="{html.escape(u)}">一次ソース #{idx} ({html.escape(urlparse(u).netloc or u)})</a></li>'
             for idx, u in enumerate(art.get("source_urls", []), 1)
@@ -341,7 +353,7 @@ def main():
         ja_dir.mkdir(parents=True, exist_ok=True)
         ja_content = f"""
 <div class="card {tcls}">
-  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span></div>
+  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span>{audio_badge_ja}</div>
   <h1>{html.escape(art['title_ja'])}</h1>
   {mp3_html}
   {md_to_html(art['body_ja'])}
@@ -375,10 +387,12 @@ def main():
     for art in articles:
         stem = art["file_stem"]
         tcls = theme_class(art.get("theme", ""))
-        mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if art.get("mp3_file") else ""
+        has_mp3 = bool(art.get("mp3_file"))
+        mp3_html = f'<audio controls src="{art["mp3_file"]}"></audio>' if has_mp3 else ""
+        audio_badge_ja = ' <span class="audio-badge">🎧 特選ラジオ</span>' if has_mp3 else ""
         cards_ja += f"""
 <div class="card {tcls}">
-  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span></div>
+  <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span>{audio_badge_ja}</div>
   <h2><a href="/articles/{stem}/">{html.escape(art['title_ja'])}</a></h2>
   {mp3_html}
   <p><a href="/articles/{stem}/">記事を読む →</a></p>
@@ -465,7 +479,13 @@ Allow: /
 Sitemap: {SITE_URL}/sitemap.xml
 '''
     (PUBLIC_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8")
-    print(f"HTMLビルド完了（日英対応）！ 記事: {len(articles)}件 / 網羅ログ: {len(vault_logs)}件")
+
+    # 6. ビルド後の最低限の検品（サイレントバグ防止）
+    index_path = PUBLIC_DIR / "index.html"
+    if not index_path.exists() or index_path.stat().st_size < 1000:
+        raise RuntimeError("ビルド検品エラー: public/index.html が異常に小さいか存在しません。")
+
+    print(f"[SUMMARY] HTMLビルド完了 / 記事:{len(articles)}件（うち特選ラジオ:{audio_count}件） / 網羅ログ:{len(vault_logs)}件")
 
 
 if __name__ == "__main__":
