@@ -6,8 +6,18 @@
   },
   {
     "theme": "南鳥島レアアース",
+    "lang": "ja",
+    "query": "レアアース 精錬 脱中国 OR 三井金属 OR 九州"
+  },
+  {
+    "theme": "南鳥島レアアース",
     "lang": "en",
     "query": "Minamitorishima rare earth"
+  },
+  {
+    "theme": "南鳥島レアアース",
+    "lang": "en",
+    "query": "rare earth refining Japan OR US decoupling China"
   },
   {
     "theme": "核融合",
@@ -16,8 +26,18 @@
   },
   {
     "theme": "核融合",
+    "lang": "ja",
+    "query": "ヘリカルフュージョン OR 核融合 データセンター OR トカマク"
+  },
+  {
+    "theme": "核融合",
     "lang": "en",
     "query": "nuclear fusion energy"
+  },
+  {
+    "theme": "核融合",
+    "lang": "en",
+    "query": "Helical Fusion OR Commonwealth Fusion OR Helion energy"
   },
   {
     "theme": "全固体電池",
@@ -26,7 +46,27 @@
   },
   {
     "theme": "全固体電池",
+    "lang": "ja",
+    "query": "全固体電池 トヨタ OR 出光 OR 三井金属 OR CATL"
+  },
+  {
+    "theme": "全固体電池",
     "lang": "en",
     "query": "solid-state battery"
+  },
+  {
+    "theme": "全固体電池",
+    "lang": "en",
+    "query": "solid-state battery Toyota OR CATL OR Factorial OR Samsung"
+  },
+  {
+    "theme": "地政学",
+    "lang": "ja",
+    "query": "台湾有事 半導体 OR TSMC 熊本"
+  },
+  {
+    "theme": "地政学",
+    "lang": "ja",
+    "query": "北朝鮮 ロシア 弾薬 OR 技術供与"
   }
 ]
