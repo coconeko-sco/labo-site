@@ -357,8 +357,7 @@ def main():
   <h1>{html.escape(art['title_ja'])}</h1>
   {mp3_html}
   {md_to_html(art['body_ja'])}
-  <h2>一次ソース</h2>
-  <ul>{sources_html}</ul>
+  {f"<h2>一次ソース</h2><ul>{sources_html}</ul>" if sources_html else ""}
 </div>
 <p><a href="/">← トップへ戻る</a></p>
 """
@@ -373,8 +372,7 @@ def main():
   <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(theme_label(art['theme'], 'en'))}</span></div>
   <h1>{html.escape(art['title_en'])}</h1>
   {md_to_html(art['body_en'])}
-  <h2>Primary Sources</h2>
-  <ul>{sources_html}</ul>
+  {f"<h2>Sources</h2><ul>{sources_html}</ul>" if sources_html else ""}
 </div>
 <p><a href="/en/">← Back to Top</a></p>
 """
