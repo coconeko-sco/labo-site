@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>核融合の「二正面作戦」と2027年審判の日：日本の独自路線が世界を動かす | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }
+  .map-box { background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }
+  .map-box.fusion { border-top-color:var(--c-fusion); }
+  .map-box.rare { border-top-color:var(--c-rare); }
+  .map-box.battery { border-top-color:var(--c-battery); }
+  .map-box.cross { border-top-color:var(--c-cross); }
+  .map-step { font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .map-box h3 { margin:4px 0 8px; font-size:1.05rem; }
+  .map-box p { margin:0; font-size:0.9rem; color:#cbd5e1; }
+  .timeline-list { list-style:none; padding:0; margin:14px 0 24px; }
+  .timeline-list li { background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }
+  .pillar-list { list-style:none; padding:0; margin:10px 0 22px; }
+  .pillar-list li { padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">つながろ LABO</a>
+      <a href="/">最新考察</a>
+      <a href="/map/">全体相関図</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-09-nuclear-fusion-helix-kanata-2026/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-fusion">
+  <div class="meta"><span class="date-badge">2026-12-09</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
+  <h1>核融合の「二正面作戦」と2027年審判の日：日本の独自路線が世界を動かす</h1>
+  <audio controls src="/audio/2026-12-09-nuclear-fusion-helix-kanata-2026.mp3"></audio>
+  <h3>事実の整理：世界が動いた2026年後半の核融合シフト</h3>
+<p>2026年に入り、次世代エネルギーの主役である核融合を巡る動きが急加速している。同年11月、日本が進める「ヘリカル型」核融合プログラムに対して巨額の政府系補助金が投入され、開発が強力にバックアップされることが決定した。さらに、量子科学技術研究開発機構（QST）とNTTが超高温プラズマの変動を抑え込む超高速リアルタイム通信技術を共創し、日本のスタートアップは2027年にパイロット炉での通電テスト開始を控えるなど、海外メディアもその動向を注視している。一方で、中国企業がプラズマ安定化で3時間の維持記録を達成するなど、物量と力技による開発スピードも決して侮れない状況にある。</p>
+<h3>なぜこうなっているのか：米中の突貫炉と日本の「定常運転」という生存戦略</h3>
+<p>この激しい開発競争の裏には、AIデータセンターの爆発的増加に伴う「電力の物理的限界」という降りられないデスゲームが存在する。米国勢は、AI競争で中国に負けないために、3ヶ月〜1年ごとの炉壁パーツの全交換を前提とした「消耗・使い捨て型のトカマク炉」で強引に発電させる実利主義に振り切っている。中国もまた、サイズや安全性を度外視した力技の巨大炉で追随している。</p>
+<p>これに対し、日本とドイツが握る「ヘリカル型」は、ネジれた複雑な超伝導コイルでプラズマを閉じ込め、24時間365日の「真の連続定常運転」を狙う本命路線だ。日本が米国式の突貫炉ではなくヘリカル型（Helix KANATA系）にこだわるのは、放射化した炉内パーツを頻繁に交換する消耗型が日本の安全基準や保守性に合わないからに他ならない。日本はまず、米中のトカモク競争に対して超伝導コイルや炉壁パーツ、さらにNTTの通信制御技術などの「ツルハシ」を売りまくって外貨を稼ぎ、約5年遅れて商用初号機を稼働させるという「二正面作戦」を描いている。</p>
+<h3>足元の現実と九州のインフラへの着地</h3>
+<p>世界規模の技術覇権争いの裏で、この巨大インフラの波は日本の足元、特に九州の土地と産業を静かに書き換えている。熊本の半導体ライン（TSMC）を支える電力需要や、大牟田を中心とした先端材料・精錬のサプライチェーン、そして福岡北部・宗像周辺に広がる物流量の受け皿など、エネルギー・資源・電池を巡る国内の要塞化が同時並行で進行している。核融合の実用化は、もはや遠い未来の科学の話ではなく、日本の足元の工業地帯を再定義する死活問題なのだ。</p>
+<h3>OSの予測とのズレ・死角：予測を上回る中国の「力技」と通信・制御の武器</h3>
+<p>マスターOSの予測では、約10年後の2035年前後に米中がトカマク型を初稼働させ、日本が約15年後にヘリカル型を稼働させるタイムラインを描いていた。しかし、今回の中国企業による「3時間の維持記録達成」は、力技と物量による実証スピードが想定以上に早いことを示している。この死角を突くため、日本は単なる物理的な炉の大きさではなく、QSTとNTTが示すような「通信と制御のソフトウェア（頭脳戦）」でプラズマの不安定性をねじ伏せるアプローチを強めている。物量で勝てない日本が、精密制御と高精度部品の供給網でどこまで主導権を握り続けられるかが勝負の分かれ目となる。</p>
+<h3>こうなったら / ならなかったら：2027年テストの結末が分ける未来</h3>
+<p>もし、2027年に予定されている日本のスタートアップによるパイロット炉の通電テストが成功し、通信・制御技術との合わせ技が実証されれば、日本は単なる下請けサプライヤーから「世界のエネルギー規格の胴元（プラットフォーマー）」へと一気に駆け上がる。逆に、このテストがごたついたり、米中の消耗型トカマクがAIの電力需要を圧倒的なスピードで飲み込んでしまった場合、日本は優れた部品を作るだけの「下請けの王様」に留まり、エネルギーの輸入依存構造から抜け出せない茹でガエル状態に陥るリスクを抱えている。2027年の審判の日まで、残された時間はわずかだ。</p>
+  <h2>一次ソース</h2><ul><li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWlNSkpoU3pYb3FiZ3hrcWc0WUJLNktSSldma3hNYXlTdTFsRkFqMmh0ang4Z1NNWDE1cVhjeU43VnByRnNrbGxyXzZUTUVNVmo1VXFBSmpTM0Y4NE5MM3RDcHFDZWluVlFXYVU3Y091aVlEaDVVY3lsU1JMb210QjF6YXJyeFhsMnBTbTdQTk5iUDN5MHNTVWcwaGxLVVEyQnpOcEI4Q2l5Ti1SZkE?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWlNSkpoU3pYb3FiZ3hrcWc0WUJLNktSSldma3hNYXlTdTFsRkFqMmh0ang4Z1NNWDE1cVhjeU43VnByRnNrbGxyXzZUTUVNVmo1VXFBSmpTM0Y4NE5MM3RDcHFDZWluVlFXYVU3Y091aVlEaDVVY3lsU1JMb210QjF6YXJyeFhsMnBTbTdQTk5iUDN5MHNTVWcwaGxLVVEyQnpOcEI4Q2l5Ti1SZkE?oc=5">一次ソース #1 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcHJqRldPcE9qX3Z5VGJJVXp2dmtpeUswM2REcUM2US10bnhDTnRyMDdVLVM2UjI1S1JPLUhyOEpxcXFLX3FZXzRvQk91LXpTZGRWNXJR?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcHJqRldPcE9qX3Z5VGJJVXp2dmtpeUswM2REcUM2US10bnhDTnRyMDdVLVM2UjI1S1JPLUhyOEpxcXFLX3FZXzRvQk91LXpTZGRWNXJR?oc=5">一次ソース #2 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSmpVWDVlQVlqcWJjR2lScVJzb3lZLWNMbVpYSFVoOWJYTmwyWGlKRldkSmtEaTdETjBxTGd2TTFpcG1WM2kzOXpsaFhscnR3QUVYTmRDd1ZxeHdpcm82Rl9pUWRvRjFZOU05bzBJLV9xTE8wMHp2NkFmNENOZG9IUFhPenI4M2gwdGgzd2NHOXpOQ3hTby02VWdYQlNOZEhIT3llek51Wkp3Rk5TMEV4YllLYm5Lam9BN2RYd09Gczk?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSmpVWDVlQVlqcWJjR2lScVJzb3lZLWNMbVpYSFVoOWJYTmwyWGlKRldkSmtEaTdETjBxTGd2TTFpcG1WM2kzOXpsaFhscnR3QUVYTmRDd1ZxeHdpcm82Rl9pUWRvRjFZOU05bzBJLV9xTE8wMHp2NkFmNENOZG9IUFhPenI4M2gwdGgzd2NHOXpOQ3hTby02VWdYQlNOZEhIT3llek51Wkp3Rk5TMEV4YllLYm5Lam9BN2RYd09Gczk?oc=5">一次ソース #3 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CY2NsU2F0WnRCYWY4bThYYWFZMWVwODk3VlBPMjNXWFQ0QXNaN0k5bEJQNFVTbTNaUXBjaWktV1k5a0o0d1pGeTY1dGJTUVAtQUhkUE5wTmVidw?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CY2NsU2F0WnRCYWY4bThYYWFZMWVwODk3VlBPMjNXWFQ0QXNaN0k5bEJQNFVTbTNaUXBjaWktV1k5a0o0d1pGeTY1dGJTUVAtQUhkUE5wTmVidw?oc=5">一次ソース #4 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2JoQ1RreDAtbURma3ZsOUtQUnpXR3F4LUlrR3d3S3JnNUVscVNBZF9UOWJYdWRqNmdGckhVcU9QeTlMbGR6TEdjdGxENFhPQTAyd09lUEw0X0xlczFEZFFzUFktandyTnl1QS1IWnVhaGQtX1RLOVpFVl9BWGUxNEZhSDFIOV9FcUU2VjJqbTI4MF9XSUVNbFoyTFhEcXNicXlxOV83QXJZOHVnSHBoWjBQVW05dw?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2JoQ1RreDAtbURma3ZsOUtQUnpXR3F4LUlrR3d3S3JnNUVscVNBZF9UOWJYdWRqNmdGckhVcU9QeTlMbGR6TEdjdGxENFhPQTAyd09lUEw0X0xlczFEZFFzUFktandyTnl1QS1IWnVhaGQtX1RLOVpFVl9BWGUxNEZhSDFIOV9FcUU2VjJqbTI4MF9XSUVNbFoyTFhEcXNicXlxOV83QXJZOHVnSHBoWjBQVW05dw?oc=5">一次ソース #5 (news.google.com)</a></li></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）
+  </div>
+</footer>
+</body>
+</html>
