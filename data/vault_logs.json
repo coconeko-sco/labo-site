@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-11",
+    "theme": "核融合",
+    "score": 6,
+    "title": "毛利衛氏がヘリカル型核融合スタートアップのアドバイザーに就任",
+    "summary": "宇宙飛行士の毛利衛氏がHelical Fusionのアドバイザーに就任し、サイエンスコミュニケーションの観点から支援する。",
+    "labo_memo": "日本の2040年前後商用化を目指すヘリカル型（Helix KANATA）の認知度底上げに期待。",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xd2lEbGRiTW96QmlDY0k1Z0lreG4wVlJ1YTM4MWtlXy1CUkhGaThybXFCOUUtZlRpVXBCV2FOaGdQMW8yUU9n?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "核融合",
+    "score": 6,
+    "title": "毛利衛氏がヘリカル型核融合企業の科学アドバイザーに就任（海外報道）",
+    "summary": "日本の核融合ベンチャー「ヘリカル・フュージョン」に毛利衛氏が参画したことが海外メディアでも大きく報じられた。",
+    "labo_memo": "世界が注目する日本の独自炉型ヘリカル。技術の信頼性を高める強力な布陣。",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGxzeWhHRmhWZUJGeTJ0VkZVSzlXWHRjZzNRZmoxODM3ME9yc2gzOUc4RUJ2bnRKSXhqNFNLbzA4UG05VDhORVYwc0ROWnVnQUVoT1FNQUFSV0NwY3BiMEV3Y0Jtb0owVVFGX3l0aHFocDlQT29HdDBfQ0trRUJFMEJIcjU2SFhOTERzRXJ3c21oWjI2NTV5S1lKUWloUFFVYXFCMzZzbVZWWWw3SnF0cTZPVQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "日本国内の固体電解質市場、2035年に向けた成長予測",
+    "summary": "全固体電池の量産化を支える次世代材料・固体電解質の市場が、2035年に向けて急拡大するとの予測が公表された。",
+    "labo_memo": "2035年はトカマク型炉の初稼働と重なる、日本の次世代インフラが切り替わる境界線。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKZHhZeGNNSGRza3NOVTVscWVIa3FBZ0UzNnhyMHdOZ1ZzM1BTMGc0QVkzOTQ0WjB6SkF6YU5BanhiSjFvbnZ4SF9ENUlWRmc?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "次世代材料産業の成長を支える日本固体電解質市場の展望",
+    "summary": "全固体電池の量産化に不可欠な固体電解質の国内市場規模について、中長期的な成長戦略が示された。",
+    "labo_memo": "材料のサプライチェーンを国内でどこまで固められるかが、経済安全保障の生命線。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MN045VEE0eWlDNzNwdjNxTEo1LWJobUw0OU44aWhzS0dCX21RSmdKUm9CZldsRmVaVWF3UXFfUnN4WVpva3N6RHlid2tHSFk?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "高湿度耐性を持つ有望な全固体電池用電解質の発見",
+    "summary": "従来よりもはるかに高い湿度に耐えることができる新しい全固体電池用電解質が開発され、耐久性の課題に光。",
+    "labo_memo": "弱点だった水分耐性がクリアされれば、車載や過酷な環境での実用化スピードが一気に跳ね上がる。",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnlJaXE4aGFmaGFRVzdfakk4cVJLb1p2TmwxMzRBMVB4VVZiMVJWSzlsc3g2QU4wUzY4cDAwMjNDR21YYjhiRWppbkdCX3EzdUkzNXRnaVRCVUFHN2VCNFc2bExYakFqWmR2TktIRC1qZHU1SGJaVDRmOHBLTW83OUd1RURSRWNt?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "中国・北京で全固体電池の国家安全基準キックオフ会議が開催、産業化が急加速へ",
+    "summary": "北京で全固体電池の国家安全基準策定に向けたキックオフ会議が開かれ、中国が官民一体で次世代電池の標準化と商用化のアクセルを踏み始めた。",
+    "labo_memo": "お金の暴力によるダンピングと規格統一のプレッシャーが、西側のサプライチェーンを本気で追い詰めている。",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmpTNUVGTExEOEV4aDNUMXRmSlNqQVBza0s5THJfd1BVQXhNWWlIbmZsbUNOaml2T011QWdkNTRrVWVlUnAxODRKS0xndTBpd1YwX1k3dk9QWlA3WnQyX05uMmpPbmk0Q3JvMDhlX3dtS2pvbHRxTWlUY1RGdXdXVVZlcFBVbDN1U2xZQWhsUXUyQlRNbm1ENFBYblJvSFRVX24tUE44MGRFVVVKQ0NzeWZWUXc5eGhrZFhV?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-10",
     "theme": "全固体電池",
     "score": 7,
@@ -7,7 +67,8 @@
     "summary": "硫化物系全固体電池の弱点だった大がかりな加圧機構を不要にし、セル単体での動作を可能にする新構造が発表された。",
     "labo_memo": "全固体電池の実用化を縛っていた構造的ジレンマを溶かす技術的ブレイクスルー。",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVNlMnVzZFZfX2lWWjlWSFJrN2ZVSVVkVHFSem5jektEdGtwd0xTbXNyVi1EcDFOQU5LRTRJV3Zoa3VUU2FkTVhpVG1fSGVXaEdjWUpTNk9MRmFFQURyMk9YXzQ0UWRTbXNiWThfWnNIakZkSzk3cFdaQk5RR2VqcmVueV9rLVVTbElqelR3?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-10-solid-state-battery-patent-and-structure"
   },
   {
     "date": "2026-12-10",
@@ -70,6 +131,48 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-10",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "加圧クランプを排除したAdden Energyの新型硫化物系全固体電池",
+    "summary": "Adden Energyが外部加圧をゼロで駆動する革新的な硫化物系全固体電池セルの構造を発表した。",
+    "labo_memo": "重い締め付けが不要になれば、モバイルから小型デバイスまで一気に実用化のハードルが下がる。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91Ri1nWmFwVnNENVBwVzBYa2V6V2lHLWtsbnZNcVJkSlhHSDFBNnJNdG1oMjZDSHFvT0hSellhYkJRdGdzWUEtNFcwNTBIdllmZEpacTdBdmQ3SXJ2UW45ZVpacFdjZjVxdWlmc3l0NnNtV0pUQXdUTDluSEN3ZG8?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "全固体電池",
+    "score": 3,
+    "title": "厚さ約1.1cmのノートPC充電対応全固体モバイルバッテリー登場",
+    "summary": "Bigblue Techから薄型で高出力な全固体電池を採用したモバイルバッテリーがリリースされた。",
+    "labo_memo": "実用フェーズのエッジデバイス向けに、全固体電池の民生品利用がじわじわ浸透中。",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CTGdJVVNIT3VaQnJQZTJUQVdHbF9PQjNRb3JJWDFESVZJV0YwbGl6Tkh3NGcyaGcyWDlJWWZsWXZjX2tDelhreXJKeWdWUmh4bjljWVFmLWp5TzJacEE?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "全固体電池",
+    "score": 8,
+    "title": "全固体電池の世界特許スコアランキング、トヨタが首位でパナソニックが2位",
+    "summary": "全固体電池に関する世界特許の競争力ランキングで日本勢が上位を独占し、トヨタが1位、パナソニックHDが2位にランクインした。",
+    "labo_memo": "特許の壁で圧倒する日本。これをマネーの暴力や中国の標準化攻勢にどう守り抜くかが勝負。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwdnQwbzhCOXREbzQtQ19KSVh2dGRsQ0otNDl1Yk9yWWNPSkR2LW0tbzZZN3BuWUZtYzBWSzlMUjdaUkdqSUc0eG1abmpXU2Mzd1JRdGtvTGxZV0Y3OUItSXhJdmZybEt1R3hXMVhsRWU2MFBLUUU2RXAxczZtaTg?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-10-solid-state-battery-patent-and-structure"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "全固体電池",
+    "score": 7,
+    "title": "中国が全固体電池のパラメータ競争で国家基準の統一へ",
+    "summary": "中国政府がポリマー系全固体電池のテストに関する国家標準草案の意見募集を開始し、標準化の主導権を狙う。",
+    "labo_memo": "自由市場の価格破壊だけでなく、「チャイナ・スタンダード」を強引に作って新興国を囲い込むお家芸。",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWSnJHS3RHSVpZY3YzLUYzc1VueXpPX0phZGQ5alkzN3VPOU9yQmpwYUIwS2FWTl9ZbUgzVFNDZDNVemswY01yQlEwcEVVWTlleTlpMnZkTm5INWVjR1FJS2lOYUpqM2lnbmxlSmZWOGJSR3Zk?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-10-solid-state-battery-patent-and-structure"
+  },
+  {
     "date": "2026-12-09",
     "theme": "南鳥島レアアース",
     "score": 6,
@@ -87,7 +190,8 @@
     "summary": "全固体電池のグローバル特許ランキングが発表され、日本勢が圧倒的な出願数と品質でトップ2を独占する。",
     "labo_memo": "特許の数では完全に日本が圧倒しているが、これを中国の「お金の暴力」とダンピングにいかに市場で勝たせるかが本題。",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aZWY3WXlyR0lRbm5TLUZXUGxrODFpOHJBWEVPWGNxWGNIOEZ1U3NwMkRMU0VSNDBOTFlUUjltU0QtakxNWVhSdnpPRURTOW1ZdlJnRmpNbGF5Q3lWam1hR2tHRVFIN3JPbFNIRF9xaw?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-10-solid-state-battery-patent-and-structure"
   },
   {
     "date": "2026-12-09",
@@ -107,7 +211,8 @@
     "summary": "次世代電池の特許競争において日本勢が健闘し、トップ20の過半数を占める快挙を達成。素材と基礎特許の優位性を死守している。",
     "labo_memo": "「日本が素材を握っているから勝てる」という幻想は禁物だが、特許の要塞はまだ崩れていない。",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xa1V3TVdHalE5ZnRxQ3NZRmx4SGN6a1lqWjRydVRNNzFHaUtWQXc0OVBXWGxHSXp0bngzMVNYbi0tM2JZT3Iw?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-10-solid-state-battery-patent-and-structure"
   },
   {
     "date": "2026-12-09",
@@ -1152,6 +1257,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-11-30",
+    "theme": "核融合",
+    "score": 5,
+    "title": "トカマク型核融合の商用プラントを目指すStarlight Engineへ出資",
+    "summary": "トカマク型によるフュージョンエネルギーの実用化を目指す新興企業Starlight Engineへの出資が発表された。",
+    "labo_memo": "2035年前後の初稼働を目指すトカマク型への投資マネーが加速。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DU1piR1BDMlk1OVU5dk1sdGdsU0xxT29Qa1dKaDQxS1VuMjNnWngwTGRvYVB2RmRDWmxDWjlMYmdhYU5DMjlxTTB4M2lSQXg4SVk2Y0VNbVgtZk1UZV93STRoVXExWGJxOUE?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-11-29",
     "theme": "地政学",
     "score": 5,
@@ -1406,6 +1521,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-10-19",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "南鳥島レアアース商業化の壁、脱・中国依存の精錬網構築",
+    "summary": "海洋採掘技術が進む一方、中国が握る圧倒的な精錬シェアとコスト競争力が早期商業化の最大の壁として立ちはだかる。",
+    "labo_memo": "「日本が素材を止めれば中国は作れない」という幻想を捨て、自前で精錬インフラを持たないと茹でガエルになる。",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSmR2elg0N1U0Q1o4Vi1sV0lvdGdYUmlzVmI1LUZHN2FiT3dvaTh4a05qdVdJTFE3b29QbHVhMEhjTWNyMzZnX0F0VXlRSlhuVnpqWGNsQ05vNnc?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-10-18",
     "theme": "南鳥島レアアース",
     "score": 5,
@@ -1436,6 +1561,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-10-08",
+    "theme": "核融合",
+    "score": 7,
+    "title": "富士電機がヘリカル・フュージョンの戦略的投資家として参画、シリーズBで32.3億円調達",
+    "summary": "ヘリカル・フュージョンがシリーズBのセカンドクローズで32.3億円を資金調達し、富士電機が公式パートナーに加わった。",
+    "labo_memo": "重電の巨人と組むことで、2040年の商用初号機に向けた実証フェーズが現実味を帯びてきた。",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN0RWR2p6RmwtbGlIemJzcy1KRi1LMmt1WklqTlR4VDNybGNENnd6bU9VVjI1a2Z1dEQxVmVScU1TSWZSWndHMWZYVllkajMtMWlYSnF3Um8xdGhLNUwyZ2lNbHVZTmYtVUlVYlRsekhXTGhsckpLcTJyaS12anEwMGJsVHRFcThWbkNJSGdyem50d2MzX0JYN1F1UlMtY2R2aXMyckl6SjE1eUE3Z2VsdHoxRjRZeVRTdUF6QzN3?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-10-07",
     "theme": "全固体電池",
     "score": 7,
@@ -1453,6 +1588,16 @@
     "summary": "JX金属が国内でのレアアース精錬事業化に向け、トロノックスと共同調査を開始。国内精錬の空白地帯を埋めるための具体的な一歩。",
     "labo_memo": "海外に丸投げしてきた精錬を国内回帰させる歴史的転換点。",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LRjFra3BaZnNFYllRM3RKZ2lRNDYxS3dNTUNWSWpOaElkS3M3TmktVWszY3Q4YklraEcyQ2pBdXpJR2JFR1VyYUxkOXVSUlZOM2c?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-09-30",
+    "theme": "南鳥島レアアース",
+    "score": 3,
+    "title": "深海採掘モラトリアムへの支持拡大と日本の動向",
+    "summary": "環境配慮などから深海採掘に対するモラトリアム支持が広がる中、日本は独自ルートでの開発を進める。",
+    "labo_memo": "環境派の足止めと、中国依存を断ち切るための資源確保という「降りられないデスゲーム」のせめぎ合い。",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzl2dEJ0WEN5ZElYU0xFeDdENkMxdjFUaVpjbnZQTng2VGdtaS1DaE82ZG4tNk1PbUg0WlAwUEg1ZW1tcXl3VjF1YkRjelQxd0FPZnZjVFRHY1N1WnZTSlZzYjQzbDVsMjZpRjlWdUNXWHdEelRiUUswNzJaajVvU0Mwd1NCZFdJZ1IwMmNxUnNnUGQ5SWNwMXBR?oc=5",
     "analyzed": false
   },
   {
@@ -1565,6 +1710,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-08-14",
+    "theme": "南鳥島レアアース",
+    "score": 4,
+    "title": "水深1万9千フィートの深海採掘、米国へのレアアース供給へ",
+    "summary": "人類未踏の超深海からのレアアース採掘計画が進行し、米国のサプライチェーン強化の切り札として期待される。",
+    "labo_memo": "米国も必死で海底の資源を漁る時代。シーレーン封鎖を見据えた要塞化の動き。",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZnNYeGR6MHMzQWxwS1dMYU82RTZhZkN5cFJQR2hlN0hJRXBTaFNCc0JNYk53a3hBelpTZWRVbWtwZUF6WTZYTE04RHNqVWN0dEJ6Z3RHLVBucUVWLTU0UEIyNXhxOERBazF6ZWxDZDdIRjVaU3dMYmxWaG9DbXJfWUtUZExCZw?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-08-13",
     "theme": "南鳥島レアアース",
     "score": 5,
@@ -1634,6 +1789,16 @@
     "summary": "表面的な脱中国の掛け声と、実態としてのサプライチェーンの絡み合いのギャップを外交誌が分析。一筋縄ではいかない構造的ジレンマ。",
     "labo_memo": "口では脱中国と言いながら、足元ではまだ麻薬のように依存している。",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxcVhYUkRsVng3UXpqdXJUWWd6WVB4Z0RxaGdwZ0pSeDNCQ0gxYkNMb2xJdlhQQUduWmFkVjc1OVN5MlVVVFctcHR2NTFsVGxtNjhZdVVfV21KX3VPSmJBN2FlUGZ3MWZsS0tmZTI4b2E?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-08-02",
+    "theme": "南鳥島レアアース",
+    "score": 3,
+    "title": "南鳥島周辺レアアースの試掘結果と今後の課題",
+    "summary": "南鳥島沖のレアアース試掘が公表されたが、期待される一方で商業化に向けたハードルが浮き彫りになっている。",
+    "labo_memo": "掘るだけならロマンだが、肝心の精錬で中国に首根っこを掴まれる構造はまだ解決していない。",
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPWi1KREMzQjRtaUpMaG9DNkZ1THRKbUFOOHZONlljV0hSRkxMczExWW0tOF81VFdaclY4S3EtMW1ZQzY5MVRQRlUwYWg4YUZ5VXVoa0xqblVRejNXcVlUOGNVem90MzhLY0VHdnFMNzI0QmJUa3BkWDU2anY4SWdFT3NFaUxCR0RDemRfZE8zdmFKTmVoQ3ItZkpQWGNMVGNhRE1BZjlTeDEwZDRuOUYxQ0hHQTdsZ2lzM1JnNTB2ZnNPMmt1SUQ2VGxFSHowTUtGc0pDNWNJaUwyUS1EWUdJaWx5X1Z2SVh4aTJTOVlRSzRrWjFTT3N1eC12Y241OEwwN01rQ3J4YmlSUFBOU0lUWTl1WTBHMG04UjhRRC1QM1hBSUVRYXpuWi1ZVHZaelVheEhZcmx4OU9JRExLUmVES0ttcFdhYkNmem1hVWNfMXE3RmZYdzdtMC16c2xPXzNCMF9FdjJYR0h6RlFBQ1FheGR3?oc=5",
     "analyzed": false
   },
   {
@@ -2122,6 +2287,16 @@
     "title_en": "Idemitsu Kosan and Toyota Agree to Establish Joint Venture for Mass Production of Solid-State Electrolytes",
     "summary_en": "A materials manufacturer and an automaker have formed a tight alliance to launch a new company aimed at building the sulfide-based solid-state electrolyte supply chain essential for late-2020s mass production, systematically clearing practical hurdles one physical step at a time.",
     "labo_memo_en": "A domestic coalition, but can it break through the global 'China Standard' encirclement?"
+  },
+  {
+    "date": "2024-03-08",
+    "theme": "地政学",
+    "score": 7,
+    "title": "台湾の半導体メーカーが相次いで日本に工場を建設する構造的理由",
+    "summary": "台湾有事のリスクやサプライチェーンの分散を見据え、TSMCをはじめとする台湾半導体大手が日本への投資と拠点建設を急速に進めている。",
+    "labo_memo": "九州などの地方インフラが急速に書き換わる最中、これは単なる工場誘致ではなく、生き残りを賭けたシリコンの盾である。",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10Yi1CbVF0STBiQm5BMHBJLUFFa2RGcUpGY1hGdWc3RzNjMGtRVlVjZ1VOeHJwWGU2a01tWTBDTUptbzFxRTMtU0xzVEtOZTZuQi00?oc=5",
+    "analyzed": false
   },
   {
     "date": "2023-12-01",
