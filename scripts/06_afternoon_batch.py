@@ -203,7 +203,7 @@ def task_update_pillar_logs(api_key: str, start_time: float, master_os: str, lim
     if not VAULT_PATH.exists():
         return 0
     vault = json.loads(VAULT_PATH.read_text(encoding="utf-8"))
-    recent_logs = vault[-25:] if isinstance(vault, list) else []
+    recent_logs = vault[:25] if isinstance(vault, list) else []
     if not recent_logs:
         return 0
 
@@ -334,8 +334,7 @@ def main():
             stats["layers"] = task_add_layers_and_delta(api_key, start_time, master_os, args.limit)
         if not is_time_up(start_time):
             stats["pillar"] = task_update_pillar_logs(api_key, start_time, master_os, args.limit)
-        if not is_time_up(start_time):
-            stats["drift"] = task_audit_os_drift(api_key, start_time, master_os)
+        # OSズレ検知は朝6時（07_os_drift_notify.py）へ移管
     except QuotaExhaustedError:
         stopped_reason = "quota_exhausted_429"
         print("[INFO] 429 Quota reached. Exiting cleanly (0) to save progress.")

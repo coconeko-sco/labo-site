@@ -28,6 +28,8 @@ def theme_class(theme: str) -> str:
         return "theme-fusion"
     if "電池" in theme:
         return "theme-battery"
+    if "AI" in theme:
+        return "theme-cross"
     if "クロス" in theme:
         return "theme-cross"
     return "theme-default"
