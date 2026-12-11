@@ -154,6 +154,19 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   a {{ color:var(--accent); text-decoration:none; }}
   a:hover {{ text-decoration:underline; }}
   audio {{ width:100%; margin:12px 0; }}
+  .os-delta {{ margin:14px 0; padding:12px 14px; border-radius:8px; background:#f9731618; border-left:4px solid #f97316; font-size:0.93rem; }}
+  .os-delta-badge {{ display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.75rem; font-weight:700; background:#f97316; color:#fff; margin-right:8px; }}
+  .layers-box {{ margin:16px 0; display:grid; gap:10px; }}
+  .layer-item {{ padding:10px 14px; border-radius:8px; background:#ffffff08; font-size:0.92rem; }}
+  .layer-fact {{ border-left:4px solid #38bdf8; }}
+  .layer-proj {{ border-left:4px solid #facc15; }}
+  .layer-hypo {{ border-left:4px solid #fb923c; }}
+  .layer-title {{ font-weight:700; font-size:0.82rem; margin-bottom:4px; letter-spacing:0.03em; }}
+  .layer-fact .layer-title {{ color:#38bdf8; }}
+  .layer-proj .layer-title {{ color:#facc15; }}
+  .layer-hypo .layer-title {{ color:#fb923c; }}
+  .layer-item ul {{ margin:4px 0 0 18px; padding:0; }}
+  .rev-logs {{ margin:18px 0; padding:12px 14px; border-radius:8px; background:#ffffff06; border:1px solid #ffffff1a; font-size:0.9rem; }}
   .memo {{ background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }}
 
   .filter-bar {{ background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }}
@@ -435,6 +448,50 @@ def build_map_page(articles: list, lang: str = "ja") -> str:
         return base_layout("全体相関図", content, "ja", "/en/map/")
 
 
+def render_os_delta(art: dict, lang: str) -> str:
+    d = art.get("os_delta_en" if lang == "en" else "os_delta_ja") or {}
+    status, summary = d.get("status", ""), d.get("summary", "")
+    if not summary:
+        return ""
+    label = "OS Update" if lang == "en" else "考察の変化"
+    return (
+        f'<div class="os-delta">'
+        f'<span class="os-delta-badge">{html.escape(status or label)}</span>'
+        f'<span>{html.escape(summary)}</span></div>'
+    )
+
+
+def render_layers(art: dict, lang: str) -> str:
+    ly = art.get("layers_en" if lang == "en" else "layers_ja") or {}
+    if not any(ly.get(k) for k in ("fact", "projection", "hypothesis")):
+        return ""
+    defs = (
+        [("fact", "layer-fact", "FACT / Primary Info"), ("projection", "layer-proj", "PROJECTION / Structural Outlook"), ("hypothesis", "layer-hypo", "HYPOTHESIS / Labo OS View")]
+        if lang == "en"
+        else [("fact", "layer-fact", "一次事実（Fact）"), ("projection", "layer-proj", "構造予測（Projection）"), ("hypothesis", "layer-hypo", "独自仮説（Hypothesis）")]
+    )
+    blocks = []
+    for key, cls, title in defs:
+        items = ly.get(key) or []
+        if not items:
+            continue
+        lis = "".join(f"<li>{html.escape(str(x))}</li>" for x in items)
+        blocks.append(f'<div class="layer-item {cls}"><div class="layer-title">{title}</div><ul>{lis}</ul></div>')
+    return f'<div class="layers-box">{"".join(blocks)}</div>' if blocks else ""
+
+
+def render_revision_logs(art: dict, lang: str) -> str:
+    logs = art.get("revision_logs_en" if lang == "en" else "revision_logs_ja") or []
+    if not logs:
+        return ""
+    title = "Revision & Latest Updates" if lang == "en" else "最新状況・改訂ログ"
+    lis = "".join(
+        f'<li><strong>{html.escape(str(x.get("date", "")))}</strong>: {html.escape(str(x.get("note", "")))}</li>'
+        for x in logs if x.get("note")
+    )
+    return f'<div class="rev-logs"><h3>{title}</h3><ul>{lis}</ul></div>' if lis else ""
+
+
 def main():
     vault_logs = json.loads(VAULT_FILE.read_text(encoding="utf-8")) if VAULT_FILE.exists() and VAULT_FILE.stat().st_size > 0 else []
     articles = []
@@ -465,7 +522,10 @@ def main():
   <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span>{audio_badge_ja}</div>
   <h1>{html.escape(art['title_ja'])}</h1>
   {mp3_html}
+  {render_os_delta(art, 'ja')}
+  {render_layers(art, 'ja')}
   {md_to_html(art['body_ja'])}
+  {render_revision_logs(art, 'ja')}
   {f"<h2>一次ソース</h2><ul>{sources_html}</ul>" if sources_html else ""}
 </div>
 <p><a href="/">← トップへ戻る</a></p>
@@ -480,7 +540,10 @@ def main():
 <div class="card {tcls}">
   <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(theme_label(art['theme'], 'en'))}</span></div>
   <h1>{html.escape(art['title_en'])}</h1>
+  {render_os_delta(art, 'en')}
+  {render_layers(art, 'en')}
   {md_to_html(art['body_en'])}
+  {render_revision_logs(art, 'en')}
   {f"<h2>Sources</h2><ul>{sources_html}</ul>" if sources_html else ""}
 </div>
 <p><a href="/en/">← Back to Top</a></p>

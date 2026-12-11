@@ -16,5 +16,41 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aZWY3WXlyR0lRbm5TLUZXUGxrODFpOHJBWEVPWGNxWGNIOEZ1U3NwMkRMU0VSNDBOTFlUUjltU0QtakxNWVhSdnpPRURTOW1ZdlJnRmpNbGF5Q3lWam1hR2tHRVFIN3JPbFNIRF9xaw?oc=5",
     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xa1V3TVdHalE5ZnRxQ3NZRmx4SGN6a1lqWjRydVRNNzFHaUtWQXc0OVBXWGxHSXp0bngzMVNYbi0tM2JZT3Iw?oc=5"
   ],
-  "mp3_file": "/audio/2026-12-10-solid-state-battery-patent-and-structure.mp3"
+  "mp3_file": "/audio/2026-12-10-solid-state-battery-patent-and-structure.mp3",
+  "layers_ja": {
+    "fact": [
+      "次世代電池の世界特許スコアランキングでトヨタ自動車が首位、パナソニックHDが2位となり、上位20社の過半数を日本企業が占めた。",
+      "米国の新興企業Adden Energyが「外部加圧ゼロ」で動作する全固体電池の新構造を発表した。"
+    ],
+    "projection": [
+      "外部加圧ゼロ技術の台頭により、硫化物系全固体電池の実装フェーズや実用化のスピードが一段と加速する。",
+      "中国は国内市場の疲弊と人口減少のタイムリミットを背景に、ポリマー系全固体電池の国家標準草案を通じてチャイナ・スタンダードの確立を急ぐ。"
+    ],
+    "hypothesis": [
+      "日本が築いた「知財の要塞」に安住するだけでは、中国の国家規格による囲い込みやダンピング攻勢によってボリュームゾーンを奪われるリスクがある。",
+      "全固体電池の進化はスマホやエッジAIの物理的制約を破壊し、九州の半導体・精錬ハブと接続する「完全デカップリング要塞化」を実務的に加速させる。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Toyota Motor ranked first and Panasonic HD second in the global next-generation battery patent score ranking, with Japanese companies accounting for the majority of the top 20.",
+      "US startup Adden Energy announced a new solid-state battery structure that operates with 'zero external pressure'."
+    ],
+    "projection": [
+      "The emergence of zero-external-pressure technology will further accelerate the implementation phase and practical deployment speed of sulfide-based solid-state batteries.",
+      "Driven by domestic economic fatigue and population decline timelines, China is accelerating the establishment of China Standards through national standard drafts for polymer-based solid-state batteries."
+    ],
+    "hypothesis": [
+      "Relying solely on Japan's 'intellectual property fortress' risks losing the volume zone to China's standard-setting enclosure and dumping offensives.",
+      "The evolution of solid-state batteries breaks the physical constraints of smartphones and edge AI, pragmatically accelerating the 'complete decoupling fortification' connected with Kyushu's semiconductor and refining hubs."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "タイムライン前倒し",
+    "summary": "加圧ゼロ等の新構造の台頭により、従来のエンジニアリング的苦闘の予測から実装・量産のタイムラインが前倒しされている。"
+  },
+  "os_delta_en": {
+    "status": "Timeline Accelerated",
+    "summary": "The rise of new structures such as zero-pressure technology has accelerated the implementation and mass-production timeline beyond previous engineering bottleneck forecasts."
+  }
 }

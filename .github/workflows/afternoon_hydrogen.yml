@@ -1,0 +1,50 @@
+name: Afternoon Hydrogen Batch
+
+on:
+  schedule:
+    # 毎日 日本時間 15:00（UTC 06:00）に実行
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hydrogen-batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install edge-tts
+
+      - name: Run Afternoon Hydrogen Batch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/06_afternoon_batch.py
+
+      - name: Generate Audio (if new radio scripts were added)
+        run: python3 scripts/03_make_audio.py
+
+      - name: Rebuild HTML & Sitemap
+        run: python3 scripts/04_build_html.py
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/ public/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: afternoon hydrogen batch update ($(date +'%Y-%m-%d'))"
+            git push
+          fi

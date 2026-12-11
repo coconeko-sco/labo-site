@@ -55,6 +55,19 @@
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
   audio { width:100%; margin:12px 0; }
+  .os-delta { margin:14px 0; padding:12px 14px; border-radius:8px; background:#f9731618; border-left:4px solid #f97316; font-size:0.93rem; }
+  .os-delta-badge { display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.75rem; font-weight:700; background:#f97316; color:#fff; margin-right:8px; }
+  .layers-box { margin:16px 0; display:grid; gap:10px; }
+  .layer-item { padding:10px 14px; border-radius:8px; background:#ffffff08; font-size:0.92rem; }
+  .layer-fact { border-left:4px solid #38bdf8; }
+  .layer-proj { border-left:4px solid #facc15; }
+  .layer-hypo { border-left:4px solid #fb923c; }
+  .layer-title { font-weight:700; font-size:0.82rem; margin-bottom:4px; letter-spacing:0.03em; }
+  .layer-fact .layer-title { color:#38bdf8; }
+  .layer-proj .layer-title { color:#facc15; }
+  .layer-hypo .layer-title { color:#fb923c; }
+  .layer-item ul { margin:4px 0 0 18px; padding:0; }
+  .rev-logs { margin:18px 0; padding:12px 14px; border-radius:8px; background:#ffffff06; border:1px solid #ffffff1a; font-size:0.9rem; }
   .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
 
   .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
@@ -115,6 +128,8 @@
   <div class="meta"><span class="date-badge">2026-12-10</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h1>特許の要塞と「加圧ゼロ」の衝撃：全固体電池を巡る日中知財覇権と現場の逆転劇</h1>
   <audio controls src="/audio/2026-12-10-solid-state-battery-patent-and-structure.mp3"></audio>
+  <div class="os-delta"><span class="os-delta-badge">タイムライン前倒し</span><span>加圧ゼロ等の新構造の台頭により、従来のエンジニアリング的苦闘の予測から実装・量産のタイムラインが前倒しされている。</span></div>
+  <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">一次事実（Fact）</div><ul><li>次世代電池の世界特許スコアランキングでトヨタ自動車が首位、パナソニックHDが2位となり、上位20社の過半数を日本企業が占めた。</li><li>米国の新興企業Adden Energyが「外部加圧ゼロ」で動作する全固体電池の新構造を発表した。</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">構造予測（Projection）</div><ul><li>外部加圧ゼロ技術の台頭により、硫化物系全固体電池の実装フェーズや実用化のスピードが一段と加速する。</li><li>中国は国内市場の疲弊と人口減少のタイムリミットを背景に、ポリマー系全固体電池の国家標準草案を通じてチャイナ・スタンダードの確立を急ぐ。</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">独自仮説（Hypothesis）</div><ul><li>日本が築いた「知財の要塞」に安住するだけでは、中国の国家規格による囲い込みやダンピング攻勢によってボリュームゾーンを奪われるリスクがある。</li><li>全固体電池の進化はスマホやエッジAIの物理的制約を破壊し、九州の半導体・精錬ハブと接続する「完全デカップリング要塞化」を実務的に加速させる。</li></ul></div></div>
   <h3>事実の整理：特許で圧倒する日本勢と、構造の枷を外す技術革新</h3>
 <p>次世代電池を巡るグローバル知財競争で、日本勢が再びその底力を見せつけた。直近で発表された世界特許スコアランキングにおいて、トヨタ自動車が首位、パナソニックHDが2位に輝き、上位20社の過半数を日本企業が占めるという圧倒的な結果を残した。基礎研究と素材のレイヤーにおいて、日本は依然として強固な「知財の要塞」を築き上げている。</p>
 <p>しかし、実用化のハードルは知財の数だけではない。硫化物系全固体電池の最大の弱点とされてきたのが、膨張・収縮を抑え込むための「大がかりな加圧クランプ機構」の存在だった。セル単体での動作を重い締め付けで縛るこの物理的制約が、軽量化やコストダウンの足を引っ張ってきた。そこに米国の新興企業Adden Energyが「外部加圧ゼロ」で動作する新構造を発表。物理的な設計ジレンマを溶かすブレイクスルーが起きたことで、実装フェーズのスピードが一気に加速し始めている。</p>
@@ -136,6 +151,7 @@
 <p>トヨタ・出光連合などの知財網と加圧ゼロ等の新構造が一体化し、中国のダンピング規格を排除した「安全保障特区」としての高級EV・エッジAI市場が確立される。日本はサプライヤーの下請けから脱却し、次世代電池規格のプラットフォーマーとして強固な外貨獲得基盤を手に入れる。</p>
 <p><strong>【もし、中国の「標準化攻勢」とダンピングに新興国が屈したら】</strong></p>
 <p>特許で日本が勝っていても、世界市場のボリュームゾーン（新興国や低価格帯EV）を中国のチャイナ・スタンダードに奪われ、日本勢は「高嶺の花の高価な電池」を作るだけのニッチな技術者集団に追いやられる。知財の壁を市場の商流にどう接続するか、日本の産業政策はまさに瀬戸際の決断を迫られている。</p>
+  
   <h2>一次ソース</h2><ul><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFAwdnQwbzhCOXREbzQtQ19KSVh2dGRsQ0otNDl1Yk9yWWNPSkR2LW0tbzZZN3BuWUZtYzBWSzlMUjdaUkdqSUc0eG1abmpXU2Mzd1JRdGtvTGxZV0Y3OUItSXhJdmZybEt1R3hXMVhsRWU2MFBLUUU2RXAxczZtaTg?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMif0FVX3lxTFAwdnQwbzhCOXREbzQtQ19KSVh2dGRsQ0otNDl1Yk9yWWNPSkR2LW0tbzZZN3BuWUZtYzBWSzlMUjdaUkdqSUc0eG1abmpXU2Mzd1JRdGtvTGxZV0Y3OUItSXhJdmZybEt1R3hXMVhsRWU2MFBLUUU2RXAxczZtaTg?oc=5">一次ソース #1 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVNlMnVzZFZfX2lWWjlWSFJrN2ZVSVVkVHFSem5jektEdGtwd0xTbXNyVi1EcDFOQU5LRTRJV3Zoa3VUU2FkTVhpVG1fSGVXaEdjWUpTNk9MRmFFQURyMk9YXzQ0UWRTbXNiWThfWnNIakZkSzk3cFdaQk5RR2VqcmVueV9rLVVTbElqelR3?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVNlMnVzZFZfX2lWWjlWSFJrN2ZVSVVkVHFSem5jektEdGtwd0xTbXNyVi1EcDFOQU5LRTRJV3Zoa3VUU2FkTVhpVG1fSGVXaEdjWUpTNk9MRmFFQURyMk9YXzQ0UWRTbXNiWThfWnNIakZkSzk3cFdaQk5RR2VqcmVueV9rLVVTbElqelR3?oc=5">一次ソース #2 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBWSnJHS3RHSVpZY3YzLUYzc1VueXpPX0phZGQ5alkzN3VPOU9yQmpwYUIwS2FWTl9ZbUgzVFNDZDNVemswY01yQlEwcEVVWTlleTlpMnZkTm5INWVjR1FJS2lOYUpqM2lnbmxlSmZWOGJSR3Zk?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMidEFVX3lxTFBWSnJHS3RHSVpZY3YzLUYzc1VueXpPX0phZGQ5alkzN3VPOU9yQmpwYUIwS2FWTl9ZbUgzVFNDZDNVemswY01yQlEwcEVVWTlleTlpMnZkTm5INWVjR1FJS2lOYUpqM2lnbmxlSmZWOGJSR3Zk?oc=5">一次ソース #3 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9aZWY3WXlyR0lRbm5TLUZXUGxrODFpOHJBWEVPWGNxWGNIOEZ1U3NwMkRMU0VSNDBOTFlUUjltU0QtakxNWVhSdnpPRURTOW1ZdlJnRmpNbGF5Q3lWam1hR2tHRVFIN3JPbFNIRF9xaw?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMib0FVX3lxTE9aZWY3WXlyR0lRbm5TLUZXUGxrODFpOHJBWEVPWGNxWGNIOEZ1U3NwMkRMU0VSNDBOTFlUUjltU0QtakxNWVhSdnpPRURTOW1ZdlJnRmpNbGF5Q3lWam1hR2tHRVFIN3JPbFNIRF9xaw?oc=5">一次ソース #4 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xa1V3TVdHalE5ZnRxQ3NZRmx4SGN6a1lqWjRydVRNNzFHaUtWQXc0OVBXWGxHSXp0bngzMVNYbi0tM2JZT3Iw?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xa1V3TVdHalE5ZnRxQ3NZRmx4SGN6a1lqWjRydVRNNzFHaUtWQXc0OVBXWGxHSXp0bngzMVNYbi0tM2JZT3Iw?oc=5">一次ソース #5 (news.google.com)</a></li></ul>
 </div>
 <p><a href="/">← トップへ戻る</a></p>
