@@ -12,6 +12,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 ARTICLES_DIR = BASE_DIR / "data" / "articles"
 VAULT_PATH = BASE_DIR / "data" / "vault_logs.json"
 MASTER_OS_PATH = BASE_DIR / "config" / "master_os.md"
+DRIFT_REPORT_PATH = BASE_DIR / "docs" / "os_drift_report.md"
 ENV_PATH = BASE_DIR / ".env"
 
 MODELS = [
@@ -254,6 +255,63 @@ def task_update_pillar_logs(api_key: str, start_time: float, master_os: str, lim
     return done
 
 
+def task_audit_os_drift(api_key: str, start_time: float, master_os: str) -> int:
+    """優先度4：master_os.mdと現実（直近ニュース）のズレを検知し、人間向けの提案レポートのみ出力（本体は触らない）"""
+    if not VAULT_PATH.exists() or not master_os:
+        return 0
+    today = datetime.date.today().isoformat()
+    existing = DRIFT_REPORT_PATH.read_text(encoding="utf-8") if DRIFT_REPORT_PATH.exists() else ""
+    if f"## {today}" in existing:
+        return 0
+
+    vault = json.loads(VAULT_PATH.read_text(encoding="utf-8"))
+    recent_logs = vault[-30:] if isinstance(vault, list) else []
+    if not recent_logs:
+        return 0
+
+    prompt = f"""あなたは厳格なファクトチェッカー兼アナリストです。
+以下の「現在の思考OS（master_os.md）」の前提や仮説と、「直近のニュース年表」を突き合わせ、現実とのズレや見直し候補があれば抽出してください。
+※思考OSの独自性や文体を否定するのではなく、「資金規模・タイムライン・技術進捗などの事実前提が世の中とズレていないか」を冷静に点検してください。
+
+【現在の思考OS】
+{master_os[:6000]}
+
+【直近のニュース年表】
+{json.dumps(recent_logs, ensure_ascii=False)[:5000]}
+
+【出力JSON形式】
+{{
+  "has_drift": true,
+  "items": [
+    {{
+      "section": "該当するOSの領域（例：米中AI投資・核融合タイムライン等）",
+      "current_os": "現在のOSの前提",
+      "new_signal": "直近ニュースから見える現実の動き",
+      "proposal": "人間への検討提案（1〜2文）"
+    }}
+  ]
+}}
+"""
+    print("[DRIFT] Auditing master_os.md against recent news...")
+    res = call_gemini_json(api_key, prompt)
+    DRIFT_REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    header = "# MASTER OS ズレ検知・改訂提案レポート（自動生成・本体は未変更）\n\n" if not existing else ""
+    lines = [f"## {today}"]
+    items = res.get("items") or []
+    if res.get("has_drift") and items:
+        for it in items:
+            lines.append(f"- **{it.get('section', '全般')}**")
+            lines.append(f"  - 現行OS前提: {it.get('current_os', '')}")
+            lines.append(f"  - 現実のシグナル: {it.get('new_signal', '')}")
+            lines.append(f"  - 改訂提案: {it.get('proposal', '')}")
+    else:
+        lines.append("- 本日時点での大きな前提ズレは検知されませんでした。")
+    lines.append("")
+    DRIFT_REPORT_PATH.write_text(header + existing + "\n".join(lines) + "\n", encoding="utf-8")
+    time.sleep(SLEEP_BETWEEN_CALLS)
+    return len(items)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=0, help="各タスクの最大処理件数（0は無制限）")
@@ -267,7 +325,7 @@ def main():
     start_time = time.time()
     master_os = MASTER_OS_PATH.read_text(encoding="utf-8") if MASTER_OS_PATH.exists() else ""
 
-    stats = {"radio": 0, "layers": 0, "pillar": 0}
+    stats = {"radio": 0, "layers": 0, "pillar": 0, "drift": 0}
     stopped_reason = "completed"
 
     try:
@@ -276,6 +334,8 @@ def main():
             stats["layers"] = task_add_layers_and_delta(api_key, start_time, master_os, args.limit)
         if not is_time_up(start_time):
             stats["pillar"] = task_update_pillar_logs(api_key, start_time, master_os, args.limit)
+        if not is_time_up(start_time):
+            stats["drift"] = task_audit_os_drift(api_key, start_time, master_os)
     except QuotaExhaustedError:
         stopped_reason = "quota_exhausted_429"
         print("[INFO] 429 Quota reached. Exiting cleanly (0) to save progress.")
@@ -287,7 +347,7 @@ def main():
 
     print(
         f"[SUMMARY] 06_afternoon_batch.py | status={stopped_reason} | "
-        f"radio={stats['radio']} layers={stats['layers']} pillar={stats['pillar']}"
+        f"radio={stats['radio']} layers={stats['layers']} pillar={stats['pillar']} drift={stats['drift']}"
     )
     sys.exit(0)
 

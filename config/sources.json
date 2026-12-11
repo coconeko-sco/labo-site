@@ -68,5 +68,20 @@
     "theme": "地政学",
     "lang": "ja",
     "query": "北朝鮮 ロシア 弾薬 OR 技術供与"
+  },
+  {
+    "theme": "AI開発",
+    "lang": "ja",
+    "query": "AI開発 米国 中国 投資 OR データセンター OR 覇権"
+  },
+  {
+    "theme": "AI開発",
+    "lang": "en",
+    "query": "US China AI investment OR AI race OR frontier model"
+  },
+  {
+    "theme": "AI開発",
+    "lang": "en",
+    "query": "AI data center power OR edge AI semiconductor"
   }
 ]

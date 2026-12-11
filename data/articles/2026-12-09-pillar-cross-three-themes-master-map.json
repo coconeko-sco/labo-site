@@ -9,5 +9,43 @@
   "slug": "pillar-cross-three-themes-master-map",
   "date": "2026-12-09",
   "source_urls": [],
-  "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3"
+  "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3",
+  "layers_ja": {
+    "fact": [
+      "アメリカは約10年後（2035年前後）にトカマク型等の炉の初稼働を予定している。",
+      "日本は約15年後（2040年前後）にヘリカル型等の商用初号機稼働を目指している。",
+      "南鳥島周辺の深海泥にはレアアースなどの有用資源が含まれている。"
+    ],
+    "projection": [
+      "核融合による無限電力の実現により、レアアース等の資源抽出・精錬コストが劇的に低下する。",
+      "核融合・南鳥島レアアース・全固体電池の連動により、AIやロボットの量産（スノーボール効果）が加速する。"
+    ],
+    "hypothesis": [
+      "3大テーマは個別の技術ではなく、中国のダンピングや経済囲い込みに対抗する「完全デカップリング経済圏」の連動システムである。",
+      "国内のサプライチェーンとして九州北部（宗像・大牟田・熊本）が結びつき、強固なデカップリング要塞として機能する。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The U.S. plans to initially operate tokamak-type fusion reactors around 2035.",
+      "Japan aims to launch its first commercial helical-type reactor around 2040.",
+      "Deep-sea mud around Minamitorishima contains rare earths and other valuable resources."
+    ],
+    "projection": [
+      "Infinite power from nuclear fusion will dramatically reduce the costs of resource extraction and refining, such as rare earths.",
+      "The integration of nuclear fusion, Minamitorishima rare earths, and all-solid-state batteries will accelerate the mass production of AI and robots via the snowball effect."
+    ],
+    "hypothesis": [
+      "These three core themes are not isolated technologies, but an interlocked system forming a 'fully decoupled economic bloc' to counter China's dumping and economic enclosure.",
+      "Northern Kyushu (Munakata, Omuta, and Kumamoto) will tightly integrate into the domestic supply chain, functioning as a robust decoupling fortress."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "核融合・資源・電池が独立した技術ではなく、対中デカップリングのための連動システムであるという構造が再確認された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "Reaffirmed that fusion, resources, and batteries operate as an interconnected system for anti-China decoupling rather than isolated technologies."
+  }
 }

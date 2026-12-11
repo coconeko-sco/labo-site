@@ -8,5 +8,18 @@
   "x_post_ja": "全固体電池は単なる「充電が速いEV用電池」ではない。発熱や重量の物理的制約を破壊し、スマホCPUの性能限界突破、人型AIロボット・長距離ドローンの実用化を加速させる文明のインフラ更新。日中デカップリングの裏側を構造解説。",
   "slug": "pillar-solid-state-beyond-ev-drones-robots",
   "date": "2026-12-08",
-  "source_urls": []
+  "source_urls": [],
+  "last_pillar_checked": "2026-12-11",
+  "revision_logs_ja": [
+    {
+      "date": "2026-12-11",
+      "note": "2024年4月に出光興産とトヨタが硫化物系固体電解質の量産化へ向けた合弁会社設立に合意したほか、同年11月にはホンダが実証ラインの建設着手を発表するなど、2020年代後半の実用化に向けた国内メーカーの具体的なサプライチェーン構築と量産化の動きが本格化している。"
+    }
+  ],
+  "revision_logs_en": [
+    {
+      "date": "2026-12-11",
+      "note": "In April 2024, Idemitsu Kosan and Toyota agreed to establish a joint venture for mass-producing sulfide-based solid-state electrolytes, and in November 2024, Honda announced the construction of a pilot line, marking tangible progress by domestic manufacturers toward building supply chains and achieving commercialization in the late 2020s."
+    }
+  ]
 }
