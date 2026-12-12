@@ -110,10 +110,24 @@ async def generate_mp3(text: str, out_path: Path):
             # 。？！ のすべてで確実に文分割する
             raw_sents = [s.strip() for s in re.split(r"(?<=[。？！?!])", para) if s.strip()]
             for s in raw_sents:
+                if not re.search(r"[ぁ-んァ-ヶ一-龥a-zA-Z0-9]", s):
+                    continue
                 sentence = s if s.endswith(("。", "？", "！", "?", "!")) else s + "。"
                 part = tmp_dir / f"part_{part_idx}.mp3"
                 part_idx += 1
-                await edge_tts.Communicate(sentence, VOICE, rate=RATE).save(str(part))
+                ok = False
+                for attempt in range(3):
+                    try:
+                        await edge_tts.Communicate(sentence, VOICE, rate=RATE).save(str(part))
+                        ok = True
+                        break
+                    except Exception as e:
+                        if attempt < 2:
+                            await asyncio.sleep(1.5)
+                        else:
+                            print(f"  [WARN] 音声生成スキップ: {sentence[:30]} ({e})")
+                if not ok:
+                    continue
                 lines.append(f"file '{part}'")
                 lines.append(f"file '{sil_short}'")
             if p_idx < len(paragraphs) - 1:
