@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Behind the FAST Alliance: US-China Trampling with Tokamak and Japan&#x27;s Two-Front Strategy | TSUNAGARO LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
+  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .os-delta { margin:14px 0; padding:12px 14px; border-radius:8px; background:#f9731618; border-left:4px solid #f97316; font-size:0.93rem; }
+  .os-delta-badge { display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.75rem; font-weight:700; background:#f97316; color:#fff; margin-right:8px; }
+  .layers-box { margin:16px 0; display:grid; gap:10px; }
+  .layer-item { padding:10px 14px; border-radius:8px; background:#ffffff08; font-size:0.92rem; }
+  .layer-fact { border-left:4px solid #38bdf8; }
+  .layer-proj { border-left:4px solid #facc15; }
+  .layer-hypo { border-left:4px solid #fb923c; }
+  .layer-title { font-weight:700; font-size:0.82rem; margin-bottom:4px; letter-spacing:0.03em; }
+  .layer-fact .layer-title { color:#38bdf8; }
+  .layer-proj .layer-title { color:#facc15; }
+  .layer-hypo .layer-title { color:#fb923c; }
+  .layer-item ul { margin:4px 0 0 18px; padding:0; }
+  .rev-logs { margin:18px 0; padding:12px 14px; border-radius:8px; background:#ffffff06; border:1px solid #ffffff1a; font-size:0.9rem; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }
+  .map-box { background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }
+  .map-box.fusion { border-top-color:var(--c-fusion); }
+  .map-box.rare { border-top-color:var(--c-rare); }
+  .map-box.battery { border-top-color:var(--c-battery); }
+  .map-box.cross { border-top-color:var(--c-cross); }
+  .map-step { font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .map-box h3 { margin:4px 0 8px; font-size:1.05rem; }
+  .map-box p { margin:0; font-size:0.9rem; color:#cbd5e1; }
+  .timeline-list { list-style:none; padding:0; margin:14px 0 24px; }
+  .timeline-list li { background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }
+  .pillar-list { list-style:none; padding:0; margin:10px 0 22px; }
+  .pillar-list li { padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+  .footer-links { margin-top:8px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }
+  .footer-links a { color:var(--muted); text-decoration:underline; }
+  header { position:sticky; top:0; z-index:100; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }
+  footer { position:fixed; bottom:0; left:0; right:0; z-index:100; padding:10px 0; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }
+  .footer-links { margin-top:4px; }
+  main { padding-bottom:88px; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/en/">TSUNAGARO LABO</a>
+      <a href="/en/">Analysis</a>
+      <a href="/en/map/">System Map</a>
+      <a href="/en/vault/">Fact Vault</a>
+      <a class="lang-switch" href="/articles/2026-12-11-nuclear-fusion-fast-alliance-2026/">🌐 日本語</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-fusion">
+  <div class="meta"><span class="date-badge">2026-12-11</span> <span class="tag">Nuclear Fusion</span></div>
+  <h1>Behind the FAST Alliance: US-China Trampling with Tokamak and Japan&#x27;s Two-Front Strategy</h1>
+  
+  
+  <h3>Fact Organization: Japan&#x27;s Industrial Scrum Begins</h3>
+<p>In December 2026, the &quot;FAST Alliance&quot; was launched, comprising 57 major Japanese companies including Kansai Electric Power and Mitsubishi Heavy Industries. The goal is to build a commercial supply chain for nuclear fusion power, forming a domestic scrum aimed at launching the first commercial reactor around 2040. Concurrently, major general contractor Toda Corporation announced its investment in tokamak-based commercial plant developer &quot;Starlight Engine,&quot; indicating that construction and heavy industries are now deeply entangled in this massive energy race.</p>
+<p>Meanwhile, China&#x27;s tokamak-type nuclear fusion experimental furnace broke new world records in plasma retention time and output, laying bare Beijing&#x27;s desperate ambition to achieve energy self-sufficiency and build an &quot;impenetrable fortress of seclusion.&quot;</p>
+<h3>The Underlying Structure: The Unescapable Death Game</h3>
+<p>Why is everyone rushing toward fusion? The driving force is the &quot;inescapable death game&quot; directly linking AI evolution with skyrocketing power demands. Current AI data centers consume staggering amounts of electricity. Failing to sustain this power means the collapse of governance and industrial hegemony.</p>
+<p>China is breaking records because it desperately needs a functional reactor immediately to avoid Soviet-style decay. The US (CFS, Helion, etc.) is similarly pushing forward with rapid, disposable-reactor designs tailored for AI data centers. Driven by systemic survival instincts, neither side can afford to step off the gas.</p>
+<h3>Japan&#x27;s Strategy: From Component Supplier to Rule-Maker</h3>
+<p>Is Japan falling behind as a boiling frog? Not quite. Japan is executing a calculated two-front strategy.</p>
+<p>Japan is deliberately bypassing the U.S.-China race for disposable, high-maintenance tokamak reactors, which clash with local safety standards and public sentiment. Instead, Japan is supplying critical components like superconducting coils to the U.S. and China to rake in foreign currency.</p>
+<p>Beneath the surface, Japan is advancing the helical type, which excels at 24/7 continuous steady-state operation, aiming for a commercial rollout around 2040. Once the U.S. and China exhaust themselves in the tokamak attrition war, Japan plans to flip the global energy standard with its helical technology.</p>
+<h3>OS Deviations and Blind Spots: The Rapid Rise of Contractors</h3>
+<p>While the Master OS frames infrastructure integration as a later-stage development, the rapid mobilization of general contractors like Toda Corporation and the 57-company FAST Alliance shows that real-world construction and industrial engineering are integrating much faster than anticipated.</p>
+<p>The hidden risk is that U.S.-China tokamak technology, supercharged by advanced AI plasma control, might overcome its operational weaknesses ahead of schedule. If tokamak reactors achieve stable continuous operation before Japan&#x27;s helical reactors mature, Japan risks being relegated to a high-end component subcontractor rather than becoming the platform standard-setter.</p>
+<h3>Scenarios: The Ultimate Pivot</h3>
+<p>If Japan&#x27;s helical strategy succeeds around 2040, it will secure a self-sustaining economic bloc independent of fossil fuel supply chains, paving the way for carbon-recycling synthetic fuels.</p>
+<p>Conversely, if the U.S.-China tokamak-AI tandem outpaces Japan&#x27;s timeline, Japan will become a dependent energy buyer. The FAST Alliance must prove it is a catalyst for global hegemony, not merely an expensive domestic safety blanket, as the countdown to the 2030s accelerates.</p>
+  
+  <h2>Sources</h2><ul><li><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SX2YtYlhRcTZwdlZscVNHcWtjTThZWmRiejJDNVpMU2otaUg5VTVYb192SF96aHN6R3Q4WGozaTYyMElKS2s3UlpEelY3RVJHTEZIMUdncFNNcm1pcGN0MnVsZmk?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SX2YtYlhRcTZwdlZscVNHcWtjTThZWmRiejJDNVpMU2otaUg5VTVYb192SF96aHN6R3Q4WGozaTYyMElKS2s3UlpEelY3RVJHTEZIMUdncFNNcm1pcGN0MnVsZmk?oc=5">一次ソース #1 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEVpQmpPbDNoTG5UR0xycmlxUGhOOGRqbmtiQWozdlpuendrZy04UThHLXpJM0RPSEN2Wk9DSjUyRldRS29QYklwTjBqQmVwc3JiT193NnR5WW1PUXI1Q29nX0lOOEpQYjI4anZSenlSYnlqT0Jsa2NKS0dmSDdxTTYwUmUxT3ZVTDRXOG9wY2pRWkdUdUtkWENCM2lVQjFyaGc?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEVpQmpPbDNoTG5UR0xycmlxUGhOOGRqbmtiQWozdlpuendrZy04UThHLXpJM0RPSEN2Wk9DSjUyRldRS29QYklwTjBqQmVwc3JiT193NnR5WW1PUXI1Q29nX0lOOEpQYjI4anZSenlSYnlqT0Jsa2NKS0dmSDdxTTYwUmUxT3ZVTDRXOG9wY2pRWkdUdUtkWENCM2lVQjFyaGc?oc=5">一次ソース #2 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPanRla1llU2pzVVVLdF9MQV9sUUtMZWhiVFg5bTNKNXVaT0ZuRkFRVjlmVV95MFZLY0hrNTd2Z1VDelo1TWRlZ0pzbld6V0ZTTVlvMVdsUmlhNENaN0JzU0NTb19ZVVBxdHcwOEtPYWJZZXVXSHhONXFoSUdOeUhoZnd1bUUtbkdfMEFqNTJEZWl4N0N2SDNoWUd4ZXVOQllF?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMioAFBVV95cUxPanRla1llU2pzVVVLdF9MQV9sUUtMZWhiVFg5bTNKNXVaT0ZuRkFRVjlmVV95MFZLY0hrNTd2Z1VDelo1TWRlZ0pzbld6V0ZTTVlvMVdsUmlhNENaN0JzU0NTb19ZVVBxdHcwOEtPYWJZZXVXSHhONXFoSUdOeUhoZnd1bUUtbkdfMEFqNTJEZWl4N0N2SDNoWUd4ZXVOQllF?oc=5">一次ソース #3 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wR2hib2lZM0drLXVjTFgwd0NKQmZrMmtkZExELVNrY1k3Y0NBYnRHVzUzVlZ1bkEwR19BVDBIeWg3VGtDbEZRLUFUclBsQnBGMklj?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wR2hib2lZM0drLXVjTFgwd0NKQmZrMmtkZExELVNrY1k3Y0NBYnRHVzUzVlZ1bkEwR19BVDBIeWg3VGtDbEZRLUFUclBsQnBGMklj?oc=5">一次ソース #4 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE52ajhqbGhLd1gzSEFqbWE3LU5OMVN4VWJuUFhPQjYxWmpXQm5tSlFEOUw5dG5hcWJZbHBjaEUwSDFDbmR5anpsUGU4aW0wOE5jcy1BT0pCbXhtTHFiM1Z2U2dMZ29INmxoNGlrVnZsUXBldw?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMickFVX3lxTE52ajhqbGhLd1gzSEFqbWE3LU5OMVN4VWJuUFhPQjYxWmpXQm5tSlFEOUw5dG5hcWJZbHBjaEUwSDFDbmR5anpsUGU4aW0wOE5jcy1BT0pCbXhtTHFiM1Z2U2dMZ29INmxoNGlrVnZsUXBldw?oc=5">一次ソース #5 (news.google.com)</a></li></ul>
+</div>
+<p><a href="/en/">← Back to Top</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>TSUNAGARO LABO — Independent Research Lab (Nuclear Fusion / Minamitorishima Rare Earths / Solid-State Batteries)</div>
+    <div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>
+  </div>
+</footer>
+</body>
+</html>
