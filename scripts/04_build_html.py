@@ -93,6 +93,11 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
     nav_map = "System Map" if lang == "en" else "全体相関図"
     nav_vault = "Fact Vault" if lang == "en" else "網羅年表 (Fact Vault)"
     lang_btn_label = "🌐 日本語" if lang == "en" else "🌐 EN"
+    footer_links = (
+        '<div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>'
+        if lang == "en"
+        else '<div class="footer-links"><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a></div>'
+    )
     footer_text = (
         f"{SITE_TITLE_EN} — Independent Research Lab (Nuclear Fusion / Minamitorishima Rare Earths / Solid-State Batteries)"
         if lang == "en"
@@ -198,6 +203,8 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   .pillar-list {{ list-style:none; padding:0; margin:10px 0 22px; }}
   .pillar-list li {{ padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }}
   footer {{ border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }}
+  .footer-links {{ margin-top:8px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }}
+  .footer-links a {{ color:var(--muted); text-decoration:underline; }}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
@@ -228,7 +235,8 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
 </main>
 <footer>
   <div class="wrap">
-    {footer_text}
+    <div>{footer_text}</div>
+    {footer_links}
   </div>
 </footer>
 </body>
