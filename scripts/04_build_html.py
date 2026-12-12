@@ -665,6 +665,43 @@ Sitemap: {SITE_URL}/sitemap.xml
     if not index_path.exists() or index_path.stat().st_size < 1000:
         raise RuntimeError("ビルド検品エラー: public/index.html が異常に小さいか存在しません。")
 
+
+    # プライバシーポリシー / 利用規約ページ（LINE Developers申請・運営表記用）
+    privacy_html = """
+<div class="card">
+  <h1>プライバシーポリシー</h1>
+  <p>つながろLABO（https://labo.tsunagaro-portal.com/、以下「当サイト」）は、利用者の個人情報の取り扱いについて以下の通り定めます。</p>
+  <h2>1. アクセス解析ツールについて</h2>
+  <p>当サイトでは、Google Analytics（GA4）およびCloudflare Web Analyticsを利用しています。これらはトラフィックデータ収集のためにCookie等を使用する場合がありますが、匿名で収集されており個人を特定するものではありません。</p>
+  <h2>2. 個人情報の利用目的</h2>
+  <p>お問い合わせやLINE連携機能を通じて取得した情報は、ご依頼への回答・通知配信・サービス改善の目的にのみ利用し、法令に基づく場合を除き第三者へ提供しません。</p>
+  <h2>3. 改定</h2>
+  <p>本ポリシーは必要に応じて予告なく改定することがあります。</p>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+"""
+    terms_html = """
+<div class="card">
+  <h1>利用規約</h1>
+  <p>本規約は、つながろLABO（https://labo.tsunagaro-portal.com/、以下「当サイト」）が提供する記事・音声・関連ツールの利用条件を定めるものです。</p>
+  <h2>1. 免責事項</h2>
+  <p>当サイトに掲載するニュース分析・予測・独自仮説は情報提供を目的としたものであり、正確性・完全性・将来性を保証するものではありません。当サイトの情報を利用したことにより生じた損害について、運営者は一切の責任を負いません。</p>
+  <h2>2. 著作権</h2>
+  <p>当サイトに掲載されている文章・音声・構成の著作権は運営者に帰属します。引用の範囲を超える無断転載を禁じます。</p>
+  <h2>3. 規約の変更</h2>
+  <p>運営者は必要と判断した場合、事前の通知なく本規約を変更できるものとします。</p>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+"""
+    (PUBLIC_DIR / "privacy").mkdir(parents=True, exist_ok=True)
+    (PUBLIC_DIR / "privacy" / "index.html").write_text(
+        base_layout("プライバシーポリシー", privacy_html, "ja", "/"), encoding="utf-8"
+    )
+    (PUBLIC_DIR / "terms").mkdir(parents=True, exist_ok=True)
+    (PUBLIC_DIR / "terms" / "index.html").write_text(
+        base_layout("利用規約", terms_html, "ja", "/"), encoding="utf-8"
+    )
+
     print(f"[SUMMARY] HTMLビルド完了 / 記事:{len(articles)}件（うち特選ラジオ:{audio_count}件） / 網羅ログ:{len(vault_logs)}件")
 
 
