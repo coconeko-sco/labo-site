@@ -2,8 +2,8 @@ name: Afternoon Hydrogen Batch
 
 on:
   schedule:
-    # 毎日 日本時間 15:00（UTC 06:00）に実行
-    - cron: '0 6 * * *'
+    # 毎日 日本時間 13:17（UTC 04:17）に実行
+    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:

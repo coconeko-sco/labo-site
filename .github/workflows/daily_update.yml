@@ -2,8 +2,8 @@ name: Daily Labo Update
 
 on:
   schedule:
-    # 毎日 日本時間 06:00（UTC 21:00）に自動実行
-    - cron: '0 21 * * *'
+    # 毎日 日本時間 06:23（UTC 21:23）に自動実行
+    - cron: '23 21 * * *'
   workflow_dispatch: # GitHub画面から手動テスト実行も可能
 
 permissions:
