@@ -205,6 +205,10 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   footer {{ border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }}
   .footer-links {{ margin-top:8px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }}
   .footer-links a {{ color:var(--muted); text-decoration:underline; }}
+  header {{ position:sticky; top:0; z-index:100; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }}
+  footer {{ position:fixed; bottom:0; left:0; right:0; z-index:100; padding:10px 0; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }}
+  .footer-links {{ margin-top:4px; }}
+  main {{ padding-bottom:88px; }}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
