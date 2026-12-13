@@ -9,5 +9,41 @@
   "slug": "pillar-rare-earth-minamitorishima-6000m-mining",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-11"
+  "last_pillar_checked": "2026-12-13",
+  "layers_ja": {
+    "fact": [
+      "南鳥島周辺の排他的経済水域（EEZ）の海底（水深約6,000m）に高濃度のレアアース泥が眠っている。",
+      "2026年2月に50トンの揚泥引き揚げが成功した。"
+    ],
+    "projection": [
+      "レアアース単体では中国のダンピングにより採算が取れないリスクがあるため、コバルト、ニッケル、金、銀、銅などの随伴金属を同時に抽出・販売することが採算ラインの鍵となる。",
+      "米国の防衛予算等に支えられ、経済安保を目的としたサプライチェーン構築プロジェクトとして機能する。"
+    ],
+    "hypothesis": [
+      "南鳥島プロジェクトで構築されるインフラやノウハウは、北部九州（宗像〜大牟田ライン）の精錬ハブ構想と結びつき、脱中国のゲートウェイ（経済安全保障上の防壁）として機能する。",
+      "将来的に都市鉱山リサイクルが主流化して物理的採掘の必要性が薄れたとしても、中国依存を断ち切った実績そのものが強力なシリコンの盾となる。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "High-concentration rare earth mud exists in the exclusive economic zone (EEZ) around Minamitorishima at a depth of approximately 6,000 meters.",
+      "A 50-ton mud lifting test was successfully conducted in February 2026."
+    ],
+    "projection": [
+      "Extracting accompanying metals such as cobalt, nickel, gold, silver, and copper alongside rare earths is essential to clear commercial viability thresholds against potential Chinese dumping.",
+      "The project is backed by U.S. defense budgets and serves as an economic security measure to establish independent supply chains."
+    ],
+    "hypothesis": [
+      "The infrastructure and know-how built through the Minamitorishima project will link with the refining hub concept in Northern Kyushu (Munakata-Omuta line), acting as a gateway for decoupling from China.",
+      "Even if physical mining becomes obsolete due to urban mining advancements in the 2030s, the proven track record of securing a non-China supply chain serves as a vital shield."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "南鳥島のレアアース開発と北部九州を結ぶ精錬ハブ構想の必然性が、随伴金属の経済的クッションと安保予算の裏付けによって補強された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The necessity of linking Minamitorishima rare earth development with the Northern Kyushu refining hub was reinforced by associated metal monetization and security backing."
+  }
 }

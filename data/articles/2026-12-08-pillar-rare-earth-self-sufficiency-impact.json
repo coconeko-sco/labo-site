@@ -9,5 +9,55 @@
   "slug": "pillar-rare-earth-self-sufficiency-impact",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-11"
+  "last_pillar_checked": "2026-12-13",
+  "layers_ja": {
+    "fact": [
+      "日本最東端の南鳥島周辺の水深5,700mの海底にある泥からのレアアース引き揚げが成功した。",
+      "中国が世界のレアアース精錬シェアの8〜9割を握り、低価格攻勢（ダンピング）を行ってきた。",
+      "南鳥島周辺の泥には重希土類に加え、コバルト、ニッケル、金・銀・銅などの随伴金属が含まれている。"
+    ],
+    "projection": [
+      "南鳥島レアアースの開発により、中国のレアアース禁輸を武器にした経済的威圧が無効化される。",
+      "豪州やインドネシアなどの資源国から鉱石を集め、日本が精錬拠点を担うことでサプライチェーンが再構築される。"
+    ],
+    "hypothesis": [
+      "日米首脳会談を契機とした南鳥島開発は、民間の利益追求ではなく国家の安全保障ファンドと直結した「国家の掛け捨て型保険」である。",
+      "北部九州（大牟田・宗像周辺など）が「世界の精錬プラットフォームの胴元」となり、莫大な外貨を稼ぐ収益エンジンへと化す。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The extraction of rare earths from mud at a depth of 5,700 meters around Minamitorishima, Japan's easternmost island, has been successful.",
+      "China holds 80-90% of the global rare earth refining market share and has employed low-price offensives (dumping).",
+      "The mud around Minamitorishima contains heavy rare earths along with associated metals such as cobalt, nickel, gold, silver, and copper."
+    ],
+    "projection": [
+      "The development of Minamitorishima rare earths neutralizes China's economic coercion weaponized by rare earth export bans.",
+      "By gathering ores from resource-rich nations like Australia and Indonesia and positioning Japan as a refining hub, the global supply chain will be restructured."
+    ],
+    "hypothesis": [
+      "Triggered by US-Japan summit talks, the Minamitorishima development is not a private-sector profit pursuit, but a 'national term-life security insurance' directly linked to national defense budgets and strategic funds.",
+      "Northern Kyushu (around Omuta and Munakata) will become the 'banker' of the global refining platform, transforming into a powerful revenue engine that earns massive foreign currency."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "南鳥島レアアースと九州の精錬ハブ構想が結びつき、地政学デカップリングに向けたサプライチェーン再構築の現実味が一段と増した。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The connection between Minamitorishima rare earths and the Kyushu refining hub concept further solidifies the reality of supply chain restructuring for geopolitical decoupling."
+  },
+  "revision_logs_ja": [
+    {
+      "date": "2026-12-13",
+      "note": "2026年12月：中国の研究機関が世界のレアアース埋蔵量の90%を主張するなど、供給網の独占と心理戦が激化しており、サプライチェーンの自給体制構築に向けたプレッシャーが高まっています。"
+    }
+  ],
+  "revision_logs_en": [
+    {
+      "date": "2026-12-13",
+      "note": "December 2026: Amid intensifying psychological warfare and assertions of dominance—such as a Chinese research institution claiming 90% of global rare earth reserves—pressure continues to mount for establishing independent supply chain networks."
+    }
+  ]
 }

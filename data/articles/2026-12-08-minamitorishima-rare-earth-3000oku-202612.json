@@ -14,5 +14,41 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SmlPUjNwdlVybFNITW1MZHllZndDUm1fRjMxTll0UTRFWjBaNzM0YzdOcUtrWkdOclczRlBmVEFNUm53amFQVlBqRDNIaGRT?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rb0hlYXVLc3lMdXdFMGc2alVhUEtKS1hIS2h0LUFLb0xXTW01NlNRVTNKQVVFTFloRlVBUDMwN3d3TGlGVG1GM2tjYw?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OOFhfdTdEaHFaXy16YkE4aDdzaDZhcGtGaFlBcVBQYmtrTW01M2dPbXVMaS1TTXQwZkdLYVk2Mm91ajJleTlmRHkwUnZrMlo5clpmTC1PUmttS3hYdi1aYVRTXzVWRTNVV0E4bXNlTE9fWTE4VHc?oc=5"
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "日本政府は南鳥島沖の海底レアアース開発に向けて、5カ年計画で3000億円規模の国家プロジェクトを本格始動させる方針を固めた。",
+      "水深5,700mからの引き揚げ技術の実証を終え、研究フェーズからサプライチェーンを構築する社会実装フェーズへ移行する。"
+    ],
+    "projection": [
+      "南鳥島周辺の泥から抽出される副産物（金・銀・銅等）が経済的クッションとなり、中国のダンピングに対抗しうるコスト競争力を生み出す可能性がある。",
+      "福岡・宗像周辺や大牟田などの臨海インフラが結びつき、日本が脱中国原料を集める世界の精錬ハブとして外貨獲得エンジンを手に入れるシナリオが考えられる。"
+    ],
+    "hypothesis": [
+      "今回の3000億円投資は単なる民間ビジネスではなく、中国の経済的首締めを無効化するための安全保障上の『完全デカップリングの狼煙』である。",
+      "国内の合意形成の遅さや保身によるお役所ブレーキが機能すれば、中国の経済的包囲網から永遠に逃れられなくなるリスクをらみつつ、核融合時代への接続を急ぐ必要性がある。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The Japanese government has finalized a policy to launch a 300 billion yen, 5-year national project for offshore rare earth development near Minamitorishima.",
+      "Following the demonstration of extraction technology from a depth of 5,700 meters, the project is shifting from the research phase to the social implementation phase to build a robust supply chain."
+    ],
+    "projection": [
+      "Byproducts extracted alongside rare earths (such as gold, silver, and copper) could serve as an economic cushion, generating cost competitiveness against Chinese dumping.",
+      "Coastal infrastructure in northern Kyushu, such as the Munakata area and Omuta, could connect to establish Japan as a global refining hub for 'de-China' raw materials and a foreign currency-earning engine."
+    ],
+    "hypothesis": [
+      "This 300-billion-yen investment is not merely a commercial venture, but a national security-driven 'fire signal for complete decoupling' designed to neutralize China's economic stranglehold.",
+      "If bureaucratic delays or institutional friction slow down implementation, Japan risks remaining trapped in China's economic encirclement, making a smooth transition to the upcoming fusion-powered era critical."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "南鳥島への巨額国費投入が正式に動き出したことで、安全保障上の完全デカップリングと国内インフラ（九州回廊構想）を直結させる既存の構造仮説が一段と強化された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The formal launch of massive national funding for Minamitorishima strongly reinforces the existing structural hypothesis linking complete security decoupling with domestic infrastructure initiatives like the Kyushu corridor concept."
+  }
 }

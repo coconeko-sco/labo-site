@@ -16,5 +16,43 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CY2NsU2F0WnRCYWY4bThYYWFZMWVwODk3VlBPMjNXWFQ0QXNaN0k5bEJQNFVTbTNaUXBjaWktV1k5a0o0d1pGeTY1dGJTUVAtQUhkUE5wTmVidw?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2JoQ1RreDAtbURma3ZsOUtQUnpXR3F4LUlrR3d3S3JnNUVscVNBZF9UOWJYdWRqNmdGckhVcU9QeTlMbGR6TEdjdGxENFhPQTAyd09lUEw0X0xlczFEZFFzUFktandyTnl1QS1IWnVhaGQtX1RLOVpFVl9BWGUxNEZhSDFIOV9FcUU2VjJqbTI4MF9XSUVNbFoyTFhEcXNicXlxOV83QXJZOHVnSHBoWjBQVW05dw?oc=5"
   ],
-  "mp3_file": "/audio/2026-12-09-nuclear-fusion-helix-kanata-2026.mp3"
+  "mp3_file": "/audio/2026-12-09-nuclear-fusion-helix-kanata-2026.mp3",
+  "layers_ja": {
+    "fact": [
+      "2026年11月、日本のヘリカル型核融合プログラムに巨額の政府系補助金が投入され開発バックアップが決定した。",
+      "量子科学技術研究開発機構（QST）とNTTが超高温プラズマの変動を抑える超高速リアルタイム通信技術を共創した。",
+      "中国企業がプラズマ安定化で3時間の維持記録を達成した。"
+    ],
+    "projection": [
+      "米国勢が消耗・使い捨て型のトカマク炉でAI電力需要に対応する一方、日本は超伝導コイルや制御技術の供給で外貨を稼ぎつつ約5年遅れで商用初号機を目指す二正面作戦をとる。",
+      "核融合の実用化が進むことで、熊本の半導体ラインや大牟田の精錬サプライチェーンなど九州の工業地帯のインフラが再定義される。"
+    ],
+    "hypothesis": [
+      "日本は物量で勝る米中のトカマク競争に対し、通信と制御のソフトウェア（頭脳戦）でプラズマ制御を握ることで主導権を確保しようとしている。",
+      "2027年のパイロット炉の通電テストの結果が、日本がエネルギー規格の胴元になるか、単なる下請けに留まるかの分かれ目となる。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "In November 2026, substantial government subsidies were allocated to back Japan's helical-type nuclear fusion program.",
+      "QST and NTT co-created ultra-high-speed real-time communication technology to suppress fluctuations in ultra-high-temperature plasma.",
+      "A Chinese company achieved a 3-hour maintenance record in plasma stabilization."
+    ],
+    "projection": [
+      "While US forces address AI power demands with consumable tokamak reactors, Japan pursues a two-front strategy: supplying superconducting coils and control tech while targeting commercial operation roughly 5 years later.",
+      "The practical application of nuclear fusion will redefine industrial infrastructure in regions like Kyushu, supporting TSMC's semiconductor lines in Kumamoto and smelting supply chains in Omuta."
+    ],
+    "hypothesis": [
+      "To counter the sheer volume of US-China tokamak competition, Japan aims to secure dominance by leveraging software and precision control for plasma stabilization.",
+      "The pilot reactor energization test in 2027 will determine whether Japan becomes a global energy platform standard-setter or remains a mere subcontractor."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "前提修正・ズレ検知",
+    "summary": "中国の力技によるプラズマ維持の実証スピードが想定以上に早く、日本はハードの物量ではなく通信・制御のソフトウェア（頭脳戦）で対抗するアプローチを鮮明にしている。"
+  },
+  "os_delta_en": {
+    "status": "Premise Adjusted",
+    "summary": "China's brute-force plasma maintenance verification speed is faster than expected, highlighting Japan's shift to counter with software and precision control rather than sheer hardware volume."
+  }
 }

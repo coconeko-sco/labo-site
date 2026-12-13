@@ -16,5 +16,39 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54NUl6VVhHUG0zNm1PUmUzUTI5eHgyZFU3YTl1NWtRbWxWS2Vzd1N1TEh3SFE4YVN5dkFxRkVTWG5FUDVLVUNTNXhmajJQeW02?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1MZWdyVmtNeEt0NWQyZkI2UGY5bHFpWFRoWUVFV2hqaGhseUlodURuejJKbmd6aVZUelRnSGVPWVdCNF9UeDJXN0dSZVowNUE4OUhVbU9PU0lFTXJFUWltNDFmMFFiVmJSUnVvMUQ5VGVfdw?oc=5"
   ],
-  "mp3_file": "/audio/2026-12-08-minamitorishima-rare-earth-refining-hub.mp3"
+  "mp3_file": "/audio/2026-12-08-minamitorishima-rare-earth-refining-hub.mp3",
+  "layers_ja": {
+    "fact": [
+      "日本政府は南鳥島周辺の深海レアアース泥の商業化に向け、調査船投入による採掘コストと効率の検証を開始した。",
+      "中国は世界的な精錬シェアを握っており、ダンピングや供給制限を武器にサプライチェーンを支配している。"
+    ],
+    "projection": [
+      "日本が臨海部に精錬プラントを構築できれば、資源国からの鉱石を集約するハブとして脱中国サプライチェーンの中核を担う可能性がある。"
+    ],
+    "hypothesis": [
+      "宗像（陸揚げ）から大牟田（精錬）、熊本（半導体）を結ぶ九州のラインが「完全デカップリング要塞」として機能し、副産物の金・銀・銅が中国のダンピングに対する経済的防壁となる。",
+      "米国が自国のサプライチェーン自給に失敗した場合、日本に丸投げした後に方針転換する「ハシゴ外し」のリスクが潜在している。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The Japanese government has initiated verification of mining costs and efficiency for rare earth mud near Minami-Torishima using converted research vessels.",
+      "China dominates the global refining market, utilizing dumping and supply restrictions as leverage to control the supply chain."
+    ],
+    "projection": [
+      "If Japan establishes coastal refining plants, it could become a central hub for raw materials from resource-rich nations, forming the core of a non-Chinese supply chain."
+    ],
+    "hypothesis": [
+      "A 'Kyushu Decoupling Fortress' line connecting Munakata (landing), Omuta (refining), and Kumamoto (semiconductors) will serve as a strategic hub, where byproduct gold, silver, and copper act as an economic shield against Chinese dumping.",
+      "There is a latent risk of the U.S. 'kicking away the ladder'—shifting policies after relying on Japan—if the U.S. fails to achieve domestic supply chain self-sufficiency."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "新論点追加",
+    "summary": "精錬インフラの欠如が「採掘」のボトルネックであると特定し、九州の地理的優位性を活かした「精錬ハブ」構想を地政学戦略の必須ピースとして追加。"
+  },
+  "os_delta_en": {
+    "status": "New Signal",
+    "summary": "Identified the lack of refining infrastructure as the primary bottleneck for 'mining,' adding the 'refining hub' concept in Kyushu as an essential component of the geopolitical strategy."
+  }
 }

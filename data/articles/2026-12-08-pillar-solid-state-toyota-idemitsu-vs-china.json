@@ -8,5 +8,56 @@
   "x_post_ja": "リチウムイオンで勝った中国勢にお金の暴力が通じない理由。トヨタ・出光の特許網と素材の要塞、そして中国の「半固体電池」の時間稼ぎ戦略から見る2027〜2030年全固体電池決戦の裏側を構造解説。",
   "slug": "pillar-solid-state-toyota-idemitsu-vs-china",
   "date": "2026-12-08",
-  "source_urls": []
+  "source_urls": [],
+  "layers_ja": {
+    "fact": [
+      "トヨタ自動車と出光興産が主導する硫化物系の全固体電池開発において、長年の基礎研究に基づく強固な特許網が構築されている。",
+      "中国のCATLやBYDなどの電池大手は、全固体電池の前に半固体電池を投入して時間稼ぎとつなぎのシェア確保を行っている。",
+      "中国はレアメタル精錬において8〜9割のシェアを握り、サプライチェーンの大部分を支配している。"
+    ],
+    "projection": [
+      "2027年から2028年にかけて、トヨタ連合と中国勢が高級EVや限定モデルへの実証搭載で正面衝突を迎える。",
+      "中国勢が半固体で粘る間に、日本は2030年以降の本格量産を見据えた独自のサプライチェーン構築を急ぐ。"
+    ],
+    "hypothesis": [
+      "全固体電池の本質は単なる電池改良ではなく、力技のダンピングが通用しない「超精密マテリアル科学」による技術の要塞である。",
+      "中国依存の完全断絶は非現実的であり、西側は安全保障を担保した「完全デカップリング（別ラインの構築）」を徹底せざるを得ない。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Toyota and Idemitsu have built a robust patent network for sulfide-based all-solid-state batteries backed by years of foundational research.",
+      "Chinese battery giants like CATL and BYD are deploying semi-solid-state batteries as a stopgap to buy time and secure market share ahead of true solid-state technology.",
+      "China maintains dominance over 80 to 90 percent of rare metal refining and controls the vast majority of the supply chain."
+    ],
+    "projection": [
+      "Between 2027 and 2028, the Toyota-led alliance and Chinese competitors will face a direct showdown in practical demonstrations for luxury EVs and limited models.",
+      "While Chinese players stall with semi-solid batteries, Japan will accelerate the establishment of an independent supply chain geared toward full-scale mass production post-2030."
+    ],
+    "hypothesis": [
+      "The essence of solid-state batteries is not a mere incremental upgrade, but an impenetrable technological fortress of ultra-precision material science where brute-force dumping is ineffective.",
+      "A complete decoupling from Chinese supply chains is unrealistic, forcing the Western bloc to build an entirely separate, security-guaranteed economic subsystem."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "中国のお金の暴力やダンピングが通用しない「超精密マテリアル科学」の壁が、電池領域でもデカップリングの必然性を裏付けた。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The barrier of ultra-precision material science, impervious to China's brute-force dumping, further validates the necessity of decoupling in the battery sector."
+  },
+  "last_pillar_checked": "2026-12-13",
+  "revision_logs_ja": [
+    {
+      "date": "2026-12-13",
+      "note": "2026年12月、中国政府主導で全固体電池の安全に関する国家標準の策定が本格始動し、関連企業が大型受注を獲得するなど、2027年の量産化に向けた動きが一段と加速している。"
+    }
+  ],
+  "revision_logs_en": [
+    {
+      "date": "2026-12-13",
+      "note": "In December 2026, China officially initiated national safety standards for solid-state batteries led by the government, with major companies securing large orders, further accelerating the drive toward mass production in 2027."
+    }
+  ]
 }

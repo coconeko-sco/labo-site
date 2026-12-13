@@ -9,5 +9,44 @@
   "slug": "pillar-cross-co2-lego-efuel-food-revolution",
   "date": "2026-12-09",
   "source_urls": [],
-  "mp3_file": "/audio/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution.mp3"
+  "mp3_file": "/audio/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution.mp3",
+  "layers_ja": {
+    "fact": [
+      "核融合炉の無限電力を活用することで、大気中のCO2や海水の電気分解による水素を組み合わせ、石油を掘らずにプラスチックや人工ガソリン等を生成する技術的アプローチが存在する。",
+      "人工ガソリン（e-fuel）は、既存の給油インフラをそのまま利用できる「ドロップイン燃料」としての特性を持つ。",
+      "LEDや培養肉等の技術により、垂直農場などでの植物工場や食料生産の効率化が進められている。"
+    ],
+    "projection": [
+      "2035年前後以降の核融合炉の実用化を契機に、空気中のCO2から燃料や化学製品を合成するカーボン・リサイクルが現実味を帯びる。",
+      "未来社会において、化学合成可能な資源やエネルギーはコモディティ化する一方、化学合成できない金属やレアメタルなどのハード側資源は引き続いて別格の価値を持つ二極化が進む。"
+    ],
+    "hypothesis": [
+      "人工ガソリンの普及期においては、ガソリン税財源や開発費回収のため、原価が下がっても店頭価格が据え置かれる「ステルス粗利」の価格維持政策が取られる可能性がある。",
+      "食料分野においても、効率的な葉物野菜などの国内自動化と、有事対応のための化学合成食料のバックアップを組み合わせたハイブリッド戦略へ移行していく。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Technologies exist to utilize infinite power from nuclear fusion reactors, combined with captured atmospheric CO2 and hydrogen from seawater electrolysis, to produce plastics and synthetic gasoline without drilling for oil.",
+      "Synthetic gasoline (e-fuel) possesses the characteristic of a 'drop-in fuel' that can utilize existing fueling infrastructure without modification.",
+      "Efforts in food production efficiency, such as vertical farming, are progressing through technologies like LED lighting and cultivated meat."
+    ],
+    "projection": [
+      "Triggered by the practical application of fusion reactors around 2035, carbon recycling—synthesizing fuels and chemical products from atmospheric CO2—will become a reality.",
+      "Future resource structures will dichotomize: soft-side resources and energy that can be chemically synthesized will commoditize, while hard-side metals and rare earths that cannot be chemically replaced will retain exceptional value."
+    ],
+    "hypothesis": [
+      "During the adoption phase of synthetic gasoline, policies such as 'stealth profit margins' may maintain retail prices despite falling production costs, in order to preserve gasoline tax revenues and recover development expenses.",
+      "In the food sector, a hybrid strategy will likely emerge, combining domestic automated production of efficient leafy greens with chemical synthesis backups for emergency scenarios."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "無限電力がもたらすカーボン・リサイクルによる資源の二極化と、インフラ・税制維持の視点が従来のエネルギー予測を補強。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The perspectives of resource dichotomization via carbon recycling from infinite power, alongside infrastructure and tax maintenance, reinforce existing energy forecasts."
+  },
+  "last_pillar_checked": "2026-12-13"
 }

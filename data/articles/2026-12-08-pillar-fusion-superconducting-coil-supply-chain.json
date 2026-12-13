@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-superconducting-coil-supply-chain",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-11",
+  "last_pillar_checked": "2026-12-13",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -21,5 +21,37 @@
       "date": "2026-12-11",
       "note": "In May 2024, a Fusion Industry Association (FIA) report highlighted the aggressive rise of Chinese firms backed by state support as a severe threat, further intensifying the competition for supply chain supremacy."
     }
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "核融合炉の心臓部となる超伝導コイルや炉壁素材において、日本企業（古河電工、住友電工、日立、三菱重工等）が加工精度や組成制御で優位性を持っている。",
+      "米国はトカマク型で突貫工事を進め、中国は巨大炉を建設するなど、核融合炉の開発・実証競争が世界的に進行している。"
+    ],
+    "projection": [
+      "米中のトカマク型炉が普及するほど、炉壁や超伝導コイルなどの交換・メンテナンス需要がスノーボール式に増加する蓋然性が高い。"
+    ],
+    "hypothesis": [
+      "日本は米中のトカマク競争にパーツを供給して外貨を稼ぎつつ、約5年遅れの商用化でヘリカル型を軸とした「規格の胴元」を狙う二正面作戦を展開している。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Japanese companies (such as Furukawa Electric, Sumitomo Electric, Hitachi, and Mitsubishi Heavy Industries) hold technological advantages in processing precision and material composition control for superconducting coils and reactor wall materials.",
+      "Global development and demonstration competition for nuclear fusion reactors is actively underway, with the US advancing tokamak-type emergency reactors and China building massive reactors."
+    ],
+    "projection": [
+      "There is a high probability that as US and Chinese tokamak reactors proliferate, the demand for replacement parts and maintenance, such as reactor walls and superconducting coils, will increase in a snowball effect."
+    ],
+    "hypothesis": [
+      "Japan is executing a dual-front strategy: earning foreign currency by supplying parts to the US-China tokamak race while aiming to become the 'standard setter' centered on the helical type for commercialization roughly five years later."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "日本の素材・部品供給の優位性と、トカマク型・ヘリカル型を使い分ける二正面作戦の有効性が改めて確認された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "Reaffirmed Japan's advantage in material/component supply and the effectiveness of its dual-front strategy leveraging both tokamak and helical designs."
+  }
 }

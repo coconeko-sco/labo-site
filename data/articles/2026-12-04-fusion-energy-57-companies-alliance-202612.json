@@ -14,5 +14,41 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hai1aSUozVmlrMXZ3U3ZWbW5rSE01YTluYTkyMVotaGV1dElXbXZ1UW54Mk1zYnRQSXVheTBHMlBsSUZROEtqdTFmOXJqaEN1TnE1MjRuQzI0M2l4aExZdlJzUnRHZFJp?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15czdUSGQ3b2p4X05GR0NrYmxJUXMyeE9BZjlZZUdMdVJscDVMdGZDUVRheHRCUDRVZ21Edy1DUHBDb2RDSlVvU1laVnNqOVVwY1E?oc=5",
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yYXlab1VjTDJ3VlNabko3SUt0UU1lWkVwOFVFeFB1cnBjaTMwamlRd2JGNnlHN1RxeWJuMWtPcDJYUTE1YzJ3aU15dDhEVjA?oc=5"
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "京都大学発ベンチャー主導のもと、日本製鉄や三菱重工など12業種・計57社が核融合発電の社会実装に向けたサプライチェーン構築で結集した。",
+      "米国はCFSやHelion等、消耗・交換前提のトカマク型炉によるAIデータセンター直結の発電を推進している。"
+    ],
+    "projection": [
+      "日本は米国・中国のトカマク型炉向けに超伝導コイルや炉壁パーツを供給し、外貨を稼ぎつつサプライチェーンの胴元ポジションを固める。",
+      "2040年前後に日本がヘリカル型商用初号機を稼働させ、国内完結型のエネルギー自給体制（巨大な鎖国要塞）への移行を目指す。"
+    ],
+    "hypothesis": [
+      "日本が消耗型トカマクを自前で導入しないのは、単なる技術的選択ではなく、国内の保守基準や住民感情を逆手に取った「パーツ供給によるステルス利益確保」という生存戦略である。",
+      "57社の結集は、日本の伝統的な合意形成の遅さをAI設計による高速化で突破できるかの瀬戸際であり、失敗すれば「下請けの王様」としてロイヤリティを吸い上げられる側に回るリスクを孕んでいる。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "A coalition of 57 companies across 12 industries, including Nippon Steel and Mitsubishi Heavy Industries, has formed to build a supply chain for commercializing fusion power.",
+      "The U.S. is prioritizing 'expendable' tokamak reactors (CFS, Helion) designed for rapid component replacement to power AI data centers."
+    ],
+    "projection": [
+      "Japan will secure its position as the 'house dealer' of the supply chain by exporting superconducting coils and reactor wall components to U.S./Chinese projects.",
+      "Japan aims to launch its first commercial helical-type reactor around 2040, shifting toward a self-sufficient energy model (a 'Great Fortress of Isolation')."
+    ],
+    "hypothesis": [
+      "Japan's refusal to adopt expendable tokamak reactors is a strategic move to leverage domestic safety standards as a barrier, ensuring profit through component supply rather than competing in a low-margin reactor race.",
+      "This 57-company alliance is a critical test of whether Japan can bypass its bureaucratic inertia using AI-driven design; failure would relegate Japan to a permanent 'King of Subcontractors' status, losing out on global royalty control."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "57社の結集により、日本が「パーツ供給による胴元戦略」と「ヘリカル型による自給戦略」の二正面作戦を明確化したことを確認。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The coalition confirms Japan's dual-front strategy: securing the supply chain as a 'house dealer' while pursuing domestic self-sufficiency via helical reactors."
+  }
 }

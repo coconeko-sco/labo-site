@@ -9,17 +9,61 @@
   "slug": "pillar-solid-state-beyond-ev-drones-robots",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-11",
+  "last_pillar_checked": "2026-12-13",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
       "note": "2024年4月に出光興産とトヨタが硫化物系固体電解質の量産化へ向けた合弁会社設立に合意したほか、同年11月にはホンダが実証ラインの建設着手を発表するなど、2020年代後半の実用化に向けた国内メーカーの具体的なサプライチェーン構築と量産化の動きが本格化している。"
+    },
+    {
+      "date": "2026-12-13",
+      "note": "2026年12月には、中国政府主導で全固体電池の安全に関する国家標準の策定が始動し、関連企業が大型受注を獲得するなど、2027年の量産化に向けた国際的な規格競争と実用化の動きがさらに加速している。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-11",
       "note": "In April 2024, Idemitsu Kosan and Toyota agreed to establish a joint venture for mass-producing sulfide-based solid-state electrolytes, and in November 2024, Honda announced the construction of a pilot line, marking tangible progress by domestic manufacturers toward building supply chains and achieving commercialization in the late 2020s."
+    },
+    {
+      "date": "2026-12-13",
+      "note": "As of December 2026, China initiated the establishment of national safety standards for all-solid-state batteries, with major companies securing massive orders, further accelerating international standards competition and practical application toward mass production in 2027."
     }
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "全固体電池は液体電解質を固体に置き換えることで、液漏れや発火リスクを減らし安全性や過酷環境での運用性を高める。",
+      "中国はレアアース精錬やバッテリー製造装置で圧倒的なシェアを握り、独自のサプライチェーンと配合技術で自立化を成し遂げている。"
+    ],
+    "projection": [
+      "全固体電池の普及により、高負荷時の発熱や劣化を防ぐサーマルスロットリングの制限が解消され、スマホやエッジAIがフルパワーで常時稼働する環境が整う。",
+      "人型AIロボットやドローン、空飛ぶクルマなどにおいてエネルギー密度の向上が稼働時間を劇的に伸ばし、社会実装が加速する。"
+    ],
+    "hypothesis": [
+      "全固体電池の本質はバッテリーの性能向上ではなく、ハードウェアとAIの進化を阻んできた「重さ」「熱」「時間」「デザイン」の物理的制約を破壊する文明のインフラ更新である。",
+      "技術の量産化が遅延した場合、中国に次世代ハードウェアの規格（チャイナ・スタンダード）を握られ、西側が下請けに固定されるリスクがあるため、安全保障の枠組みでの早期実装が急務となっている。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Solid-state batteries replace liquid electrolytes with solid materials, reducing leakage and fire risks while improving safety and operational reliability in harsh environments.",
+      "China holds an overwhelming share in rare earth refining and battery manufacturing equipment, achieving self-sufficiency through its own supply chains and proprietary formulation technologies."
+    ],
+    "projection": [
+      "The widespread adoption of solid-state batteries eliminates thermal throttling limits, creating an environment where smartphones and edge AI can operate at 100% CPU performance continuously.",
+      "Higher energy density will dramatically extend operation times for humanoid AI robots, drones, and flying cars, accelerating their societal deployment."
+    ],
+    "hypothesis": [
+      "The true essence of solid-state batteries is not merely better energy storage, but a civilizational infrastructure upgrade that shatters the physical constraints of weight, heat, time, and design.",
+      "Delays in mass production risk allowing China to seize the next-gen hardware standards (China Standard), reducing the West to subcontractor roles and driving the push for early deployment as a national security safeguard."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "新論点追加",
+    "summary": "全固体電池の普及がエッジAIのサーマルスロットリングを解除し、ハードウェアの物理的制約を破壊するという新たな連動軸が明確化した。"
+  },
+  "os_delta_en": {
+    "status": "New Signal",
+    "summary": "Clarified a new interlocking axis where solid-state battery adoption lifts edge AI thermal throttling and shatters hardware physical constraints."
+  }
 }

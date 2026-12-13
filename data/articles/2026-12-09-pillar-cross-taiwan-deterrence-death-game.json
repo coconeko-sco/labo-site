@@ -9,5 +9,42 @@
   "slug": "pillar-cross-taiwan-deterrence-death-game",
   "date": "2026-12-09",
   "source_urls": [],
-  "mp3_file": "/audio/2026-12-09-pillar-cross-taiwan-deterrence-death-game.mp3"
+  "mp3_file": "/audio/2026-12-09-pillar-cross-taiwan-deterrence-death-game.mp3",
+  "layers_ja": {
+    "fact": [
+      "中国は経済失速と不良債権の爆発により、統制と安全保障を優先する体制へ転換している。",
+      "台湾のTSMCに加え、熊本（12-40nm）と北海道（2nm）の半導体製造拠点が稼働・準備中である。"
+    ],
+    "projection": [
+      "日米の核融合・AIへの巨額投資が、中国にとっての技術的敗北を意味するため、軍事侵攻よりも技術競争へのリソース集中を余儀なくされる。",
+      "2035年以降の核融合炉稼働により、石油やシーレーンに依存する物理的帝国主義の優位性が相対的に低下する。"
+    ],
+    "hypothesis": [
+      "台湾有事の抑止力は軍事力ではなく、中国が侵攻した場合に自国のAI・核融合レースからの脱落が確定するという「経済的自滅リスク」にシフトしている。",
+      "中国は覇権を逃しても核融合によるエネルギー自給で生き残る「巨大な鎖国要塞」化を目指しており、これが日中間の冷徹なゲーム均衡を形成している。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "China is shifting toward a regime prioritizing control and national security due to economic stagnation and a debt crisis.",
+      "In addition to TSMC in Taiwan, semiconductor manufacturing hubs in Kumamoto (12-40nm) and Hokkaido (2nm) are currently operational or under development."
+    ],
+    "projection": [
+      "Massive US-Japan investments in AI and fusion energy force China to prioritize technological competition over military invasion to avoid systemic collapse.",
+      "The deployment of fusion reactors from 2035 onwards will diminish the strategic value of physical imperialism tied to oil and sea lanes."
+    ],
+    "hypothesis": [
+      "The deterrent against a Taiwan contingency is no longer just military, but the 'economic suicide risk' where invasion would result in China's disqualification from the AI and fusion race.",
+      "China is aiming to become a 'Giant Fortress of Isolation' via energy self-sufficiency, creating a cold, rational game equilibrium between Japan and China."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "技術競争の敗北が国家システムの崩壊に直結する構造が明確化し、軍事侵攻の抑止力として機能する論理が補強された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The structure where defeat in the tech race leads to systemic collapse is now clear, reinforcing the logic of it acting as a deterrent against military invasion."
+  },
+  "last_pillar_checked": "2026-12-13"
 }

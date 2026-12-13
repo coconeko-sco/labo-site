@@ -9,5 +9,42 @@
   "slug": "pillar-cross-kyushu-decoupling-fortress",
   "date": "2026-12-09",
   "source_urls": [],
-  "mp3_file": "/audio/2026-12-09-pillar-cross-kyushu-decoupling-fortress.mp3"
+  "mp3_file": "/audio/2026-12-09-pillar-cross-kyushu-decoupling-fortress.mp3",
+  "layers_ja": {
+    "fact": [
+      "TSMCの熊本進出など、九州における半導体受託生産の要としてのインフラ整備が進展している。",
+      "南鳥島周辺でのレアアース引き揚げに成功している。"
+    ],
+    "projection": [
+      "宗像周辺での陸揚げ・一次処理から大牟田のプラントへ直結するサプライチェーン回廊が形成される可能性が高い。",
+      "核融合炉の稼働やレアアース精錬により、九州の工業地帯が脱中国原料のハブへ進化する。"
+    ],
+    "hypothesis": [
+      "九州全域を「完全デカップリング要塞」として再定義し、安全保障上の防衛シフトを丸ごと構築する動きの本丸となる。",
+      "高所得の専門エンジニアや出張者の流入により、地方都市の不動産や高単価なローカル商機が急拡大する。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Infrastructure development is progressing in Kyushu as a hub for semiconductor contract manufacturing, highlighted by TSMC's expansion into Kumamoto.",
+      "Rare earth extraction around Minamitorishima has been successfully conducted."
+    ],
+    "projection": [
+      "A supply chain corridor is likely to form, directly connecting primary processing around Munakata to plants in Omuta.",
+      "Kyushu's industrial zones will evolve into hubs for non-China raw materials, driven by future nuclear fusion reactors and rare earth refining."
+    ],
+    "hypothesis": [
+      "Kyushu is being repurposed as a comprehensive 'complete decoupling fortress' to build an independent security-driven defense shift.",
+      "An influx of high-income engineers and business travelers will rapidly expand high-end local business opportunities and alter regional real estate markets."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "マクロな地政学・レアアース・核融合の文脈が、九州の特定地域（宗像・大牟田・熊本）におけるインフラ再編という超ローカルな現実のシナリオへ見事に着地したことを実証。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "Demonstrates how macro geopolitics, rare earths, and nuclear fusion successfully land on hyper-local infrastructure restructuring scenarios in Kyushu (Munakata, Omuta, Kumamoto)."
+  },
+  "last_pillar_checked": "2026-12-13"
 }

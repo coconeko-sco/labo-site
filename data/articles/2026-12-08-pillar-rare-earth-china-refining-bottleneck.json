@@ -9,5 +9,41 @@
   "slug": "pillar-rare-earth-china-refining-bottleneck",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-11"
+  "last_pillar_checked": "2026-12-13",
+  "layers_ja": {
+    "fact": [
+      "南鳥島周辺の海底泥からのレアアース引き揚げ技術に関するテストが2026年2月に成功した。",
+      "中国はレアアースの精錬・分離プロセスにおいて世界の8〜9割のシェアを握っている。"
+    ],
+    "projection": [
+      "南鳥島海底泥に含まれる随伴金属（金・銀・銅・コバルト等）の副産物が精錬コストのクッションとなり、中国のダンピングに対する経済的防壁として機能する。",
+      "日本が中国以外の国々から原料を集めて高純度精錬を行う「世界のセカンド・オピニオン（精錬ハブ）」としての需要が高まる。"
+    ],
+    "hypothesis": [
+      "日本が狙う真の目的は自国資源の確保ではなく、資源国が抱える中国依存のジレンマを解消する「世界の精錬ハブ」となり、北部九州（宗像〜大牟田〜熊本）を完全デカップリングの要塞化へ導くことである。",
+      "南鳥島プロジェクトは単体の民間ビジネスの黒字化ではなく、中国の禁輸リスクを無効化するための国家的な「安全保障の掛け捨て保険」として機能している。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Testing for rare earth extraction from seabed mud around Minamitorishima was successfully conducted in February 2026.",
+      "China controls 80% to 90% of the global rare earth refining and separation processes."
+    ],
+    "projection": [
+      "By-products such as associated metals (gold, silver, copper, cobalt, etc.) found in Minamitorishima seabed mud will cushion refining costs, serving as an economic barrier against Chinese dumping.",
+      "Demand will grow for Japan to act as the global 'second opinion' (refining hub), gathering raw materials from countries other than China for high-purity processing."
+    ],
+    "hypothesis": [
+      "Japan's true objective is not merely securing domestic resources, but becoming a global refining hub that resolves resource nations' dilemma of China-dependency, leading to the complete decoupling fortification of Northern Kyushu (Munakata to Omuta and Kumamoto).",
+      "The Minamitorishima project functions not as a standalone profitable private business, but as a national 'security insurance policy' to nullify China's export ban risks."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "南鳥島開発が単なる資源採掘を超え、北部九州を核とした「世界のエコシステム・精錬ハブ」へ直結する構造が明確化した。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The structure linking Minamitorishima development directly to a global ecosystem refining hub anchored by Northern Kyushu has been clarified."
+  }
 }

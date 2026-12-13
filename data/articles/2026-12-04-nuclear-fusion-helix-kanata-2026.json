@@ -15,5 +15,41 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DYlFYZzlReXJobWhIMlhLLTlOMVNHLXBmeTlqM1hDT2NHV1FBYkJURlNBQmVubUJ5bUpoRzhXUjAxQUFvLW56QnJrMXd0TjBfZ0hCXzFZYnNhaDZndEE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFByaHBSTFkxMXk5eHVVVG9Ha3c3TUNGMmtuVW1xNWt5MWlDTTFpVW9NZzBlM2xidFI4NHBVN1ZLSkI3RExmME5KUnZpR1dKaWtabVVQYjJwQzBjX2lrRVlfNExrRmNqTjRCLWNkQzIyMlFQc1ZITk5MbFhwd1VDdTg?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nMWdVbEpvRmhIUmRKZFFCZGVhYUttN1hnWlR4RV9BM3dmWGlJN0Nfb0NaUGZnTTdKOE5PS1MybFJJNEZlUFR2U0xMenJqemV5ZWlzUlBn?oc=5"
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "ヘリカルフュージョンが日本政府から最大192億円の巨額支援を獲得した。",
+      "国内57社が参画するAI設計の大型コンソーシアムが始動し、ベンチャーによる2027年のパイロット炉通電試験が予定されている。"
+    ],
+    "projection": [
+      "米国や中国はAI競争に伴う電力需要を満たすため、消耗・使い捨て前提のトカマク型突貫炉の実用化を急ピッチで進める。",
+      "日本は米中トカマク競争への部品供給で外貨を稼ぎつつ、約15年後の2040年前後にヘリカル型の商用初号機稼働を目指す二正面作戦を展開する。"
+    ],
+    "hypothesis": [
+      "AIによるシミュレーションの高速化がプラズマ制御を劇的に早めれば、日本が本命視するヘリカル型より先に米中のトカマク型が安定稼働してしまう逆転リスクが存在する。",
+      "192億円の国策マネー投入は、日本が単なる部品の下請け工場に留まり買い手市場に屈する「茹でガエル状態」を防ぎ、エネルギー規格の胴元を狙う瀬戸際の防衛投資である。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Helical Fusion secured up to 19.2 billion yen in massive subsidies from the Japanese government.",
+      "A large-scale AI-driven design consortium involving 57 domestic companies launched, with a venture-backed pilot reactor energization test scheduled for 2027."
+    ],
+    "projection": [
+      "The US and China are rapidly advancing consumable tokamak-type makeshift reactors to meet surging power demands driven by AI competition.",
+      "Japan is executing a two-front strategy: earning foreign currency by supplying components to the US-China tokamak race while aiming to launch its own commercial helical-type reactor around 2040 (approx. 15 years out)."
+    ],
+    "hypothesis": [
+      "If AI-driven simulation rapidly accelerates plasma control, there is a reversal risk that US-China tokamak reactors could stabilize and beat Japan's favored helical-type to commercialization.",
+      "The 19.2 billion yen national policy investment is a desperate defensive maneuver to prevent Japan from being reduced to a mere subcontractor and falling into a boiling frog state, aiming instead to become the rule-maker of global energy standards."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "新論点追加",
+    "summary": "AIシミュレーションによるプラズマ制御の高速化が、トカマク型の実用化タイムラインを想定以上に前倒しする逆転リスクが浮上した。"
+  },
+  "os_delta_en": {
+    "status": "New Signal",
+    "summary": "The acceleration of plasma control via AI simulation has emerged as a risk that could pull forward the tokamak commercialization timeline faster than anticipated."
+  }
 }

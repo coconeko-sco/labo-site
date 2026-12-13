@@ -8,5 +8,56 @@
   "x_post_ja": "全固体電池の本命「硫化物系」が抱える劇毒ガスのリスクと莫大な設備投資の壁。安全だが電気が流れにくい「酸化物系」。日中が繰り広げる素材戦争の裏側と、量産化の死の谷を抜けるための構造的必然を解説します。",
   "slug": "pillar-solid-state-sulfide-vs-oxide",
   "date": "2026-12-08",
-  "source_urls": []
+  "source_urls": [],
+  "layers_ja": {
+    "fact": [
+      "全固体電池の主命題として、従来の液体電解質を固体の無機物やポリマーに置き換える「硫化物系」と「酸化物系」の2大派閥が存在する。",
+      "硫化物系はリチウムイオン伝導性と柔軟性に優れるが、水分と反応すると劇毒の硫化水素を発生させるため徹底した除湿環境が必要となる。",
+      "酸化物系は安全性が高いが、固体同士の密着が難しく界面抵抗による効率低下のジレンマを抱えている。"
+    ],
+    "projection": [
+      "日本が全固体電池の素材戦争で量産化に成功すれば、EVの充電時間短縮や各種デバイスのサーマルスロットリング（熱による性能制限）からの解放がもたらされる。",
+      "中国は潤沢な資金力を背景にスピード重視の改良型電池で市場を制圧しつつ、全固体電池の特許網と実証実験に猛烈なリソースを投下してチャイナ・スタンダードの確立を狙っている。"
+    ],
+    "hypothesis": [
+      "素材の扱いにくさや厳格なドライルームの必要性自体が、参入障壁として機能する「巨大な鎖国要塞」を形成している。",
+      "日本が基礎研究で優位に立っていても量産化で遅れれば、中国が握る市場の下請けサプライヤーに甘んじる「茹でガエル状態」に陥るリスクがある。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Solid-state batteries feature two major material factions: sulfide-based and oxide-based, replacing traditional liquid electrolytes with solid inorganics or polymers.",
+      "Sulfide-based materials offer high lithium-ion conductivity and flexibility, but react with moisture to produce toxic hydrogen sulfide, requiring strict dry-room environments.",
+      "Oxide-based materials are safe and stable in the air, but suffer from interfacial resistance due to the difficulty of achieving tight contact between solids."
+    ],
+    "projection": [
+      "Successful mass production of solid-state batteries by Japan will eliminate charging time bottlenecks for EVs and remove thermal throttling limits on edge AI and electronic devices.",
+      "China aims to establish the 'China Standard' by leveraging massive financial resources to dominate current markets with improved batteries while heavily investing in solid-state R&D and patent pools."
+    ],
+    "hypothesis": [
+      "The inherent difficulty of handling sulfide materials and the requirement for strict dry-room infrastructure naturally form a high barrier to entry akin to a 'giant locked-country fortress'.",
+      "If Japan fails in manufacturing scaling despite its foundational research edge, it risks falling into a 'boiling frog' state, reduced to a subcontractor in a market dominated by Chinese standards."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "全固体電池の素材起因の製造ハードルと中国の資金力による量産攻勢の構図が、既存のデカップリング・サプライチェーン防衛論を一段と補強した。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The manufacturing hurdles tied to solid-state materials and China's aggressive, capital-driven scaling further reinforce existing frameworks on decoupling and supply chain defense."
+  },
+  "last_pillar_checked": "2026-12-13",
+  "revision_logs_ja": [
+    {
+      "date": "2026-12-13",
+      "note": "2026年12月：中国において固体電池の安全に関する国家標準の策定が本格化し、主要企業が大型受注を獲得するなど、2027年の量産化に向けた動きが急加速している。"
+    }
+  ],
+  "revision_logs_en": [
+    {
+      "date": "2026-12-13",
+      "note": "December 2026: China has initiated the establishment of national safety standards for solid-state batteries, with major companies securing massive orders and accelerating momentum toward commercial mass production by 2027."
+    }
+  ]
 }

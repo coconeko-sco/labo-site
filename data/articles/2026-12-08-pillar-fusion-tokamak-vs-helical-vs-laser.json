@@ -9,5 +9,43 @@
   "slug": "pillar-fusion-tokamak-vs-helical-vs-laser",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-11"
+  "last_pillar_checked": "2026-12-13",
+  "layers_ja": {
+    "fact": [
+      "米国や中国はトカマク型を採用し、AIデータセンター直結を前提とした高速開発を進めている。",
+      "日本とドイツは複雑な超伝導コイルを用いるヘリカル型を極め、24時間連続運転に適した方式として開発している。",
+      "日本はJT-60SAの運用知見を有し、米中のトカマク競争に対して超伝導コイルや炉壁精密パーツを供給している。"
+    ],
+    "projection": [
+      "約10年後（2035年前後）にアメリカと中国がトカマク型の初稼働や巨大炉の稼働を果たす。",
+      "日本は約15年後（2040年前後）にヘリカル型の商用初号機を稼働させ、精錬や国家インフラ向けに段階投入する。"
+    ],
+    "hypothesis": [
+      "日本が米国の消耗型トカマクの真似をしないのは、厳格な安全基準や住民感情に合わないためであり、部品供給で外貨を稼ぎつつ5年遅れでヘリカル型を商用化する二正面作戦をとる。",
+      "真の狙いは単なるエネルギー自給ではなく、ヘリカル型によって世界中のインフラ規格やライセンスの胴元（プラットフォーマー）の座を握ることにある。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The US and China are adopting the tokamak design to accelerate development linked directly to AI data centers.",
+      "Japan and Germany are advancing the helical design using complex superconducting coils, making it highly suitable for 24/7 continuous operation.",
+      "Japan possesses operational insights from JT-60SA and supplies superconducting coils and precision wall parts for the tokamak race in the US and China."
+    ],
+    "projection": [
+      "Around 10 years from now (around 2035), the US and China will achieve initial operations of tokamak reactors and large-scale reactors.",
+      "Around 15 years from now (around 2040), Japan will launch its first commercial helical reactor, deploying it incrementally for refining and national infrastructure."
+    ],
+    "hypothesis": [
+      "Japan avoids mimicking the US consumable tokamak due to strict safety standards and public sentiment, instead executing a dual-track strategy of earning foreign currency via parts supply before commercializing the helical design five years later.",
+      "The true objective is not merely energy self-sufficiency, but capturing the position of standard-setting platformer and licensing authority globally through the helical reactor."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "米中のトカマク型（消耗・交換前提）と日本のヘリカル型（定常運転・規格の胴元狙い）の役割分担と二正面作戦の構造的必然性が再確認された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The structural necessity of the division of roles and dual-track strategy between US/China tokamak reactors (disposable premise) and Japan's helical reactors (continuous operation/targeting standard platform) has been reconfirmed."
+  }
 }

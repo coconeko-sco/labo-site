@@ -9,5 +9,42 @@
   "slug": "pillar-cross-ai-employment-geopolitics-north-korea",
   "date": "2026-12-09",
   "source_urls": [],
-  "mp3_file": "/audio/2026-12-09-pillar-cross-ai-employment-geopolitics-north-korea.mp3"
+  "mp3_file": "/audio/2026-12-09-pillar-cross-ai-employment-geopolitics-north-korea.mp3",
+  "layers_ja": {
+    "fact": [
+      "AIによる定型業務の自動化と、それに伴うホワイトカラーの配置転換・雇用流動化が進行している。",
+      "北朝鮮がロシアへの軍事支援を通じて外貨と技術を獲得し、東アジアの安全保障上の緊張を高めている。"
+    ],
+    "projection": [
+      "エネルギー・食料の国内無人プラント生産により、特定の生活必需品が極端な低価格化（デフレ）に向かう。",
+      "日本は熊本・北海道を軸としたインフラ自立圏を構築し、対外依存度を下げた「経済要塞化」を加速させる。"
+    ],
+    "hypothesis": [
+      "デスクワーク層の「隠れ失業」は、統計上の失業率に現れないまま、国内の社会不安とポピュリズムの火種として蓄積される。",
+      "北朝鮮の漁夫の利的な立ち回りが、日本の防衛予算とインフラ自立のタイムラインを強制的に前倒しさせる「外部圧力」として機能している。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The automation of routine tasks by AI is driving the displacement and labor mobility of white-collar workers.",
+      "North Korea is acquiring foreign currency and technology through military support for Russia, heightening security tensions in East Asia."
+    ],
+    "projection": [
+      "Domestic unmanned production of energy and food will lead to extreme deflation for specific daily necessities.",
+      "Japan will accelerate its 'economic fortress' strategy by building self-reliant infrastructure hubs centered in Kumamoto and Hokkaido."
+    ],
+    "hypothesis": [
+      "The 'hidden unemployment' among white-collar workers will accumulate as a source of social instability and populism, invisible to official unemployment statistics.",
+      "North Korea's opportunistic maneuvering acts as an external pressure, forcing an acceleration of Japan's defense budget and infrastructure autonomy timelines."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "新論点追加",
+    "summary": "北朝鮮の漁夫の利的な立ち回りが、日本のインフラ自立と防衛のタイムリミットを縮める「外部圧力」として機能する構造を明確化した。"
+  },
+  "os_delta_en": {
+    "status": "New Signal",
+    "summary": "Clarified the structure where North Korea's opportunistic maneuvering functions as an external pressure that accelerates the deadline for Japan's infrastructure autonomy and defense."
+  },
+  "last_pillar_checked": "2026-12-13"
 }

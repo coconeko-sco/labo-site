@@ -11,5 +11,41 @@
   "source_urls": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRUdkx2YWVUcG0tcFRiblhuOWJIdkJyVFE1UHdidHBuNGFlY2duSVAycFhub2RJejdRbDZDbGV6RHpvNGVNcEdtX1g4dmJuUnRYa3BSemlLY1VxZnZEcWY3bTBTR1ZGZ0djY3ZFN05ONFQ1R3F2d2VrYk40eWM?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KYlBjVXVSbFNaVUJ1T0pSME1LYXllb1RUQjVBcHJZSHl2ZnVMeUhfYnJrdUNmRDJNeVFFN1BhQXJFZzV3aUhpUEhNNFJid19IM0tBZ0E3TjRxQlpvRElwUEMtVEFoQXE0aXQ4NUYya3oxbmtSVW5nWTZ2WGxQaUk?oc=5"
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "関電や三菱重工など国内企業57社が参画する総事業費1兆円規模の「FAST Alliance」が発足した。",
+      "大平洋金属とMiRESSOが青森県を拠点とするベリリウムの製造販売に向けた共同事業の検討を発表した。"
+    ],
+    "projection": [
+      "日米中のトカマク型・消耗前提炉の初期稼働（2035年前後）に向け、日本企業は部品や素材供給を通じたサプライチェーンの急所を握る動きを加速させる。",
+      "日本は部品供給で外貨を稼ぎつつ、約5年遅れの2040年前後に定常運転のヘリカル型商用初号機を投入する二正面作戦を進める。"
+    ],
+    "hypothesis": [
+      "1兆円規模の「FAST Alliance」は、日本が単なる下請けサプライヤーに甘んじず、エネルギー規格の胴元を奪うためのイス取りゲームである。",
+      "青森のベリリウム連合や九州の精錬ハブ構想は、日本列島全体を脱中国の独立経済圏（デカップリング要塞）へ書き換える構造的必然である。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The 'FAST Alliance', a project involving 57 domestic companies including Kansai Electric Power and Mitsubishi Heavy Industries with a total budget of 1 trillion yen, was launched.",
+      "Pacific Metals and MiRESSO announced a joint business study for the manufacturing and sales of beryllium based in Aomori Prefecture."
+    ],
+    "projection": [
+      "Toward the initial operation of tokamak-type, consumable-premised reactors around 2035 by the US and China, Japanese companies will accelerate moves to control supply chain bottlenecks through parts and material supplies.",
+      "Japan will pursue a two-front strategy: earning foreign currency through component supply while introducing the helical-type commercial first unit around 2040, approximately five years behind."
+    ],
+    "hypothesis": [
+      "The 1-trillion-yen 'FAST Alliance' is a high-stakes chair-grabbing game for Japan to avoid becoming a mere subcontractor and instead seize control of energy standards as the central banker.",
+      "The beryllium venture in Aomori and the refining hub concept in Kyushu are structural inevitabilities rewriting the entire Japanese archipelago into a decouple-fortress independent of China."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "1兆円規模のFAST Alliance発足と青森のベリリウム事業化により、日本が「トカマク型の部品供給（下請けの王様）」と「ヘリカル型の定常運転」の二正面作戦を本格化させていることが確認された。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The launch of the 1-trillion-yen FAST Alliance and Aomori's beryllium venture confirm that Japan is executing a two-front strategy of tokamak component supply and helical steady-state operation."
+  }
 }

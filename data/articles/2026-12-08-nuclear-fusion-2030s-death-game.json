@@ -16,5 +16,43 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BNkJoR3dGYjBub2dsMVVjWkVLU0swWUtFTzctczVha1NEUU1vS1pqLVl0R0dJZy1LX0tGckwyYUFKcXBPMjk0MFdla0VHSDQxQXd0UERXVzJydzlOTXp6S3JyRFBHdF82NWt5aXByVmZnOG5fekE?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5"
   ],
-  "mp3_file": "/audio/2026-12-08-nuclear-fusion-2030s-death-game.mp3"
+  "mp3_file": "/audio/2026-12-08-nuclear-fusion-2030s-death-game.mp3",
+  "layers_ja": {
+    "fact": [
+      "京都フュージョニアリングの小西CEOが日経新聞のインタビューで2030年代が核融合の覇権決戦の場であると断言した。",
+      "中国の実験炉「HH70」が11,339秒の長時間プラズマ維持を達成し、関連株がストップ高となった。",
+      "関西電力や三菱重工業など57社が参加する「核融合商用化へ日本連合」が発足した。"
+    ],
+    "projection": [
+      "米中がトカマク型でスピード勝負を仕掛ける中、日本は「日本連合」のサプライチェーンを通じて超伝導コイルや炉壁パーツを供給し外貨を稼ぐ構造が強まる。",
+      "2035年前後の米中初稼働を経て、約15年後の2040年前後に日本のヘリカル型商用初号機が稼働する二正面作戦が進行する。"
+    ],
+    "hypothesis": [
+      "中国が力技の巨大炉を回し続けるのは、万が一世界覇権を逃しても核融合によるエネルギー自給で「巨大な鎖国要塞」を築き生き残るためのデスゲームである。",
+      "AIの急激な進歩によりトカマク型の弱点が克服された場合、日本が賭けるヘリカル型の優位性が揺らぐリスクがあり、スピード感の欠如が最大のアキレス腱となる。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "Kyoto Fusioneering CEO Konishi stated in a Nikkei interview that the 2030s will be the decisive battleground for nuclear fusion supremacy.",
+      "China's experimental reactor 'HH70' achieved a long-duration plasma maintenance of 11,339 seconds, causing related stocks to hit daily highs.",
+      "The 'Japan Fusion Commercialization Consortium' consisting of 57 companies including Kansai Electric Power and Mitsubishi Heavy Industries was launched."
+    ],
+    "projection": [
+      "While the US and China race for speed using tokamak reactors, Japan is positioned to earn foreign currency by supplying superconducting coils and wall parts through its domestic supply chain.",
+      "Following the initial US-China operations around 2035, Japan's helical-type commercial prototype is projected to start operating around 2040 in a dual-front strategy."
+    ],
+    "hypothesis": [
+      "China's persistent drive for massive reactors is a survival 'death game' aimed at building a self-sufficient 'isolated fortress' independent of maritime supply lines even if global hegemony is lost.",
+      "Rapid AI advancements threaten to overcome traditional tokamak weaknesses, posing a risk to Japan's bet on helical reactors where slow decision-making remains the ultimate Achilles' heel."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "新論点追加",
+    "summary": "AIの進化によるトカマク型弱点克服の可能性が浮上し、ヘリカル型の優位性に対する新たなリスク要因が追加された。"
+  },
+  "os_delta_en": {
+    "status": "New Signal",
+    "summary": "The potential elimination of tokamak weaknesses via rapid AI progress emerged, adding a new risk factor regarding the superiority of helical reactors."
+  }
 }
