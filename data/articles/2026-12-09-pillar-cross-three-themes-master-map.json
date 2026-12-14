@@ -48,17 +48,25 @@
     "status": "Hypothesis Reinforced",
     "summary": "Reaffirmed that fusion, resources, and batteries operate as an interconnected system for anti-China decoupling rather than isolated technologies."
   },
-  "last_pillar_checked": "2026-12-13",
+  "last_pillar_checked": "2026-12-14",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
       "note": "2026年12月時点の最新状況：中国において全固体電池の安全に関する国家標準の策定が本格化し、2027年の量産化に向けた大型受注の動きが加速するなど、次世代電池の国際的な規格競争と実用化のタイムリミットが急速に現実味を帯びている。"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "2026年12月中旬の最新状況：米Solid Powerによる韓国への大規模な全固体電解質工場の建設（約6億ドル規模の投資）が発表され、次世代電池のサプライチェーン再編と国際的な覇権争いがアジアを舞台に一段と激化している。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-13",
       "note": "Update as of December 2026: China has initiated the formulation of national safety standards for solid-state batteries, accelerating large-scale orders toward commercial mass production by 2027, which brings the international standard-setting race and practical timeline for next-generation batteries into sharp focus."
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Update as of mid-December 2026: Solid Power's announcement of a massive investment (approx. $600 million) to build a solid-state electrolyte plant in South Korea highlights the accelerating restructuring of next-generation battery supply chains and intensifying geopolitical competition in Asia."
     }
   ]
 }

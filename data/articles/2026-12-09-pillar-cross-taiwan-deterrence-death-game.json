@@ -46,5 +46,17 @@
     "status": "Hypothesis Reinforced",
     "summary": "The structure where defeat in the tech race leads to systemic collapse is now clear, reinforcing the logic of it acting as a deterrent against military invasion."
   },
-  "last_pillar_checked": "2026-12-13"
+  "last_pillar_checked": "2026-12-14",
+  "revision_logs_ja": [
+    {
+      "date": "2026-12-14",
+      "note": "2026年12月、米Solid Powerによる韓国への大規模な全固体電池工場投資や、韓国政府によるAI半導体企業DEEPXへの直接投資など、韓国をハブとした「シリコンの盾」および電池サプライチェーンの再編が加速している。"
+    }
+  ],
+  "revision_logs_en": [
+    {
+      "date": "2026-12-14",
+      "note": "As of December 2026, the restructuring of the 'Silicon Shield' and battery supply chain centered around South Korea is accelerating, highlighted by US-based Solid Power's large-scale investment in a solid-state electrolyte plant in South Korea and the South Korean government's direct investment in AI semiconductor firm DEEPX."
+    }
+  ]
 }

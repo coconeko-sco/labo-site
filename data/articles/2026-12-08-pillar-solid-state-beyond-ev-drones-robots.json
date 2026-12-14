@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-beyond-ev-drones-robots",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-13",
+  "last_pillar_checked": "2026-12-14",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -18,6 +18,10 @@
     {
       "date": "2026-12-13",
       "note": "2026年12月には、中国政府主導で全固体電池の安全に関する国家標準の策定が始動し、関連企業が大型受注を獲得するなど、2027年の量産化に向けた国際的な規格競争と実用化の動きがさらに加速している。"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "2026年12月には、米Solid Powerが韓国に約970億円規模の全固体電解質工場を建設する大型投資を発表するなど、アジアのサプライチェーン再編と国際間の提携・覇権争いが一層活発化している。"
     }
   ],
   "revision_logs_en": [
@@ -28,6 +32,10 @@
     {
       "date": "2026-12-13",
       "note": "As of December 2026, China initiated the establishment of national safety standards for all-solid-state batteries, with major companies securing massive orders, further accelerating international standards competition and practical application toward mass production in 2027."
+    },
+    {
+      "date": "2026-12-14",
+      "note": "In December 2026, U.S.-based Solid Power announced a large-scale investment of approximately 60 billion yen to build a solid-state electrolyte plant in South Korea, further accelerating supply chain restructuring and international competition in Asia."
     }
   ],
   "layers_ja": {

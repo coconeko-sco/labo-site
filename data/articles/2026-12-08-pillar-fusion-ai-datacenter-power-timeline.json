@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-13",
+  "last_pillar_checked": "2026-12-14",
   "layers_ja": {
     "fact": [
       "AIデータセンターの電力需要が急増し、既存のエネルギー網では供給限界に達している。",
@@ -52,12 +52,20 @@
     {
       "date": "2026-12-13",
       "note": "2026年12月の最新動向として、核融合発電の建設が大規模な雇用創出効果をもたらすとの試算が発表されるなど、インフラとしての社会実装に向けた経済波及効果の議論が具体化している。一方で、AIデータセンターの過熱と資金調達の頭打ちからGPUレンタル料が新たな指標として浮上しており、AIとエネルギーを巡る開発競争は新たな局面を迎えている。"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "2026年12月中旬の動向として、核融合実用化までの「つなぎ」としてAIデータセンターの電力損失を50%削減する省電力技術への大型資金調達が行われるなど、電力供給の効率化と需要抑制を巡る技術革新が加速している。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-13",
       "note": "As of December 2026, discussions on the socioeconomic impact of fusion power are solidifying, with estimates highlighting massive job creation from infrastructure construction. Meanwhile, surging AI data center demands and financing bottlenecks have made GPU rental rates a new market barometer, marking a new phase in the development race for AI and energy."
+    },
+    {
+      "date": "2026-12-14",
+      "note": "As of mid-December 2026, technological innovation surrounding power efficiency and demand suppression is accelerating, highlighted by major funding secured for power-saving technologies designed to reduce AI data center power loss by 50% as a bridge until nuclear fusion becomes practical."
     }
   ]
 }

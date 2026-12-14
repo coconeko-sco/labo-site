@@ -47,17 +47,25 @@
     "status": "Hypothesis Reinforced",
     "summary": "The manufacturing hurdles tied to solid-state materials and China's aggressive, capital-driven scaling further reinforce existing frameworks on decoupling and supply chain defense."
   },
-  "last_pillar_checked": "2026-12-13",
+  "last_pillar_checked": "2026-12-14",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
       "note": "2026年12月：中国において固体電池の安全に関する国家標準の策定が本格化し、主要企業が大型受注を獲得するなど、2027年の量産化に向けた動きが急加速している。"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "2026年12月：米Solid Powerが韓国に大規模な全固体電解質工場の建設を発表するなど、サプライチェーンの構築およびアジアにおける生産拠点の再編に向けた動きが急ピッチで進んでいる。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-13",
       "note": "December 2026: China has initiated the establishment of national safety standards for solid-state batteries, with major companies securing massive orders and accelerating momentum toward commercial mass production by 2027."
+    },
+    {
+      "date": "2026-12-14",
+      "note": "December 2026: Moves to establish supply chains and reorganize production hubs in Asia are accelerating rapidly, highlighted by US-based Solid Power's announcement to build a large-scale solid electrolyte plant in South Korea."
     }
   ]
 }
