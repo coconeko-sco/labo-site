@@ -16,8 +16,9 @@
   nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
   nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
   nav a:hover { color:var(--accent); }
-  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
-  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
   .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
   main { padding:28px 0 60px; }
 
@@ -119,8 +120,8 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/">つながろ LABO</a></div>
     <nav>
-      <a class="brand" href="/">つながろ LABO</a>
       <a href="/">最新考察</a>
       <a href="/map/">全体相関図</a>
       <a href="/vault/">網羅年表 (Fact Vault)</a>
@@ -134,7 +135,6 @@
   <div class="meta"><span class="date-badge">2026-12-11</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h1>「FAST Alliance」発足の裏側：トカマク型で突っ走る中米と、日本の「二正面作戦」の勝算</h1>
   <audio controls src="/audio/2026-12-11-nuclear-fusion-fast-alliance-2026.mp3"></audio>
-  <div class="os-delta"><span class="os-delta-badge">前提修正・ズレ検知</span><span>ゼネコンや重工業といったリアルな建設インフラが予想以上に早い段階でビジネスとして巻き込まれており、プラント建設のフェーズ前倒しが確認された。</span></div>
   <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">一次事実（Fact）</div><ul><li>2026年12月、関西電力や三菱重工など国内主要企業57社が参加する「FAST Alliance」が発足した。</li><li>建設大手の戸田建設がトカマク型商用プラントを目指す「Starlight Engine」への出資を発表した。</li><li>中国のトカマク型核融合実験炉がプラズマの維持時間や出力で新たな世界記録を樹立した。</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">構造予測（Projection）</div><ul><li>米中はAIデータセンター直結を優先し、消耗・交換前提のトカマク型突貫炉の開発とデータ収集をさらに加速させる。</li><li>日本は米中への部品供給で外貨を稼ぎつつ、約5年遅れの2040年前後にヘリカル型の商用初号機投入を目指す二正面作戦を進める。</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">独自仮説（Hypothesis）</div><ul><li>日本の厳しい安全基準に合わない消耗型トカマク炉を自前で作ることを最初から放棄し、部品サプライヤーに徹する冷徹な計算が働いている。</li><li>ゼネコンの早期参入や大連合の結成は、米中のスピード感に対する強い焦りと、国家インフラの囲い込みを急ぐ裏の意図を物語っている。</li></ul></div></div>
   <h3>事実の整理：動き出した日本の産業スクラム</h3>
 <p>2026年12月、関西電力や三菱重工など国内主要企業57社が参加する「FAST Alliance」が発足した。目的は核融合発電の商用化とサプライチェーンの国内構築であり、2040年頃の商用初号機稼働を見据えた本格的な国内スクラムの形が整った。同じタイミングで、建設大手の戸田建設がトカマク型商用プラントを目指す「Starlight Engine」への出資を発表するなど、炉の設計にとどまらず、巨大コンクリートや特殊シールドを扱うゼネコン業界までがこの巨大なエネルギー競争に巻き込まれている。</p>
@@ -146,8 +146,8 @@
 <p>では、日本は周回遅れの「茹でガエル状態」なのかといえば、そうではない。ここに日本の冷徹な計算がある。</p>
 <p>日本は、米中が採用する消耗・交換前提のトカマク型突貫炉を最初から自前でやろうとはしていない。放射化した炉内パーツを頻繁に交換する方式は、日本の厳しい安全基準や保守性、住民感情に合わないからだ。その代わりに、日本は米中のトカマク競争に対して超伝導コイルや炉壁パーツを売りまくり、莫大な外貨を稼ぐ「最強の部品サプライヤー」に徹する。</p>
 <p>そして水面下では、24時間365日の連続定常運転に圧倒的に向くヘリカル型（Helix KANATA等）の開発を進め、約5年遅れの2040年前後に商用初号機を投入する。米中がトカマクの消耗戦で疲弊したタイミングで、真の定常運転可能なヘリカル型の規格で世界をひっくり返す「二正面作戦」こそが、日本の描く青写真である。</p>
-<h3>OSの予測とのズレ・予想外の死角：ゼネコンの参戦スピード</h3>
-<p>ここでMASTER OSの前提に対する「ズレ」と「新たな死角」を指摘しておきたい。OSでは核融合のプラント建設やインフラ化は比較的後半のフェーズとして捉えられていたが、今回の戸田建設の参出や57社もの大連合「FAST Alliance」の発足は、予想以上に早い段階で「ゼネコンや重工業といったリアルな建設・製造インフラ」がビジネスとして巻き込まれていることを示している。</p>
+<h3>従来の見通しとのズレ・予想外の死角：ゼネコンの参戦スピード</h3>
+<p>ここでこれまでの前提の前提に対する「ズレ」と「新たな死角」を指摘しておきたい。OSでは核融合のプラント建設やインフラ化は比較的後半のフェーズとして捉えられていたが、今回の戸田建設の参出や57社もの大連合「FAST Alliance」の発足は、予想以上に早い段階で「ゼネコンや重工業といったリアルな建設・製造インフラ」がビジネスとして巻き込まれていることを示している。</p>
 <p>死角となり得るリスクは、米中のトカマク型がAIの超高度制御（PACMAN等の進化系）によって「消耗型という弱点」を力技で克服してしまい、定常運転のハードルを一足飛びにクリアしてしまうシナリオだ。もしそうなれば、日本が狙う「ヘリカル型による規格の胴元」の座が奪われ、単なる「下請けの王様（部品供給国）」にとどまるリスクが現実味を帯びる。</p>
 <h3>こうなったら / ならなかったら</h3>
 <p>もし日本のヘリカル型が予定通り2040年前後に稼働し、世界のエネルギー規格を握り切れば、石油のシーレーンやパイプラインに依存しない完全な自立経済圏が完成する。大気中のCO2と核融合の無限電力を用いた「人工ガソリンや合成化学品」の量産へスムーズに移行し、外貨流出の最大の要因だったエネルギー赤字を完全に止血できる。</p>

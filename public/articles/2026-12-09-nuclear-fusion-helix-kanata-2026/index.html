@@ -16,8 +16,9 @@
   nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
   nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
   nav a:hover { color:var(--accent); }
-  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
-  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
   .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
   main { padding:28px 0 60px; }
 
@@ -119,8 +120,8 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/">つながろ LABO</a></div>
     <nav>
-      <a class="brand" href="/">つながろ LABO</a>
       <a href="/">最新考察</a>
       <a href="/map/">全体相関図</a>
       <a href="/vault/">網羅年表 (Fact Vault)</a>
@@ -134,7 +135,6 @@
   <div class="meta"><span class="date-badge">2026-12-09</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h1>核融合の「二正面作戦」と2027年審判の日：日本の独自路線が世界を動かす</h1>
   <audio controls src="/audio/2026-12-09-nuclear-fusion-helix-kanata-2026.mp3"></audio>
-  <div class="os-delta"><span class="os-delta-badge">前提修正・ズレ検知</span><span>中国の力技によるプラズマ維持の実証スピードが想定以上に早く、日本はハードの物量ではなく通信・制御のソフトウェア（頭脳戦）で対抗するアプローチを鮮明にしている。</span></div>
   <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">一次事実（Fact）</div><ul><li>2026年11月、日本のヘリカル型核融合プログラムに巨額の政府系補助金が投入され開発バックアップが決定した。</li><li>量子科学技術研究開発機構（QST）とNTTが超高温プラズマの変動を抑える超高速リアルタイム通信技術を共創した。</li><li>中国企業がプラズマ安定化で3時間の維持記録を達成した。</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">構造予測（Projection）</div><ul><li>米国勢が消耗・使い捨て型のトカマク炉でAI電力需要に対応する一方、日本は超伝導コイルや制御技術の供給で外貨を稼ぎつつ約5年遅れで商用初号機を目指す二正面作戦をとる。</li><li>核融合の実用化が進むことで、熊本の半導体ラインや大牟田の精錬サプライチェーンなど九州の工業地帯のインフラが再定義される。</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">独自仮説（Hypothesis）</div><ul><li>日本は物量で勝る米中のトカマク競争に対し、通信と制御のソフトウェア（頭脳戦）でプラズマ制御を握ることで主導権を確保しようとしている。</li><li>2027年のパイロット炉の通電テストの結果が、日本がエネルギー規格の胴元になるか、単なる下請けに留まるかの分かれ目となる。</li></ul></div></div>
   <p>&gt; <strong>【前提注記：独自仮説】</strong> 本稿で言及する「九州（宗像周辺〜大牟田〜熊本）の精錬ハブ・回廊構想」は、地理的・産業的合理性から当ラボが導き出した<strong>独自の構造仮説</strong>であり、政府や自治体によって公式に確定した計画ではありません。</p>
 <h3>事実の整理：世界が動いた2026年後半の核融合シフト</h3>
@@ -144,8 +144,8 @@
 <p>これに対し、日本とドイツが握る「ヘリカル型」は、ネジれた複雑な超伝導コイルでプラズマを閉じ込め、24時間365日の「真の連続定常運転」を狙う本命路線だ。日本が米国式の突貫炉ではなくヘリカル型（Helix KANATA系）にこだわるのは、放射化した炉内パーツを頻繁に交換する消耗型が日本の安全基準や保守性に合わないからに他ならない。日本はまず、米中のトカモク競争に対して超伝導コイルや炉壁パーツ、さらにNTTの通信制御技術などの「ツルハシ」を売りまくって外貨を稼ぎ、約5年遅れて商用初号機を稼働させるという「二正面作戦」を描いている。</p>
 <h3>足元の現実と九州のインフラへの着地</h3>
 <p>世界規模の技術覇権争いの裏で、この巨大インフラの波は日本の足元、特に九州の土地と産業を静かに書き換えている。熊本の半導体ライン（TSMC）を支える電力需要や、大牟田を中心とした先端材料・精錬のサプライチェーン、そして福岡北部・宗像周辺に広がる物流量の受け皿など、エネルギー・資源・電池を巡る国内の要塞化が同時並行で進行している。核融合の実用化は、もはや遠い未来の科学の話ではなく、日本の足元の工業地帯を再定義する死活問題なのだ。</p>
-<h3>OSの予測とのズレ・死角：予測を上回る中国の「力技」と通信・制御の武器</h3>
-<p>マスターOSの予測では、約10年後の2035年前後に米中がトカマク型を初稼働させ、日本が約15年後にヘリカル型を稼働させるタイムラインを描いていた。しかし、今回の中国企業による「3時間の維持記録達成」は、力技と物量による実証スピードが想定以上に早いことを示している。この死角を突くため、日本は単なる物理的な炉の大きさではなく、QSTとNTTが示すような「通信と制御のソフトウェア（頭脳戦）」でプラズマの不安定性をねじ伏せるアプローチを強めている。物量で勝てない日本が、精密制御と高精度部品の供給網でどこまで主導権を握り続けられるかが勝負の分かれ目となる。</p>
+<h3>従来の見通しとのズレ・死角：予測を上回る中国の「力技」と通信・制御の武器</h3>
+<p>マスター従来の見通しでは、約10年後の2035年前後に米中がトカマク型を初稼働させ、日本が約15年後にヘリカル型を稼働させるタイムラインを描いていた。しかし、今回の中国企業による「3時間の維持記録達成」は、力技と物量による実証スピードが想定以上に早いことを示している。この死角を突くため、日本は単なる物理的な炉の大きさではなく、QSTとNTTが示すような「通信と制御のソフトウェア（頭脳戦）」でプラズマの不安定性をねじ伏せるアプローチを強めている。物量で勝てない日本が、精密制御と高精度部品の供給網でどこまで主導権を握り続けられるかが勝負の分かれ目となる。</p>
 <h3>こうなったら / ならなかったら：2027年テストの結末が分ける未来</h3>
 <p>もし、2027年に予定されている日本のスタートアップによるパイロット炉の通電テストが成功し、通信・制御技術との合わせ技が実証されれば、日本は単なる下請けサプライヤーから「世界のエネルギー規格の胴元（プラットフォーマー）」へと一気に駆け上がる。逆に、このテストがごたついたり、米中の消耗型トカマクがAIの電力需要を圧倒的なスピードで飲み込んでしまった場合、日本は優れた部品を作るだけの「下請けの王様」に留まり、エネルギーの輸入依存構造から抜け出せない茹でガエル状態に陥るリスクを抱えている。2027年の審判の日まで、残された時間はわずかだ。</p>
 <p>---</p>

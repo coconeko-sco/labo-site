@@ -16,8 +16,9 @@
   nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
   nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
   nav a:hover { color:var(--accent); }
-  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
-  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
   .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
   main { padding:28px 0 60px; }
 
@@ -119,8 +120,8 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/">つながろ LABO</a></div>
     <nav>
-      <a class="brand" href="/">つながろ LABO</a>
       <a href="/">最新考察</a>
       <a href="/map/">全体相関図</a>
       <a href="/vault/">網羅年表 (Fact Vault)</a>
@@ -134,7 +135,6 @@
   <div class="meta"><span class="date-badge">2026-12-10</span> <span class="tag">全固体電池</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
   <h1>特許の要塞と「加圧ゼロ」の衝撃：全固体電池を巡る日中知財覇権と現場の逆転劇</h1>
   <audio controls src="/audio/2026-12-10-solid-state-battery-patent-and-structure.mp3"></audio>
-  <div class="os-delta"><span class="os-delta-badge">タイムライン前倒し</span><span>加圧ゼロ等の新構造の台頭により、従来のエンジニアリング的苦闘の予測から実装・量産のタイムラインが前倒しされている。</span></div>
   <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">一次事実（Fact）</div><ul><li>次世代電池の世界特許スコアランキングでトヨタ自動車が首位、パナソニックHDが2位となり、上位20社の過半数を日本企業が占めた。</li><li>米国の新興企業Adden Energyが「外部加圧ゼロ」で動作する全固体電池の新構造を発表した。</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">構造予測（Projection）</div><ul><li>外部加圧ゼロ技術の台頭により、硫化物系全固体電池の実装フェーズや実用化のスピードが一段と加速する。</li><li>中国は国内市場の疲弊と人口減少のタイムリミットを背景に、ポリマー系全固体電池の国家標準草案を通じてチャイナ・スタンダードの確立を急ぐ。</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">独自仮説（Hypothesis）</div><ul><li>日本が築いた「知財の要塞」に安住するだけでは、中国の国家規格による囲い込みやダンピング攻勢によってボリュームゾーンを奪われるリスクがある。</li><li>全固体電池の進化はスマホやエッジAIの物理的制約を破壊し、九州の半導体・精錬ハブと接続する「完全デカップリング要塞化」を実務的に加速させる。</li></ul></div></div>
   <p>&gt; <strong>【前提注記：独自仮説】</strong> 本稿で言及する「九州（宗像周辺〜大牟田〜熊本）の精錬ハブ・回廊構想」は、地理的・産業的合理性から当ラボが導き出した<strong>独自の構造仮説</strong>であり、政府や自治体によって公式に確定した計画ではありません。</p>
 <h3>事実の整理：特許で圧倒する日本勢と、構造の枷を外す技術革新</h3>
@@ -149,8 +149,8 @@
 <p>この全固体電池の進化は、単なるEVの航続距離延長に留まらない。本質は「機械とAIの進化を頭打ちにしてきた4つの物理的制約の破壊」にある。特にスマートフォンやエッジAIの領域では、発熱や劣化を防ぐためにCPUの処理能力をあえて落とす（サーマルスロットリング）仕様が取られてきた。</p>
 <p>発熱耐性が高い全固体電池が本格普及すれば、スマホやエッジAIは「本来の性能」を常にフルパワーで発揮できるようになる。さらに、このサプライチェーン防衛は、九州（熊本の半導体ラインや大牟田の精錬ハブ）で進行中の「完全デカップリング要塞化」の動きと直結している。日本が握る素材・特許の要塞と、米国の安全保障マネーが接続されることで、中国の標準化攻勢を弾き返す「別枠の経済圏」が実務的に構築されつつある。</p>
 <p>---</p>
-<h3>OSの予測とのズレ・予想外・死角：加圧ゼロ技術の早期台頭と特許の油断</h3>
-<p>ここでMASTER OSの前提に対する「ズレ」を指摘しておかねばならない。従来の予測では、硫化物系の加圧機構や量産化の壁をクリアするにはまだ数年のエンジニアリング的苦闘が必要と見積もられていたが、Adden Energyのような外部加圧ゼロ技術の台頭は、そのタイムラインを確実に前倒しさせている。</p>
+<h3>従来の見通しとのズレ・予想外・死角：加圧ゼロ技術の早期台頭と特許の油断</h3>
+<p>ここでこれまでの前提の前提に対する「ズレ」を指摘しておかねばならない。従来の予測では、硫化物系の加圧機構や量産化の壁をクリアするにはまだ数年のエンジニアリング的苦闘が必要と見積もられていたが、Adden Energyのような外部加圧ゼロ技術の台頭は、そのタイムラインを確実に前倒しさせている。</p>
 <p>また、日本企業の「特許スコア首位」という事実だけに安住していると、中国が仕掛ける「規格の暴力（国家標準の強制）」や、特許の隙間を縫う第3の方式（酸化物系やポリマー系の変種）による裏からのし上がりに足元をすくわれる死角がある。特許の数だけでは市場の勝者は決まらない。</p>
 <p>---</p>
 <h3>こうなったら / ならなかったら</h3>

@@ -16,8 +16,9 @@
   nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
   nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
   nav a:hover { color:var(--accent); }
-  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
-  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
   .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
   main { padding:28px 0 60px; }
 
@@ -119,8 +120,8 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/">つながろ LABO</a></div>
     <nav>
-      <a class="brand" href="/">つながろ LABO</a>
       <a href="/">最新考察</a>
       <a href="/map/">全体相関図</a>
       <a href="/vault/">網羅年表 (Fact Vault)</a>
@@ -134,7 +135,6 @@
   <div class="meta"><span class="date-badge">2026-12-08</span> <span class="tag">全固体電池</span></div>
   <h1>硫化物系 vs 酸化物系：全固体電池の素材戦争と「量産化の壁」の正体</h1>
   
-  <div class="os-delta"><span class="os-delta-badge">仮説強化</span><span>全固体電池の素材起因の製造ハードルと中国の資金力による量産攻勢の構図が、既存のデカップリング・サプライチェーン防衛論を一段と補強した。</span></div>
   <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">一次事実（Fact）</div><ul><li>全固体電池の主命題として、従来の液体電解質を固体の無機物やポリマーに置き換える「硫化物系」と「酸化物系」の2大派閥が存在する。</li><li>硫化物系はリチウムイオン伝導性と柔軟性に優れるが、水分と反応すると劇毒の硫化水素を発生させるため徹底した除湿環境が必要となる。</li><li>酸化物系は安全性が高いが、固体同士の密着が難しく界面抵抗による効率低下のジレンマを抱えている。</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">構造予測（Projection）</div><ul><li>日本が全固体電池の素材戦争で量産化に成功すれば、EVの充電時間短縮や各種デバイスのサーマルスロットリング（熱による性能制限）からの解放がもたらされる。</li><li>中国は潤沢な資金力を背景にスピード重視の改良型電池で市場を制圧しつつ、全固体電池の特許網と実証実験に猛烈なリソースを投下してチャイナ・スタンダードの確立を狙っている。</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">独自仮説（Hypothesis）</div><ul><li>素材の扱いにくさや厳格なドライルームの必要性自体が、参入障壁として機能する「巨大な鎖国要塞」を形成している。</li><li>日本が基礎研究で優位に立っていても量産化で遅れれば、中国が握る市場の下請けサプライヤーに甘んじる「茹でガエル状態」に陥るリスクがある。</li></ul></div></div>
   <h3>全固体電池を阻む「素材のジレンマ」という物理的特異点</h3>
 <p>スマホのバッテリー劣化や、電気自動車（EV）の充電待ち時間に辟易した時代は終わりに向かっている。その切り札とされるのが「全固体電池」だ。従来の液体電解質を固体の無機物やポリマーに置き換えることで、安全性とエネルギー密度を劇的に向上させる。しかし、実験室での成功から巨大工場（ギガファクトリー）での量産へと移行するプロセスには、幾多のエンジニアリングの壁が立ちはだかっている。それが「硫化物系」と「酸化物系」という2大派閥の素材戦争である。</p>

@@ -16,8 +16,9 @@
   nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
   nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
   nav a:hover { color:var(--accent); }
-  .brand { font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }
-  .lang-switch { background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
   .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
   main { padding:28px 0 60px; }
 
@@ -119,8 +120,8 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/">つながろ LABO</a></div>
     <nav>
-      <a class="brand" href="/">つながろ LABO</a>
       <a href="/">最新考察</a>
       <a href="/map/">全体相関図</a>
       <a href="/vault/">網羅年表 (Fact Vault)</a>
