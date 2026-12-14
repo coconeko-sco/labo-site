@@ -122,8 +122,9 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
   nav {{ display:flex; gap:16px; align-items:center; flex-wrap:wrap; }}
   nav a {{ color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }}
   nav a:hover {{ color:var(--accent); }}
-  .brand {{ font-size:1.2rem; color:var(--accent) !important; margin-right:auto; }}
-  .lang-switch {{ background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }}
+  .header-brand {{ margin-bottom:6px; }}
+  .brand {{ font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }}
+  .lang-switch {{ margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }}
   .lang-switch:hover {{ background:var(--accent); color:#020617 !important; text-decoration:none !important; }}
   main {{ padding:28px 0 60px; }}
 
@@ -225,8 +226,8 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
 <body>
 <header>
   <div class="wrap">
+    <div class="header-brand"><a class="brand" href="{home_href}">{site_name}</a></div>
     <nav>
-      <a class="brand" href="{home_href}">{site_name}</a>
       <a href="{home_href}">{nav_home}</a>
       <a href="{map_href}">{nav_map}</a>
       <a href="{vault_href}">{nav_vault}</a>
@@ -536,7 +537,6 @@ def main():
   <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(art['theme'])}</span>{audio_badge_ja}</div>
   <h1>{html.escape(art['title_ja'])}</h1>
   {mp3_html}
-  {render_os_delta(art, 'ja')}
   {render_layers(art, 'ja')}
   {md_to_html(art['body_ja'])}
   {render_revision_logs(art, 'ja')}
@@ -554,7 +554,6 @@ def main():
 <div class="card {tcls}">
   <div class="meta"><span class="date-badge">{art['date']}</span> <span class="tag">{html.escape(theme_label(art['theme'], 'en'))}</span></div>
   <h1>{html.escape(art['title_en'])}</h1>
-  {render_os_delta(art, 'en')}
   {render_layers(art, 'en')}
   {md_to_html(art['body_en'])}
   {render_revision_logs(art, 'en')}
