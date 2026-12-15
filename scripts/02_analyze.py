@@ -305,7 +305,7 @@ def main():
 
     p_score = int(article.get("podcast_score") or 0)
     article["podcast_score"] = p_score
-    article["audio_script_ja"] = ""
+    article["audio_script_ja（※冒頭の挨拶（こんにちは・編集長です・運転中の方へ等）や締めの挨拶（以上です・安全運転で等）は一切書かず、本題から始めて本題で終えること（締めはシステム側で自動付与する）。）"] = ""
 
     # --- STEP 3: 第2段階API（7点以上のみ可変長ラジオ台本を専用生成） ---
     if p_score >= PODCAST_MIN_SCORE:

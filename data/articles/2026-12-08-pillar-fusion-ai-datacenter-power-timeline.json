@@ -1,53 +1,15 @@
 {
   "theme": "核融合",
-  "title_ja": "AIデータセンター電力爆発と核融合タイムライン：2030年代の電力覇権を握るのは誰か",
-  "title_en": "The AI Data Center Power Explosion and Fusion Timeline: Who Will Seize Energy Supremacy in the 2030s?",
-  "body_ja": "### 生成AIと電力需要の暴走：綺麗事では済まない現実\nAIの進化スピードは、今や電力網の限界という物理的壁に正面からぶつかっている。巨大データセンターが飲み込む電力量は小国並みに達し、従来の火力や再エネだけでは到底まかないきれない。この「電気の枯渇」こそが、核融合開発をかつてのクリーンエネルギーの夢物語から、国家の生死を分ける「降りられないデスゲーム」へと一変させた火種である。\n\n### 米中スピード勝負と消耗・交換前提のトカマク型\nAI競争で敗北すれば国家の統治正当性が崩壊する中国、そして同じくAI覇権を手放せない米国。両国が選んだのは、安全性を度外視してもスピードを最優先する「トカマク型」の突貫炉だ。米国のベンチャーや中国は、数ヶ月から1年で炉壁パーツを全交換する「消耗・使い捨て前提のAIデータセンター直結炉」を稼働させようとしている。約10年後（2035年前後）には、このアメリカのトカマク型が初稼働を迎え、中国も巨大炉で猛追する。日本はまだ、超伝導コイルや炉壁の部品供給と実証フェーズに留まる構図だ。\n\n### 日本の本命「ヘリカル型」と二正面作戦の現実\n一方、日本がドイツと共に握る「ヘリカル型」は、真の商業発電に不可欠な24時間365日の連続定常運転に圧倒的に向いている。しかし、放射化した炉内パーツを頻繁に交換する消耗型は日本の保守的な安全基準や住民感情に合わない。そのため日本は、米中のトカマク競争に部品を売りまくって外貨を稼ぎつつ、約5年遅れの約15年後（2040年前後）にヘリカル型の商用初号機を稼働させる二正面作戦を取る。一般家庭や民間への本格普及の入り口（スノーボール効果）は、さらにその先の2045〜2050年頃に持ち越される過渡期となる。\n\n### もしヘリカル型が遅れ、中国に覇権を握られたら\n仮に日本のヘリカル型が遅れ、中国が安価な核融合・AIパッケージを一帯一路の新興国へばら撒いて「チャイナ・スタンダード」を握った場合どうなるか。日本は優れたサプライヤーであっても買い手市場で下請け化され、経済的な首締めによる「茹でガエル状態」に追い込まれる。私たちは、電気という最強のインフラ規格の胴元をどちらが握るかという瀬戸際の牽制合戦の真っただ中にいる。\n\n---\n### 【フェーズ整理】核融合の「実証・商用化・普及」の区別（当ラボ基準）\n- **実証〜限定初稼働（2035年前後）**：米国・中国がAIデータセンター向け等の突貫炉を初稼働。日本は超伝導コイル等の部品供給と実証フェーズ。\n- **商用初号機（2040年前後）**：日本がヘリカル型等の商用初号機を稼働開始（精錬・国家インフラ向けから段階導入）。\n- **量産の入り口（2045〜2050年頃）**：スノーボール的な量産フェーズの入り口。一般家庭・民間への本格普及はまだ過渡期と位置づける。\n",
-  "body_en": "### The AI Power Crisis: A Brutal Physical Reality\nThe explosive evolution of generative AI has hit a hard physical wall: a severe shortage of electricity. Massive data centers consume power on the scale of small nations, a demand that traditional fossil fuels and renewables can no longer satisfy. This power crisis has transformed nuclear fusion from a clean-energy utopian dream into a do-or-die survival game for global superpowers.\n\n### The US-China Tokamak Race: Disposable Reactors for AI\nFor both the US and China, losing the AI race means political and economic collapse. To win, they have embraced the tokamak design, prioritizing raw speed over safety. American startups and Chinese state projects are rushing to build 'disposable' reactors designed to have their core components replaced every few months, feeding AI data centers directly. Around 2035, the US will bring its first AI-linked tokamak online, closely followed by China. Japan remains in the parts-supplier and demonstration phase during this window.\n\n### Japan's Helical Strategy: Playing a Two-Front Game\nMeanwhile, Japan—alongside Germany—holds the trump card in the 'helical' design, which is vastly superior for true 24/7 continuous commercial power generation. However, Japan's safety standards and public sentiment reject the high-wear, disposable tokamak approach. Japan's strategy is to supply critical superconducting coils to the US and China to rake in foreign currency, while preparing to launch its own helical commercial reactors around 2040—roughly five years behind the US. The true snowball effect of mass adoption will not reach everyday society until the 2045-2050 timeframe.\n\n### The Worst-Case Scenario: Falling Under the China Standard\nIf Japan's rollout stumbles and China manages to flood the Global South with cheap, bundled fusion-AI packages, the 'China Standard' will prevail. Even as a high-tech supplier, Japan would find itself reduced to a squeezed subcontractor, boiling slowly like a frog in a pot. We are standing in the middle of a high-stakes standoff to determine who becomes the ultimate platform master of the next-generation energy grid.",
+  "title_ja": "AIデータセンターの電力需要と核融合タイムライン：2030年代のエネルギー供給網をめぐる動向",
+  "title_en": "The AI Data Center Power Demand and Fusion Timeline: Dynamics of the 2030s Energy Supply Grid",
+  "body_ja": "### 生成AIと電力需要の拡大：現実味を帯びる物理的制約\n生成AIの普及スピードは、現在、電力網の容量という物理的な限界に直面しています。大規模データセンターが消費する電力は小国に匹敵し、従来の火力発電や再生可能エネルギーだけでは十分な供給を維持することが難しくなっています。この電力不足という課題から、核融合技術の研究は単なる環境配慮型のエネルギー構想を超え、各国が次世代の基盤を確保するための重要な開発テーマへと位置づけが変わってきています。\n\n### 米中における開発スピードの追求とトカマク型アプローチ\nAI開発競争での遅れを避けるため、米国や中国では、安全性の検証と並行しながらスピードを最優先する「トカマク型」の装置開発が進められています。米国の民間企業や中国のプロジェクトでは、数ヶ月から1年単位での炉壁パーツの交換を前提とした、AIデータセンター直結型の突貫的な運用が模索されています。構造予測としては、約10年後（2035年前後）にアメリカが初期型の炉を稼働させ、中国も巨大な装置による実証を進めると見られます。一方、日本はこの段階では超伝導コイルや炉壁などの部品供給と国内の実証フェーズに注力する構図となっています。\n\n### 日本が選択する「ヘリカル型」と二正面での展開\nこれに対し、日本がドイツとともに技術的な優位性を持つ「ヘリカル型」は、24時間365日の連続的な定常運転という商業発電に不可欠な特性を備えています。ただし、炉内パーツの頻繁な交換を前提とする消耗型の運用は、日本の安全基準や社会的な受容性の観点から採用しにくい面があります。そのため日本は、米国のトカマク型開発に対して超伝導コイルなどの主要部品を供給して実績と外貨を確保しつつ、約15年後（2040年前後）を目処にヘリカル型の商用初号機を稼働させる二正面の戦略をとる可能性があります。なお、技術の量産化や民間への本格的な普及は、その後の2045〜2050年頃の過渡期以降になると想定されます。\n\n### 技術実装の遅れがもたらす構造的なリスク\n仮に日本の開発スケジュールが遅れ、中国が低コストな核融合とAIのパッケージを新興国へ展開して独自の供給規格を形成した場合、日本は優れた素材・部品サプライヤーでありながらも買い手市場での価格競争に巻き込まれ、次第に経済的な優位性を失っていく懸念があります。次世代のエネルギーインフラにおいて、どのような枠組みと基準が構築されるのか、国際的な動向を慎重に見極める必要があります。\n\n---\n### 【フェーズ整理】核融合の「実証・商用化・普及」の区別（当ラボ基準）\n- **実証〜限定初稼働（2035年前後）**：米国や中国がAIデータセンター向け等の突貫炉を初稼働させる。日本は超伝導コイル等の部品供給と実証フェーズを担う。\n- **商用初号機（2040年前後）**：日本がヘリカル型等の商用初号機を稼働開始し、精錬や国家インフラ向けへ段階的に導入する。\n- **量産の入り口（2045〜2050年頃）**：スノーボール効果による量産化の入り口に差し掛かる時期であり、一般家庭や民間への本格的な普及はまだ過渡期と位置づけられる。\n",
+  "body_en": "### The AI Power Demand and Emerging Physical Constraints\nThe rapid advancement of generative AI has encountered a significant physical bottleneck: the capacity limits of existing power grids. Massive data centers consume energy on a scale comparable to smaller nations, making it difficult for traditional fossil fuels and renewable sources alone to sustain the demand. Driven by this electricity shortage, nuclear fusion research has shifted from a theoretical clean-energy vision into a critical development theme for securing next-generation infrastructure.\n\n### Pursuit of Development Speed and Tokamak Approaches in the US and China\nTo avoid falling behind in the AI race, the US and China are advancing 'tokamak' reactor designs that prioritize development speed alongside safety assessments. American startups and Chinese projects are exploring operations designed to replace core components every few months to a year, directly feeding AI data centers. Structural projections suggest that around 2035, the US will bring its initial reactors online, with China following through large-scale demonstrations. During this window, Japan primarily focuses on supplying key components such as superconducting coils and participating in domestic demonstration phases.\n\n### Japan's 'Helical' Strategy and a Two-Front Approach\nMeanwhile, the 'helical' design—in which Japan holds technological advantages alongside Germany—features characteristics essential for commercial power generation, such as 24/7 continuous steady-state operation. However, high-wear operations involving frequent component replacements do not easily align with Japan's safety standards and public acceptance. Consequently, Japan's strategy involves supplying critical components to the US and China to secure industrial footing, while preparing to launch its own commercial helical reactors around 2040—approximately fifteen years from now. True mass production and widespread adoption are expected to unfold gradually toward the 2045–2050 timeframe.\n\n### Structural Risks Associated with Delayed Implementation\nShould Japan's development timeline face delays while China deploys low-cost fusion-AI packages to emerging economies to establish regional standards, Japan might find itself constrained within a buyer's market despite its advanced components. Navigating the evolving standards of next-generation energy infrastructure remains a critical undertaking for maintaining long-term industrial competitiveness.",
   "audio_script_ja": "",
   "x_post_ja": "AIデータセンターの電力爆発が核融合を「クリーンエネルギーの夢」から「国家の生存賭博」に変えた。米中は2035年前後に消耗前提の突貫炉を急ぐ。日本は部品で外貨を稼ぎつつ2040年前後にヘリカル型で勝負する二正面作戦へ。",
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-14",
-  "layers_ja": {
-    "fact": [
-      "AIデータセンターの電力需要が急増し、既存のエネルギー網では供給限界に達している。",
-      "米国と中国がトカマク型核融合炉の開発を加速させており、2035年前後での初稼働を目指している。",
-      "日本はヘリカル型核融合炉の技術においてドイツと並び世界トップのノウハウを保有している。"
-    ],
-    "projection": [
-      "米中はAI覇権を維持するため、安全性や保守性を犠牲にした「消耗・交換前提」の突貫炉を先行導入する。",
-      "日本は米中のトカマク競争に対して部品供給で外貨を稼ぎつつ、2040年頃にヘリカル型商用初号機を稼働させる二正面作戦を強いる。"
-    ],
-    "hypothesis": [
-      "核融合は単なるエネルギー源ではなく、AIインフラの「胴元」を握るための地政学的な規格争いである。",
-      "中国が核融合・AIパッケージを新興国に安価で提供し「チャイナ・スタンダード」を確立した場合、日本はサプライヤーに甘んじ、経済的に従属する「茹でガエル」化のリスクがある。"
-    ]
-  },
-  "layers_en": {
-    "fact": [
-      "The surge in AI data center power demand is pushing existing energy grids to their physical limits.",
-      "The US and China are accelerating the development of tokamak-type fusion reactors, targeting initial operation around 2035.",
-      "Japan, alongside Germany, possesses world-leading expertise in helical-type fusion reactor technology."
-    ],
-    "projection": [
-      "To maintain AI hegemony, the US and China will prioritize speed, deploying 'disposable' tokamak reactors that sacrifice safety and maintenance longevity.",
-      "Japan will pursue a dual-track strategy: supplying components for US/China tokamak projects while aiming for its own commercial helical reactor launch around 2040."
-    ],
-    "hypothesis": [
-      "Fusion energy is not merely a power source but a geopolitical battle for the 'standard-setting' of AI infrastructure.",
-      "If China successfully exports low-cost fusion-AI packages to emerging markets, Japan risks being relegated to a mere supplier, trapped in a 'boiled frog' scenario of economic dependency."
-    ]
-  },
-  "os_delta_ja": {
-    "status": "仮説強化",
-    "summary": "AI需要と核融合の相互依存ループが明確化し、米中の突貫炉開発が日本の保守的アプローチを相対的に「待機」させる構造が裏付けられた。"
-  },
-  "os_delta_en": {
-    "status": "Hypothesis Reinforced",
-    "summary": "The interdependent loop between AI demand and fusion power is confirmed, validating the structure where US/China 'fast-track' reactors force Japan into a strategic, long-term wait-and-see position."
-  },
+  "last_pillar_checked": "2026-12-15",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -67,5 +29,43 @@
       "date": "2026-12-14",
       "note": "As of mid-December 2026, technological innovation surrounding power efficiency and demand suppression is accelerating, highlighted by major funding secured for power-saving technologies designed to reduce AI data center power loss by 50% as a bridge until nuclear fusion becomes practical."
     }
-  ]
+  ],
+  "layers_ja": {
+    "fact": [
+      "生成AIの普及に伴い、大規模データセンターの消費電力が急増し、電力網の容量限界が課題となっている。",
+      "米国や中国ではAI競争の加速に伴い、トカマク型装置を用いたスピード重視の開発や、データセンター直結型の運用模索が進められている。",
+      "日本はドイツとともに定常運転に向くヘリカル型の技術的優位性を持つ一方、超伝導コイル等の部品供給も担う構造にある。"
+    ],
+    "projection": [
+      "約10年後（2035年前後）にアメリカが初期型のトカマク型炉を稼働させ、中国も巨大装置の実証を進める見込みである。",
+      "日本は約15年後（2040年前後）を目処にヘリカル型の商用初号機を稼働させ、精錬や国家インフラ向けに段階投入する可能性が高い。"
+    ],
+    "hypothesis": [
+      "中国が低コストな核融合とAIパッケージを新興国へ展開して独自規格を握った場合、日本は優良な部品サプライヤーでありながら価格競争に巻き込まれ、経済的優位性を失う懸念がある。",
+      "日本は米国のトカマク型開発へ部品を供給して実利を確保しつつ、国内では連続運転に優れるヘリカル型を推し進める二正面の生存戦略をとらざるを得ない。"
+    ]
+  },
+  "layers_en": {
+    "fact": [
+      "The rapid adoption of generative AI has driven a surge in power consumption by large-scale data centers, creating physical capacity limits on existing grid infrastructure.",
+      "Driven by the AI race, the US and China are prioritizing development speed using tokamak-type reactors and exploring operations directly tied to data centers.",
+      "While holding technological advantages in the helical-type design suited for steady-state operation alongside Germany, Japan also supplies key components such as superconducting coils."
+    ],
+    "projection": [
+      "The US is projected to bring its initial reactor online around 2035 (approx. 10 years out), with China also advancing large-scale demonstration units.",
+      "Japan is likely to operationalize its first commercial helical-type unit around 2040 (approx. 15 years out), deploying it incrementally for refining and national infrastructure."
+    ],
+    "hypothesis": [
+      "If China deploys low-cost fusion and AI packages to emerging nations to establish its own standards, Japan risks being relegated to a price-taking supplier, gradually eroding its economic edge despite its manufacturing prowess.",
+      "Japan is forced to adopt a dual-track survival strategy: supplying components for US tokamak projects to secure immediate gains while independently advancing helical reactors optimized for continuous operation."
+    ]
+  },
+  "os_delta_ja": {
+    "status": "仮説強化",
+    "summary": "米中のスピード重視のトカマク型と日本のヘリカル型における役割分担・タイムラインの前提が、記事の動向分析によって改めて裏付けられた。"
+  },
+  "os_delta_en": {
+    "status": "Hypothesis Reinforced",
+    "summary": "The article's analysis reaffirms the role division and timeline assumptions between US-China speed-driven tokamak approaches and Japan's helical focus."
+  }
 }

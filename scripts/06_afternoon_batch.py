@@ -97,7 +97,7 @@ def task_generate_radio_scripts(api_key: str, start_time: float, master_os: str,
         if is_time_up(start_time) or (limit > 0 and done >= limit):
             break
         article = json.loads(path.read_text(encoding="utf-8"))
-        if article.get("audio_script_ja") or article.get("podcast_score", 0) < 7:
+        if article.get("audio_script_ja（※冒頭の挨拶（こんにちは・編集長です・運転中の方へ等）や締めの挨拶（以上です・安全運転で等）は一切書かず、本題から始めて本題で終えること（締めはシステム側で自動付与する）。）") or article.get("podcast_score", 0) < 7:
             continue
 
         prompt = f"""あなたは未来インフラ分析メディアの編集長「labo」です。

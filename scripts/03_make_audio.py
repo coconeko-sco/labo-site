@@ -70,7 +70,43 @@ READING_FIXES = [
 ]
 
 
+CLOSING_LINE = "本日の考察は以上です。詳しくはサイトの記事もあわせてご覧ください。"
+
+def clean_opening_and_closing(text: str) -> str:
+    t = text.strip()
+    # 冒頭の挨拶・名乗り・運転中フレーズを除去（複数文続く場合にも対応）
+    opening_patterns = [
+        r"^(?:皆さん|みなさん)?[、,・\s]*こんにちは[。！!\s]*",
+        r"^(?:編集長|当ラボ|つながろラボ|リサーチメディアのパーソナリティ)です[。！!\s]*",
+        r"^[^。\n]*(?:運転中|運転しながら|ドライブ中|耳を傾けている|パーソナリティ|編集長です)[^。\n]*[。！!\n\s]*",
+    ]
+    for _ in range(4):
+        prev = t
+        for pat in opening_patterns:
+            t = re.sub(pat, "", t).lstrip()
+        if t == prev:
+            break
+
+    # 末尾のバラバラな締め・安全運転フレーズを除去
+    closing_patterns = [
+        r"[\n\s]*[^。\n]*(?:安全運転|いってらっしゃい|お気をつけて|また次回|次回の放送|現場からは以上)[^。\n]*[。！!\s]*$",
+        r"[\n\s]*(?:本日の(?:解説|考察|お話|内容)は)?以上です[。！!\s]*$",
+        r"[\n\s]*詳しくはサイトの記事もあわせてご覧ください[。！!\s]*$",
+    ]
+    for _ in range(4):
+        prev = t
+        for pat in closing_patterns:
+            t = re.sub(pat, "", t).rstrip()
+        if t == prev:
+            break
+
+    if t and not t.endswith(("。", "！", "？", "!", "?")):
+        t += "。"
+    return f"{t}\n\n{CLOSING_LINE}"
+
+
 def normalize_for_tts(text: str) -> str:
+    text = clean_opening_and_closing(text)
     t = text.replace("「", "、").replace("」", "、").replace("（", "、").replace("）", "、")
     t = re.sub(r"[#*_`]", "", t)
     for src, dst in READING_FIXES:
