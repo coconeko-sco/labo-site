@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>核融合発電に5年間で1兆円：国家インフラとしての「実装フェーズ」へ突入した日本の現在地 | つながろ LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .os-delta { margin:14px 0; padding:12px 14px; border-radius:8px; background:#f9731618; border-left:4px solid #f97316; font-size:0.93rem; }
+  .os-delta-badge { display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.75rem; font-weight:700; background:#f97316; color:#fff; margin-right:8px; }
+  .layers-box { margin:16px 0; display:grid; gap:10px; }
+  .layer-item { padding:10px 14px; border-radius:8px; background:#ffffff08; font-size:0.92rem; }
+  .layer-fact { border-left:4px solid #38bdf8; }
+  .layer-proj { border-left:4px solid #facc15; }
+  .layer-hypo { border-left:4px solid #fb923c; }
+  .layer-title { font-weight:700; font-size:0.82rem; margin-bottom:4px; letter-spacing:0.03em; }
+  .layer-fact .layer-title { color:#38bdf8; }
+  .layer-proj .layer-title { color:#facc15; }
+  .layer-hypo .layer-title { color:#fb923c; }
+  .layer-item ul { margin:4px 0 0 18px; padding:0; }
+  .rev-logs { margin:18px 0; padding:12px 14px; border-radius:8px; background:#ffffff06; border:1px solid #ffffff1a; font-size:0.9rem; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }
+  .map-box { background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }
+  .map-box.fusion { border-top-color:var(--c-fusion); }
+  .map-box.rare { border-top-color:var(--c-rare); }
+  .map-box.battery { border-top-color:var(--c-battery); }
+  .map-box.cross { border-top-color:var(--c-cross); }
+  .map-step { font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .map-box h3 { margin:4px 0 8px; font-size:1.05rem; }
+  .map-box p { margin:0; font-size:0.9rem; color:#cbd5e1; }
+  .timeline-list { list-style:none; padding:0; margin:14px 0 24px; }
+  .timeline-list li { background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }
+  .pillar-list { list-style:none; padding:0; margin:10px 0 22px; }
+  .pillar-list li { padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+  .footer-links { margin-top:8px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }
+  .footer-links a { color:var(--muted); text-decoration:underline; }
+  header { position:sticky; top:0; z-index:100; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }
+  footer { position:fixed; bottom:0; left:0; right:0; z-index:100; padding:10px 0; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }
+  .footer-links { margin-top:4px; }
+  main { padding-bottom:88px; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/">つながろ LABO</a></div>
+    <nav>
+      <a href="/">最新考察</a>
+      <a href="/map/">全体相関図</a>
+      <a href="/vault/">網羅年表 (Fact Vault)</a>
+      <a class="lang-switch" href="/en/articles/2026-12-14-fusion-energy-national-investment-2026/">🌐 EN</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-fusion">
+  <div class="meta"><span class="date-badge">2026-12-14</span> <span class="tag">核融合</span> <span class="audio-badge">🎧 特選ラジオ</span></div>
+  <h1>核融合発電に5年間で1兆円：国家インフラとしての「実装フェーズ」へ突入した日本の現在地</h1>
+  <audio controls src="/audio/2026-12-14-fusion-energy-national-investment-2026.mp3"></audio>
+  <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">一次事実（Fact）</div><ul><li>政府が核融合発電の社会実装に向け、5年間で最大1兆円規模の巨額投資を行う方針を固めた。</li><li>米軍が核融合開発に160基のエヌビディア製GPUと量子技術を導入した。</li><li>慶應義塾大学の研究チームの試算で、核融合施設の建設期間に約8万人規模の雇用効果が見込まれるとされている。</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">構造予測（Projection）</div><ul><li>日本国内において核融合炉の建設が進むことで、先端材料メーカーやメンテナンス企業が周辺に集積し、次世代の産業クラスターや持続可能な地方経済圏が形成される可能性が高い。</li><li>米中がトカマク型で先行する一方、日本は供給網を支えつつ2040年前後の商用化を目指すヘリカル型で定常運転の本命を狙う二正面作戦が本格化する。</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">独自仮説（Hypothesis）</div><ul><li>AIの爆発的普及に伴う電力需要の急増が、単なる環境対策ではなく国家安全保障のインフラ建設として、核融合への巨額予算投入を強制的に引き起こした。</li><li>日本が強みとするヘリカル型の開発スピードが遅延した場合、AI制御で弱点を補う米中の突貫型が世界標準となり、買い手市場での下請け化リスクが生じる懸念がある。</li></ul></div></div>
+  <p>政府が核融合発電の社会実装に向け、5年間で最大1兆円規模の巨額投資を行う方針を固めました。これは単なる研究開発の延長ではなく、エネルギー自給という国家安保の根幹を支える「インフラ建設」への転換を意味します。</p>
+<h3>1. 投資が加速する背景：AIと核融合の相互依存</h3>
+<p>なぜ今、これほどの予算が投じられるのか。その背景には「AIの進化には核融合電力が必要であり、核融合の制御にはAIが必要」という、切っても切れない相互依存関係があります。米国ではすでに、AIデータセンターの電力を賄うために、パーツの消耗を前提とした「突貫型トカマク炉」の実用化が急ピッチで進んでいます。これに対し、日本は超伝導コイルや炉壁パーツといった供給網で米中の競争を支えつつ、2040年前後の商用化を目指す「ヘリカル型」で、真の定常運転という本命を狙う二正面作戦を展開しています。</p>
+<p>今回、米軍が核融合開発に160基ものエヌビディア製GPUと量子技術を導入したニュースは、この競争が「物理的な炉の建設」と「AIによるプラズマ制御」の同時並行戦であることを示しています。日本もこの流れに乗り遅れまいと、毛利衛氏のような専門家をアドバイザーに迎え、技術の社会実装と認知拡大を急いでいます。</p>
+<h3>2. 地方経済の起爆剤としての核融合</h3>
+<p>慶應義塾大学の研究チームによる試算では、核融合施設の建設期間だけで約8万人規模の雇用効果が見込まれるとされています。これは、かつての大型公共事業とは異なり、高度な製造技術や保守運用を担う専門人材を必要とする「次世代の産業クラスター」の創出を意味します。</p>
+<p>特に、日本が強みを持つヘリカル型核融合炉（Helix KANATA等）の建設が進めば、その周辺には関連する先端材料メーカーやメンテナンス企業が集積し、地方における持続可能な経済圏が形成される可能性があります。これは、単なる雇用創出を超え、エネルギーの地産地消を実現する地域インフラへの進化を予感させます。</p>
+<h3>3. 今後の分岐点：2030年代へのタイムライン</h3>
+<p>今後、日本が直面する最大の課題は「実証から商用へのタイムライン管理」です。米国が消耗前提の突貫炉で先行する中、日本が安全基準と保守性を維持しつつ、いかにして2040年頃の商用初号機稼働を確実なものにするか。もしヘリカル型の開発が遅延すれば、AI制御によってトカマク型の弱点を克服した米中方式が世界標準となるリスクもゼロではありません。</p>
+<p>核融合は、もはや遠い未来の夢物語ではなく、2026年現在の国家予算が動く「現実の産業競争」です。この1兆円の投資が、日本のエネルギー自立と、次世代の産業プラットフォームを築くための「呼び水」となるのか。その成否は、今後5年間の実装スピードにすべてがかかっています。</p>
+  
+  <h2>一次ソース</h2><ul><li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uTkVMSTJnTzhtSXdTQ29uVGZWeWNfNHlfZWc1d2VFVjhWT2JkSVc5VFhMckNiQVhSV1BvakdFNUpucUJfZ1F0dXBjWDRtdkRaS0p4cHNaZGRZTlZlaTJr?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uTkVMSTJnTzhtSXdTQ29uVGZWeWNfNHlfZWc1d2VFVjhWT2JkSVc5VFhMckNiQVhSV1BvakdFNUpucUJfZ1F0dXBjWDRtdkRaS0p4cHNaZGRZTlZlaTJr?oc=5">一次ソース #1 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5">一次ソース #2 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uQUV2WURka3hFajkyMlRHZnNpWjZhSnZoV0puNUF5LUFHNW1PMjNyZGNmNmQ0UGtHRTZkTlJzMkVSN2xTWWVZS2ZnSHVBNnNIQy1oTUdJZnQ?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uQUV2WURka3hFajkyMlRHZnNpWjZhSnZoV0puNUF5LUFHNW1PMjNyZGNmNmQ0UGtHRTZkTlJzMkVSN2xTWWVZS2ZnSHVBNnNIQy1oTUdJZnQ?oc=5">一次ソース #3 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBTZ3dleUdIS0VwSl9hQXB2RjNfOVhaS0ZOa0g2N0F5dVAySXhwanVzSWRwWW5nODJnaDRpOURJa3d0RGZTQ0pIQUV1ME9RcDhxdXplaUlXOVZ1RU5fRFZxelFkY1JZRjNRQ3QzZHA3MW9NdWp6WUJNU3NDYUo4QzA?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMif0FVX3lxTFBTZ3dleUdIS0VwSl9hQXB2RjNfOVhaS0ZOa0g2N0F5dVAySXhwanVzSWRwWW5nODJnaDRpOURJa3d0RGZTQ0pIQUV1ME9RcDhxdXplaUlXOVZ1RU5fRFZxelFkY1JZRjNRQ3QzZHA3MW9NdWp6WUJNU3NDYUo4QzA?oc=5">一次ソース #4 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xd2lEbGRiTW96QmlDY0k1Z0lreG4wVlJ1YTM4MWtlXy1CUkhGaThybXFCOUUtZlRpVXBCV2FOaGdQMW8yUU9n?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xd2lEbGRiTW96QmlDY0k1Z0lreG4wVlJ1YTM4MWtlXy1CUkhGaThybXFCOUUtZlRpVXBCV2FOaGdQMW8yUU9n?oc=5">一次ソース #5 (news.google.com)</a></li></ul>
+</div>
+<p><a href="/">← トップへ戻る</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>つながろ LABO — 運営者の個人的なリサーチ・実験室（核融合・南鳥島レアアース・全固体電池）</div>
+    <div class="footer-links"><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a></div>
+  </div>
+</footer>
+</body>
+</html>
