@@ -292,7 +292,7 @@ def main():
   "body_ja": "日本語記事本文（Markdown）",
   "body_en": "English article body (Markdown)",
   "podcast_score": 7,
-  "x_post_ja": "X投稿用テキスト（120字以内、パワーワード＋要約）"
+  "x_post_ja": "X投稿用テキスト（120字以内、要点＋要約）"
 }}
 """
     article = call_gemini_json(api_key, article_prompt)
