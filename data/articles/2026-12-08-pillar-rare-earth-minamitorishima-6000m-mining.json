@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-minamitorishima-6000m-mining",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-15",
+  "last_pillar_checked": "2026-12-16",
   "layers_ja": {
     "fact": [
       "南鳥島周辺の排他的経済水域（EEZ）にはレアアース泥が眠っており、水深約6,000mという極限環境からの揚泥管による引き揚げが求められる。",
@@ -45,5 +45,17 @@
   "os_delta_en": {
     "status": "Hypothesis Reinforced",
     "summary": "The structural rationality of Minamitorishima's rare earth development, the utilization of associated metals, and the Northern Kyushu-centered refining hub concept was reaffirmed."
-  }
+  },
+  "revision_logs_ja": [
+    {
+      "date": "2026-12-16",
+      "note": "2026年12月、政府は南鳥島沖レアアースの2031年からの商用生産開始を正式に表明し、資源自給に向けた具体的なタイムラインが示されました。"
+    }
+  ],
+  "revision_logs_en": [
+    {
+      "date": "2026-12-16",
+      "note": "In December 2026, the government officially announced the start of commercial production of rare earth elements off Minamitorishima by 2031, setting a concrete timeline for resource self-sufficiency."
+    }
+  ]
 }

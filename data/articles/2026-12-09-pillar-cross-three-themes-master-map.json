@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "source_urls": [],
   "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3",
-  "last_pillar_checked": "2026-12-15",
+  "last_pillar_checked": "2026-12-16",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -19,6 +19,10 @@
     {
       "date": "2026-12-14",
       "note": "2026年12月中旬の最新状況：米Solid Powerによる韓国への大規模な全固体電解質工場の建設（約6億ドル規模の投資）が発表され、次世代電池のサプライチェーン再編と国際的な覇権争いがアジアを舞台に一段と激化している。"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "2026年12月中旬の最新状況：高市首相が南鳥島沖レアアースの2031年商用生産開始を正式に表明し、国家プロジェクトとしての開発・供給網構築に向けた具体的なタイムラインが急ピッチで動き出している。"
     }
   ],
   "revision_logs_en": [
@@ -29,6 +33,10 @@
     {
       "date": "2026-12-14",
       "note": "Update as of mid-December 2026: Solid Power's announcement of a massive investment (approx. $600 million) to build a solid-state electrolyte plant in South Korea highlights the accelerating restructuring of next-generation battery supply chains and intensifying geopolitical competition in Asia."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Update as of mid-December 2026: Prime Minister Takaichi officially announced the goal of commencing commercial production of rare earths off Minamitorishima by 2031, rapidly accelerating the concrete timeline for national project development and supply chain establishment."
     }
   ],
   "layers_ja": {

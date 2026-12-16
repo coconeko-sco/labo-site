@@ -9,17 +9,25 @@
   "slug": "pillar-rare-earth-self-sufficiency-impact",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-15",
+  "last_pillar_checked": "2026-12-16",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
       "note": "2026年12月：中国の研究機関が世界のレアアース埋蔵量の90%を主張するなど、供給網の独占と心理戦が激化しており、サプライチェーンの自給体制構築に向けたプレッシャーが高まっています。"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "2026年12月：高市首相が南鳥島沖レアアースの2031年商用生産開始を表明し、官民連携による開発体制の構築とサプライチェーン自給化に向けた具体的なタイムラインが示されました。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-13",
       "note": "December 2026: Amid intensifying psychological warfare and assertions of dominance—such as a Chinese research institution claiming 90% of global rare earth reserves—pressure continues to mount for establishing independent supply chain networks."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "December 2026: Prime Minister Takaichi announced the start of commercial production of rare earths off Minamitorishima by 2031, setting a concrete timeline for establishing a public-private development framework and supply chain self-sufficiency."
     }
   ],
   "layers_ja": {
