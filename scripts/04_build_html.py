@@ -430,9 +430,9 @@ def build_map_page(articles: list, lang: str = "ja") -> str:
   <p>核融合、南鳥島レアアース、全固体電池はバラバラの未来技術ではありません。地政学リスクと資源依存から脱却し、日本が自前で生き残るための「1つの巨大インフラ」として噛み合っています。</p>
   <div class="map-grid">
     <div class="map-box fusion">
-      <div class="map-step">STEP 1：心臓部（無限電力）</div>
+      <div class="map-step">STEP 1：心臓部（安価で潤沢な電力）</div>
       <h3>核融合発電</h3>
-      <p>タダ同然の電力が手に入ることで、これまで電気代が高すぎて不可能だった精錬・CO2回収・完全自動工場が一気に現実化する。</p>
+      <p>極めて低コストな電力が手に入ることで、これまで電気代が高すぎて不可能だった精錬・CO2回収・完全自動工場が一気に現実化する。</p>
     </div>
     <div class="map-box rare">
       <div class="map-step">STEP 2：血液（素材の完全自給）</div>
