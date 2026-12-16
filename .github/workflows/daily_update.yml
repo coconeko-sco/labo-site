@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: pip install edge-tts
 
-      - name: Run full pipeline (collect -> analyze -> drift notify -> hydrogen batch -> audio -> build)
+      - name: Run full pipeline (collect -> analyze -> drift -> audit -> batch -> audio -> build)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
@@ -34,6 +34,7 @@ jobs:
           python3 scripts/01_collect.py
           python3 scripts/02_analyze.py
           python3 scripts/07_os_drift_notify.py
+          python3 scripts/08_site_audit.py
           python3 scripts/06_afternoon_batch.py
           python3 scripts/03_make_audio.py
           python3 scripts/04_build_html.py
