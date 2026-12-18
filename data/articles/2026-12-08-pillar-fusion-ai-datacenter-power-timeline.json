@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-16",
+  "last_pillar_checked": "2026-12-18",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -18,6 +18,10 @@
     {
       "date": "2026-12-14",
       "note": "2026年12月中旬の動向として、核融合実用化までの「つなぎ」としてAIデータセンターの電力損失を50%削減する省電力技術への大型資金調達が行われるなど、電力供給の効率化と需要抑制を巡る技術革新が加速している。"
+    },
+    {
+      "date": "2026-12-18",
+      "note": "2026年12月中旬の動向として、中国企業が超高温プラズマの5.5時間維持という記録を達成するなど、核融合プラズマの長時間維持に向けた技術開発競争が一段と激化している。"
     }
   ],
   "revision_logs_en": [
@@ -28,6 +32,10 @@
     {
       "date": "2026-12-14",
       "note": "As of mid-December 2026, technological innovation surrounding power efficiency and demand suppression is accelerating, highlighted by major funding secured for power-saving technologies designed to reduce AI data center power loss by 50% as a bridge until nuclear fusion becomes practical."
+    },
+    {
+      "date": "2026-12-18",
+      "note": "As of mid-December 2026, the global race for long-duration fusion plasma is intensifying, highlighted by a Chinese company achieving a record 5.5-hour maintenance of ultra-high-temperature plasma."
     }
   ],
   "layers_ja": {

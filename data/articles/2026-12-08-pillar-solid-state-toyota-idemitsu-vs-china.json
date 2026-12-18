@@ -9,17 +9,25 @@
   "slug": "pillar-solid-state-toyota-idemitsu-vs-china",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-16",
+  "last_pillar_checked": "2026-12-18",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
       "note": "2026年12月、中国政府主導で全固体電池の安全に関する国家標準の策定が本格始動し、関連企業が大型受注を獲得するなど、2027年の量産化に向けた動きが一段と加速している。"
+    },
+    {
+      "date": "2026-12-18",
+      "note": "2026年12月、三井金属が全固体電池向け固体電解質の供給能力を2倍以上に引き上げる新工場を稼働させるなど、素材レイヤーでの量産体制構築が一段と進展している。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-13",
       "note": "In December 2026, China officially initiated national safety standards for solid-state batteries led by the government, with major companies securing large orders, further accelerating the drive toward mass production in 2027."
+    },
+    {
+      "date": "2026-12-18",
+      "note": "In December 2026, Mitsui Mining & Smelting launched a new plant that more than doubles its solid electrolyte production capacity for all-solid-state batteries, marking further progress in establishing mass-production systems at the material layer."
     }
   ],
   "layers_ja": {

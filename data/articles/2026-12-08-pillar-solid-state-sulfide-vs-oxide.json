@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-sulfide-vs-oxide",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-16",
+  "last_pillar_checked": "2026-12-18",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -18,6 +18,10 @@
     {
       "date": "2026-12-14",
       "note": "2026年12月：米Solid Powerが韓国に大規模な全固体電解質工場の建設を発表するなど、サプライチェーンの構築およびアジアにおける生産拠点の再編に向けた動きが急ピッチで進んでいる。"
+    },
+    {
+      "date": "2026-12-18",
+      "note": "2026年12月：三井金属が全固体電池向け固体電解質の供給能力を2倍以上に引き上げる新工場の稼働を予定するなど、素材レイヤーでの量産体制構築が一段と加速している。"
     }
   ],
   "revision_logs_en": [
@@ -28,6 +32,10 @@
     {
       "date": "2026-12-14",
       "note": "December 2026: Moves to establish supply chains and reorganize production hubs in Asia are accelerating rapidly, highlighted by US-based Solid Power's announcement to build a large-scale solid electrolyte plant in South Korea."
+    },
+    {
+      "date": "2026-12-18",
+      "note": "December 2026: Mass production infrastructure at the material layer is accelerating further, with Mitsui Mining & Smelting planning to launch a new plant that will more than double its production capacity for solid electrolytes used in all-solid-state batteries."
     }
   ],
   "layers_ja": {

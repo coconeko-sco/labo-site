@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-beyond-ev-drones-robots",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-16",
+  "last_pillar_checked": "2026-12-18",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -22,6 +22,10 @@
     {
       "date": "2026-12-14",
       "note": "2026年12月には、米Solid Powerが韓国に約970億円規模の全固体電解質工場を建設する大型投資を発表するなど、アジアのサプライチェーン再編と国際間の提携・覇権争いが一層活発化している。"
+    },
+    {
+      "date": "2026-12-18",
+      "note": "2026年12月には、三井金属が固体電解質の供給能力を2倍以上に引き上げる新工場の稼働を予定するなど、全固体電池の量産化に向けた素材レイヤーでのサプライチェーン構築が着実に進んでいる。"
     }
   ],
   "revision_logs_en": [
@@ -36,6 +40,10 @@
     {
       "date": "2026-12-14",
       "note": "In December 2026, U.S.-based Solid Power announced a large-scale investment of approximately 60 billion yen to build a solid-state electrolyte plant in South Korea, further accelerating supply chain restructuring and international competition in Asia."
+    },
+    {
+      "date": "2026-12-18",
+      "note": "In December 2026, the construction of solid-state battery supply chains at the material layer steadily progressed, as Mitsui Mining & Smelting scheduled the operation of a new plant to more than double its solid electrolyte production capacity."
     }
   ],
   "layers_ja": {
