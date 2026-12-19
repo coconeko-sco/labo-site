@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-Accelerated Nuclear Fusion Timeline: US Research Breakthroughs and the Reality of Inter-State Competition | TSUNAGARO LABO</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --border:#334155;
+    --c-rare:#38bdf8; --c-fusion:#fb923c; --c-battery:#34d399; --c-cross:#c084fc;
+  }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+  header { background:#020617; border-bottom:1px solid var(--border); padding:16px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+  nav { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  nav a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem; }
+  nav a:hover { color:var(--accent); }
+  .header-brand { margin-bottom:6px; }
+  .brand { font-size:1.2rem; font-weight:700; color:var(--accent) !important; text-decoration:none; }
+  .lang-switch { margin-left:auto; background:#0ea5e922; color:var(--accent) !important; border:1px solid #38bdf888; padding:4px 12px; border-radius:999px; font-size:0.85rem !important; font-weight:700 !important; }
+  .lang-switch:hover { background:var(--accent); color:#020617 !important; text-decoration:none !important; }
+  main { padding:28px 0 60px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-left:4px solid var(--border); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card.theme-rare { border-left-color:var(--c-rare); }
+  .card.theme-fusion { border-left-color:var(--c-fusion); }
+  .card.theme-battery { border-left-color:var(--c-battery); }
+  .card.theme-cross { border-left-color:var(--c-cross); }
+
+  .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:0.85rem; margin-bottom:10px; }
+  .date-badge { color:#cbd5e1; font-family:monospace; font-size:0.9rem; font-weight:600; }
+  .tag { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; border:1px solid transparent; }
+  .theme-rare .tag { background:#38bdf822; color:var(--c-rare); border-color:#38bdf866; }
+  .theme-fusion .tag { background:#fb923c22; color:var(--c-fusion); border-color:#fb923c66; }
+  .theme-battery .tag { background:#34d39922; color:var(--c-battery); border-color:#34d39966; }
+  .theme-cross .tag { background:#c084fc22; color:var(--c-cross); border-color:#c084fc66; }
+  .theme-default .tag { background:#94a3b822; color:#cbd5e1; border-color:#94a3b866; }
+
+  .audio-badge { padding:2px 9px; border-radius:999px; font-size:0.76rem; font-weight:700; background:#f59e0b22; color:#fde047; border:1px solid #f59e0b88; }
+  .score-badge { padding:2px 8px; border-radius:6px; font-size:0.78rem; font-weight:700; background:#0f172a; color:#94a3b8; border:1px solid var(--border); }
+  .score-badge.mid { color:#e2e8f0; border-color:#64748b; }
+  .score-badge.high { color:#fde047; border-color:#eab30888; background:#eab3081a; }
+
+  h1,h2,h3 { color:#f8fafc; line-height:1.4; }
+  h1 { font-size:1.6rem; margin-top:8px; }
+  h2 { font-size:1.25rem; border-left:4px solid var(--accent); padding-left:10px; margin-top:28px; }
+  .card h2 { border-left:none; padding-left:0; margin-top:4px; }
+  .card h3 { margin:6px 0 10px; font-size:1.15rem; }
+
+  .theme-rare h1, .theme-rare h2, .theme-rare h2 a, .theme-rare h3 { color:var(--c-rare); }
+  .theme-fusion h1, .theme-fusion h2, .theme-fusion h2 a, .theme-fusion h3 { color:var(--c-fusion); }
+  .theme-battery h1, .theme-battery h2, .theme-battery h2 a, .theme-battery h3 { color:var(--c-battery); }
+  .theme-cross h1, .theme-cross h2, .theme-cross h2 a, .theme-cross h3 { color:var(--c-cross); }
+
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  audio { width:100%; margin:12px 0; }
+  .os-delta { margin:14px 0; padding:12px 14px; border-radius:8px; background:#f9731618; border-left:4px solid #f97316; font-size:0.93rem; }
+  .os-delta-badge { display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.75rem; font-weight:700; background:#f97316; color:#fff; margin-right:8px; }
+  .layers-box { margin:16px 0; display:grid; gap:10px; }
+  .layer-item { padding:10px 14px; border-radius:8px; background:#ffffff08; font-size:0.92rem; }
+  .layer-fact { border-left:4px solid #38bdf8; }
+  .layer-proj { border-left:4px solid #facc15; }
+  .layer-hypo { border-left:4px solid #fb923c; }
+  .layer-title { font-weight:700; font-size:0.82rem; margin-bottom:4px; letter-spacing:0.03em; }
+  .layer-fact .layer-title { color:#38bdf8; }
+  .layer-proj .layer-title { color:#facc15; }
+  .layer-hypo .layer-title { color:#fb923c; }
+  .layer-item ul { margin:4px 0 0 18px; padding:0; }
+  .rev-logs { margin:18px 0; padding:12px 14px; border-radius:8px; background:#ffffff06; border:1px solid #ffffff1a; font-size:0.9rem; }
+  .memo { background:#020617; border-left:3px solid #f59e0b; padding:10px 14px; margin:10px 0; font-size:0.92rem; color:#fde68a; }
+
+  .filter-bar { background:#020617; border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+  .filter-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .filter-row:last-child { margin-bottom:0; }
+  .filter-label { color:var(--muted); font-size:0.82rem; font-weight:700; min-width:56px; }
+  .filter-bar button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:5px 12px; border-radius:6px; cursor:pointer; font-size:0.85rem; font-weight:600; }
+  .filter-bar button.active { background:var(--accent); color:#020617; font-weight:700; border-color:var(--accent); }
+  .filter-bar button.btn-rare.active { background:var(--c-rare); border-color:var(--c-rare); }
+  .filter-bar button.btn-fusion.active { background:var(--c-fusion); border-color:var(--c-fusion); }
+  .filter-bar button.btn-battery.active { background:var(--c-battery); border-color:var(--c-battery); }
+  .filter-bar button.btn-score.active { background:#facc15; border-color:#facc15; color:#020617; }
+  .count-info { margin-left:auto; color:var(--muted); font-size:0.82rem; font-family:monospace; }
+
+  a { overflow-wrap: anywhere; word-break: break-word; }
+  .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0 26px; }
+  .map-box { background:#020617; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:10px; padding:16px; }
+  .map-box.fusion { border-top-color:var(--c-fusion); }
+  .map-box.rare { border-top-color:var(--c-rare); }
+  .map-box.battery { border-top-color:var(--c-battery); }
+  .map-box.cross { border-top-color:var(--c-cross); }
+  .map-step { font-size:0.76rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .map-box h3 { margin:4px 0 8px; font-size:1.05rem; }
+  .map-box p { margin:0; font-size:0.9rem; color:#cbd5e1; }
+  .timeline-list { list-style:none; padding:0; margin:14px 0 24px; }
+  .timeline-list li { background:#020617; border-left:3px solid var(--accent); padding:10px 14px; margin-bottom:10px; border-radius:0 8px 8px 0; font-size:0.93rem; }
+  .pillar-list { list-style:none; padding:0; margin:10px 0 22px; }
+  .pillar-list li { padding:8px 0; border-bottom:1px solid var(--border); display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.82rem; text-align:center; }
+  .footer-links { margin-top:8px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }
+  .footer-links a { color:var(--muted); text-decoration:underline; }
+  header { position:sticky; top:0; z-index:100; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }
+  footer { position:fixed; bottom:0; left:0; right:0; z-index:100; padding:10px 0; background:rgba(15,23,42,0.94); backdrop-filter:blur(8px); }
+  .footer-links { margin-top:4px; }
+  main { padding-bottom:88px; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6LHJQFWKTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6LHJQFWKTQ');
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "333dd88ea4ac44de832274ceb5fe3767"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="header-brand"><a class="brand" href="/en/">TSUNAGARO LABO</a></div>
+    <nav>
+      <a href="/en/">Analysis</a>
+      <a href="/en/map/">System Map</a>
+      <a href="/en/vault/">Fact Vault</a>
+      <a class="lang-switch" href="/articles/2026-12-19-nuclear-fusion-ai-acceleration-202612/">🌐 日本語</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="card theme-fusion">
+  <div class="meta"><span class="date-badge">2026-12-19</span> <span class="tag">Nuclear Fusion</span></div>
+  <h1>AI-Accelerated Nuclear Fusion Timeline: US Research Breakthroughs and the Reality of Inter-State Competition</h1>
+  <div class="layers-box"><div class="layer-item layer-fact"><div class="layer-title">FACT / Primary Info</div><ul><li>U.S. research institutions have announced a timeline moving forward the practical application of nuclear fusion to the mid-2030s, driven by breakthroughs in AI-based real-time plasma control.</li><li>A Japanese helical-type nuclear fusion startup has secured up to 19.2 billion yen in government support to accelerate development for commercialization.</li><li>The expansion of AI data centers has generated immense power demand that existing electrical grids cannot sustain.</li></ul></div><div class="layer-item layer-proj"><div class="layer-title">PROJECTION / Structural Outlook</div><ul><li>The interdependent loop where AI evolution requires fusion power and fusion control requires AI will further accelerate the shift toward next-generation energy systems.</li><li>Market-driven price competition is taking a back seat, making economic bloc-building and supply chain encirclement led by national security and budgets highly probable.</li></ul></div><div class="layer-item layer-hypo"><div class="layer-title">HYPOTHESIS / Labo OS View</div><ul><li>Japan is pursuing a dual-track strategy of supplying critical components to the U.S.-China tokamak race while targeting commercialization roughly five years later, though it risks becoming a subcontractor if it fails to secure standards leadership.</li><li>Because delays in securing energy directly lead to losing national hegemony, the U.S. and China are locked in an inescapable race, forcing investments driven by security imperatives.</li></ul></div></div>
+  <h3>1. Fact Check: The Accelerated Timeline of Nuclear Fusion via AI</h3>
+<p>Recent announcements from US research institutes and related organizations have advanced the projected realization timeline of nuclear fusion power to the mid-2030s. The primary catalyst is the breakthrough in advanced AI technology capable of predicting and controlling unstable plasma states in real-time. In magnetic confinement systems like tokamaks—long considered decades away due to extreme control challenges—AI-driven real-time management is rapidly becoming a reality.</p>
+<p>Meanwhile, in Japan, helical-type fusion startups have secured significant government funding to accelerate commercial reactor development. Empowered by AI, the global shift toward next-generation energy infrastructure is accelerating far beyond previous expectations.</p>
+<h3>2. The Underlying Structure: The Interdependent Loop of AI and Energy</h3>
+<p>This acceleration is driven by an existential necessity: the massive &quot;power wall&quot; in AI development versus the &quot;calculation wall&quot; in fusion control. The global expansion of AI data centers demands electricity levels that existing grids cannot sustain. To further evolve AI, a stable and virtually limitless clean energy source is indispensable. In other words, a powerful interdependent loop has formed: &quot;AI requires fusion power, and fusion control requires AI.&quot;</p>
+<p>In speed-focused nations like the US, a pragmatic approach is being taken—utilizing rapid-iteration tokamak reactors that assume frequent wall-component replacement to generate power quickly, driven by the urgency of the AI race with China. China is similarly deploying massive capital into heavy-handed reactor projects. Because falling behind in energy security means immediate disqualification from global supremacy, neither side can afford to exit this race.</p>
+<h3>3. Japan&#x27;s Position and the Two-Front Strategy</h3>
+<p>In contrast to the US-China speed contest, Japan is targeting commercial first-unit deployment around 2040, focusing on helical-type and advanced tokamak systems aimed at true 24/7 continuous steady-state operation. Japan avoids consumable, disposable-style reactors due to domestic safety standards and maintenance practicalities.</p>
+<p>Consequently, Japan is adopting a two-front strategy: supplying essential components such as superconducting coils and high-durability wall parts to the US-led tokamak race to earn revenue, while preparing its own helical systems to launch roughly five years later. This is a cold platform struggle over who will ultimately dictate future international energy standards.</p>
+<h3>4. Future Turning Points and Risks: License Holder vs. Tier-1 Supplier</h3>
+<p>Crucial turning points lie ahead. Will helical systems successfully secure their advantage in steady-state operation, or will rapid advancements in AI plasma control allow simpler tokamak designs to overcome their traditional weaknesses? If the latter accelerates globally, Japan risks remaining a premier parts supplier while missing out on licensing royalties and structural hegemony.</p>
+<p>Furthermore, behind these technical strides lie intensifying geopolitical frictions, including state-sponsored subsidies, cybersecurity threats, and supply-chain bifurcation. Free-market pricing logic has largely been replaced by state-backed economic security measures.</p>
+<h3>5. Scenarios: If It Happens / If It Fails</h3>
+<ul>
+<li><strong>If AI control advances drastically and practical fusion reactors launch worldwide by the mid-2030s</strong>: Power bottlenecks will dissolve rapidly, erasing the cost barrier for direct air capture of CO2 to mass-produce synthetic fuels and materials via carbon recycling. Society will swiftly pivot toward an abundance-driven circular economy.</li>
+<li><strong>If technical hurdles or political friction delay the timeline</strong>: Power shortages for AI data centers will intensify, trapping economies in a prolonged period of high energy costs and inflation without breaking dependence on conventional fossil fuels.</li>
+</ul>
+  
+  <h2>Sources</h2><ul><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBFT1FLdGFYVnE3UlQ2WDZuU1JTZ2JzMk5CMUQwaWlZV1B2aExFN19saHBBUFBVc2V2ekNDdkl3MjJKNDRSR2FCYllYOTFwOHR5Wi0xM3gtYVdnYV9GVTBKWEdTbG8zVmxIeFZLYUJqTDlUUXRzZFZUSmE2N25qYmM?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMif0FVX3lxTFBFT1FLdGFYVnE3UlQ2WDZuU1JTZ2JzMk5CMUQwaWlZV1B2aExFN19saHBBUFBVc2V2ekNDdkl3MjJKNDRSR2FCYllYOTFwOHR5Wi0xM3gtYVdnYV9GVTBKWEdTbG8zVmxIeFZLYUJqTDlUUXRzZFZUSmE2N25qYmM?oc=5">一次ソース #1 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mSHRRUDVveURPSzZrQ0x1Sy12VmszQzV0RTRoeVdGX0tDTnZ6QmVjblFWWDlnc2M2UGVRUURDc3lhTlA5blk2cm5LaGplcXpId2lyWjFiWmxmUi0xME9z?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mSHRRUDVveURPSzZrQ0x1Sy12VmszQzV0RTRoeVdGX0tDTnZ6QmVjblFWWDlnc2M2UGVRUURDc3lhTlA5blk2cm5LaGplcXpId2lyWjFiWmxmUi0xME9z?oc=5">一次ソース #2 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DTHQwNzl3Q0Rsc3BVbVE4YkthaFlKUG0tWUhibFBRM2x2RHNRcjhIcGU1NWZLSkVGMHNlR1FCY1hhSndLTnRUNUxhVF9qTkhJQkRFQ3JMSDJoTkt6azVmcWh3dw?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DTHQwNzl3Q0Rsc3BVbVE4YkthaFlKUG0tWUhibFBRM2x2RHNRcjhIcGU1NWZLSkVGMHNlR1FCY1hhSndLTnRUNUxhVF9qTkhJQkRFQ3JMSDJoTkt6azVmcWh3dw?oc=5">一次ソース #3 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxNc2VRMzNEVEo4YWg1Zy1xQUY5ZFc1dy11UTV1OURtdHN6RUYxNUtIR0t6TnBZVUxLUUFKb2dPZVJGZXI1Zk5nZWthUWVKZ1VrLTctRkE3dFlJUjhMZ1pqZXhqZm5SNWx6bC1lcW9RdmZnYzM0WEFGeUktcEtUcjFsLWwxWThTNG5KUC02LWRxbjhWMFhRakx4QmgyS1VhT2gzb3Z1ejY0RENYdnpXZ3YybF9kRkU5STlwV2tuWGYzQlVTaTMxUDdLMlg0NmlScDJZdUR5UkpwVFptRTZmaS1YZERZZ3FkZlVzeS1zdjNPanBnR2NuVVhxRWZxVU1VYk9Z?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMigAJBVV95cUxNc2VRMzNEVEo4YWg1Zy1xQUY5ZFc1dy11UTV1OURtdHN6RUYxNUtIR0t6TnBZVUxLUUFKb2dPZVJGZXI1Zk5nZWthUWVKZ1VrLTctRkE3dFlJUjhMZ1pqZXhqZm5SNWx6bC1lcW9RdmZnYzM0WEFGeUktcEtUcjFsLWwxWThTNG5KUC02LWRxbjhWMFhRakx4QmgyS1VhT2gzb3Z1ejY0RENYdnpXZ3YybF9kRkU5STlwV2tuWGYzQlVTaTMxUDdLMlg0NmlScDJZdUR5UkpwVFptRTZmaS1YZERZZ3FkZlVzeS1zdjNPanBnR2NuVVhxRWZxVU1VYk9Z?oc=5">一次ソース #4 (news.google.com)</a></li><li><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0xSblZZUDZJaEU5a3BDY0hxeDZhV1RNYTZMdmpsYTFDSVJZSFB5aDM2dkRmMHhlUHFicDdFeVJtZ21GZUlYY0Z5eDFaSFB1ekpMMW5DWVgyZF9xQUNqOW0zYm5Jb0xtYmx4ZnZvZXpzTnBSd0pjZzNLUVNkckduUWFNUHZPV1E?oc=5" target="_blank" rel="noopener" title="https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0xSblZZUDZJaEU5a3BDY0hxeDZhV1RNYTZMdmpsYTFDSVJZSFB5aDM2dkRmMHhlUHFicDdFeVJtZ21GZUlYY0Z5eDFaSFB1ekpMMW5DWVgyZF9xQUNqOW0zYm5Jb0xtYmx4ZnZvZXpzTnBSd0pjZzNLUVNkckduUWFNUHZPV1E?oc=5">一次ソース #5 (news.google.com)</a></li></ul>
+</div>
+<p><a href="/en/">← Back to Top</a></p>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>TSUNAGARO LABO — Independent Research Lab (Nuclear Fusion / Minamitorishima Rare Earths / Solid-State Batteries)</div>
+    <div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>
+  </div>
+</footer>
+</body>
+</html>
