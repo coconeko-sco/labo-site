@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-self-sufficiency-impact",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-18",
+  "last_pillar_checked": "2026-12-19",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -18,6 +18,10 @@
     {
       "date": "2026-12-16",
       "note": "2026年12月：高市首相が南鳥島沖レアアースの2031年商用生産開始を表明し、官民連携による開発体制の構築とサプライチェーン自給化に向けた具体的なタイムラインが示されました。"
+    },
+    {
+      "date": "2026-12-19",
+      "note": "2026年12月：政府が南鳥島沖レアアース開発を加速させるため、今後5年間で3000億円規模の投資を行う方針を固め、国内供給網構築に向けた財政支援が一段と強化されています。"
     }
   ],
   "revision_logs_en": [
@@ -28,6 +32,10 @@
     {
       "date": "2026-12-16",
       "note": "December 2026: Prime Minister Takaichi announced the start of commercial production of rare earths off Minamitorishima by 2031, setting a concrete timeline for establishing a public-private development framework and supply chain self-sufficiency."
+    },
+    {
+      "date": "2026-12-19",
+      "note": "December 2026: The Japanese government has decided to invest approximately 300 billion yen over the next five years to accelerate rare earth development off Minami-Torishima, further strengthening financial support for establishing a domestic supply chain."
     }
   ],
   "layers_ja": {

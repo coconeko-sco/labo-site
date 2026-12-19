@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-china-refining-bottleneck",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-18",
+  "last_pillar_checked": "2026-12-19",
   "layers_ja": {
     "fact": [
       "レアアースの供給網において、中国が精錬・分離プロセスの大部分を占めている。",
@@ -46,12 +46,20 @@
     {
       "date": "2026-12-16",
       "note": "2026年12月、日本政府は南鳥島沖のレアアース泥について、2031年の商用生産開始を目指す方針を正式に表明し、国内の資源自給体制の構築に向けた開発を加速させています。"
+    },
+    {
+      "date": "2026-12-19",
+      "note": "2026年12月、日本政府は南鳥島沖レアアースの商業生産に向けて、今後5年間で3000億円規模の巨額投資を行う方針を固め、開発を一段と加速させています。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-16",
       "note": "In December 2026, the Japanese government officially announced a target to begin commercial production of rare earth mud off Minamitori Island by 2031, accelerating development efforts toward establishing a domestic resource self-sufficiency framework."
+    },
+    {
+      "date": "2026-12-19",
+      "note": "In December 2026, the Japanese government decided to invest approximately 300 billion yen over the next five years toward the commercial production of rare earths in the waters around Minamitorishima, further accelerating development efforts."
     }
   ]
 }

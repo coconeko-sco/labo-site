@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-18",
+  "last_pillar_checked": "2026-12-19",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -22,6 +22,10 @@
     {
       "date": "2026-12-18",
       "note": "2026年12月中旬の動向として、中国企業が超高温プラズマの5.5時間維持という記録を達成するなど、核融合プラズマの長時間維持に向けた技術開発競争が一段と激化している。"
+    },
+    {
+      "date": "2026-12-19",
+      "note": "2026年12月中旬の動向として、投入エネルギーの1000倍を生み出す新たな核融合のブレイクスルーが報告され、商業化に向けたエネルギー収支の効率化が一段と加速している。"
     }
   ],
   "revision_logs_en": [
@@ -36,6 +40,10 @@
     {
       "date": "2026-12-18",
       "note": "As of mid-December 2026, the global race for long-duration fusion plasma is intensifying, highlighted by a Chinese company achieving a record 5.5-hour maintenance of ultra-high-temperature plasma."
+    },
+    {
+      "date": "2026-12-19",
+      "note": "In mid-December 2026, a new fusion breakthrough generating 1,000 times the input energy was reported, further accelerating the efficiency of energy yields toward commercialization."
     }
   ],
   "layers_ja": {

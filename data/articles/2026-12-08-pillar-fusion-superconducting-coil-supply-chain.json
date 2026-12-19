@@ -9,17 +9,25 @@
   "slug": "pillar-fusion-superconducting-coil-supply-chain",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-18",
+  "last_pillar_checked": "2026-12-19",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
       "note": "2024年5月、世界核融合企業評議会（FIA）のレポートにより、国家支援を背景にした中国企業の急激な追い上げが深刻な脅威として共有され、サプライチェーン覇権を巡る競争が一段と激化している。"
+    },
+    {
+      "date": "2026-12-19",
+      "note": "2026年12月、次世代核融合技術において投入エネルギーを大幅に上回る出力を効率的に得る重要なブレイクスルーが報告され、商業化に向けたエネルギー収支の改善が一段と進展している。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-11",
       "note": "In May 2024, a Fusion Industry Association (FIA) report highlighted the aggressive rise of Chinese firms backed by state support as a severe threat, further intensifying the competition for supply chain supremacy."
+    },
+    {
+      "date": "2026-12-19",
+      "note": "In December 2026, a significant breakthrough in next-generation fusion technology was reported, efficiently generating an output vastly exceeding the input energy, which further advances the improvement of energy balance toward commercialization."
     }
   ],
   "layers_ja": {
