@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-superconducting-coil-supply-chain",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-19",
+  "last_pillar_checked": "2026-12-21",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -18,6 +18,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月、次世代核融合技術において投入エネルギーを大幅に上回る出力を効率的に得る重要なブレイクスルーが報告され、商業化に向けたエネルギー収支の改善が一段と進展している。"
+    },
+    {
+      "date": "2026-12-21",
+      "note": "2026年12月、核融合分野において57社が参画する産業横断コンソーシアム「FASTA」が発足し、2030年代の実証運転に向けたサプライチェーン構築やものづくり企業の参画に向けた動きが本格化している。"
     }
   ],
   "revision_logs_en": [
@@ -28,6 +32,10 @@
     {
       "date": "2026-12-19",
       "note": "In December 2026, a significant breakthrough in next-generation fusion technology was reported, efficiently generating an output vastly exceeding the input energy, which further advances the improvement of energy balance toward commercialization."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "In December 2026, 'FASTA', a cross-industry consortium for fusion energy comprising 57 companies, was launched, accelerating efforts to build supply chains and integrate manufacturing firms toward demonstration operations in the 2030s."
     }
   ],
   "layers_ja": {

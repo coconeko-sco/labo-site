@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "source_urls": [],
   "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3",
-  "last_pillar_checked": "2026-12-19",
+  "last_pillar_checked": "2026-12-21",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -31,6 +31,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月下旬の最新状況：日本政府が南鳥島沖の海底資源開発に向けて今後5年間で3000億円規模の巨額投資を行う方針を固め、国家プロジェクトとしての供給網構築が急ピッチで具体化している。"
+    },
+    {
+      "date": "2026-12-21",
+      "note": "2026年12月下旬の最新状況：核融合分野において57社が参画する産業横断コンソーシアム「FASTA」が発足し、2030年代の実証運転に向けたサプライチェーン構築の動きが本格化している。"
     }
   ],
   "revision_logs_en": [
@@ -53,6 +57,10 @@
     {
       "date": "2026-12-19",
       "note": "Update as of late December 2026: The Japanese government has finalized a policy to invest approximately 300 billion yen over the next five years to develop offshore seabed resources near Minamitorishima, rapidly accelerating the establishment of a national supply chain."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "Latest status as of late December 2026: In the nuclear fusion sector, an industrial cross-sector consortium named 'FASTA' comprising 57 companies has been launched, accelerating efforts to build a robust supply chain aimed at demonstration operations in the 2030s."
     }
   ],
   "layers_ja": {

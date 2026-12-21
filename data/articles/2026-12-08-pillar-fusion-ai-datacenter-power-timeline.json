@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-19",
+  "last_pillar_checked": "2026-12-21",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -26,6 +26,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月中旬の動向として、投入エネルギーの1000倍を生み出す新たな核融合のブレイクスルーが報告され、商業化に向けたエネルギー収支の効率化が一段と加速している。"
+    },
+    {
+      "date": "2026-12-21",
+      "note": "2026年12月下旬の動向として、57社が参加する核融合の産業横断コンソーシアム「FASTA」が発足し、2030年代の実証運転に向けたサプライチェーン構築やものづくり企業の参画が本格化している。"
     }
   ],
   "revision_logs_en": [
@@ -44,6 +48,10 @@
     {
       "date": "2026-12-19",
       "note": "In mid-December 2026, a new fusion breakthrough generating 1,000 times the input energy was reported, further accelerating the efficiency of energy yields toward commercialization."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "In late December 2026, a cross-industry nuclear fusion consortium named 'FASTA' was launched with 57 participating companies, accelerating supply chain development and manufacturing sector involvement toward demonstration operations in the 2030s."
     }
   ],
   "layers_ja": {

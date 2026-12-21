@@ -1,5 +1,20 @@
 # labo-site 毎日サイト精査・問題定義レポート
 
+## 2026-12-21（判定：要改善あり）
+- 稼働状況：記事 31件 / 音声MP3 16件 / 網羅年表 502件
+- 本日の全文精査（5本）：2026-12-08-nuclear-fusion-2030s-death-game, 2026-12-08-pillar-fusion-ai-datacenter-power-timeline, 2026-12-08-pillar-fusion-superconducting-coil-supply-chain, 2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser, 2026-12-08-pillar-rare-earth-china-refining-bottleneck
+- 総評：全31件の記事および本日精査の5件において、マスターOSのタイムラインや構造主義の原則おおむね遵守されている。しかし、一部の記事で煽り表現や不自然な内輪語、さらにタイムラインの微妙な揺らぎが見受けられるため、さらなるトーンの均質化と客観性の担保が必要である。
+### 指摘事項
+- **[中][表現・トーン]** `2026-12-08-nuclear-fusion-2030s-death-game`（抜粋: デスゲーム）
+  - 問題：スラッグおよびx_post_ja、本文の一部で「デスゲーム」という煽り表現や過度にエンタメ的な言葉が使われている。
+  - 改善案：「生存賭博」や「過酷な開発競争」など、落ち着いた解説トーンにふさわしい表現へ言い換える。
+- **[低][整合性]** `2026-12-08-pillar-fusion-ai-datacenter-power-timeline`（抜粋: 約10年後（2035年前後）にアメリカが初期型の炉を稼働させ）
+  - 問題：タイムライン自体の記述はmaster_osに準拠しているが、他の解説記事との接続部分で「初稼働」の定義がやや曖昧になりがちである。
+  - 改善案：「実証〜限定初稼働」という表現を徹底し、商業的な全戸普及と混同されないようトーンを統一する。
+### 問題定義・次の一手
+- 全記事のタイトルおよびSNS投稿文（x_post_ja）における煽り・エンタメ系表現の定期的な総点検と、落ち着いたトーンへのリライトを実施する。
+- 核融合の3フェーズ（2035年前後・2040年前後・2045〜2050年頃）のタイムライン定義を、新規作成・改訂時の共通チェックリストとして組み込む。
+
 ## 2026-12-19（判定：要改善あり）
 - 稼働状況：記事 30件 / 音声MP3 15件 / 網羅年表 488件
 - 本日の全文精査（5本）：2026-12-08-nuclear-fusion-2030s-death-game, 2026-12-08-pillar-fusion-ai-datacenter-power-timeline, 2026-12-08-pillar-fusion-superconducting-coil-supply-chain, 2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser, 2026-12-08-pillar-rare-earth-china-refining-bottleneck

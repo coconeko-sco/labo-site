@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-sulfide-vs-oxide",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-19",
+  "last_pillar_checked": "2026-12-21",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -26,6 +26,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月：出光興産が世界最大級の技術見本市「CES 2027」への初出展を発表し、全固体電池向けの固体電解質などの先端素材を国際舞台でアピールするなど、グローバルなパートナー開拓の動きが活発化している。"
+    },
+    {
+      "date": "2026-12-21",
+      "note": "2026年12月：韓国が全固体電池の量産化に向けて約8000億ウォンを投じて国内拠点構築に乗り出すなど、日中韓における次世代電池の主導権争いが一段と激化している。"
     }
   ],
   "revision_logs_en": [
@@ -44,6 +48,10 @@
     {
       "date": "2026-12-19",
       "note": "December 2026: Idemitsu Kosan announced its first-ever participation in 'CES 2027' to showcase advanced materials such as solid electrolytes for all-solid-state batteries on the global stage, stepping up efforts to secure international partnerships."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "December 2026: The race for dominance in next-generation batteries among Japan, China, and South Korea intensifies further as South Korea invests approximately 800 billion won to build domestic production hubs for solid-state batteries."
     }
   ],
   "layers_ja": {
