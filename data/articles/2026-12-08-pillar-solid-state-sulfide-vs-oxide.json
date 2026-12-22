@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-sulfide-vs-oxide",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-21",
+  "last_pillar_checked": "2026-12-22",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -30,6 +30,10 @@
     {
       "date": "2026-12-21",
       "note": "2026年12月：韓国が全固体電池の量産化に向けて約8000億ウォンを投じて国内拠点構築に乗り出すなど、日中韓における次世代電池の主導権争いが一段と激化している。"
+    },
+    {
+      "date": "2026-12-22",
+      "note": "2026年12月：韓国・UNISTが全固体電池の加圧負担を大幅に軽減するシリコン負極技術を開発するなど、構造的課題の克服に向けた技術的進展が見られる。"
     }
   ],
   "revision_logs_en": [
@@ -52,6 +56,10 @@
     {
       "date": "2026-12-21",
       "note": "December 2026: The race for dominance in next-generation batteries among Japan, China, and South Korea intensifies further as South Korea invests approximately 800 billion won to build domestic production hubs for solid-state batteries."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Dec 2026: Technological advancements toward overcoming structural hurdles have emerged, such as UNIST in South Korea developing a silicon anode technology that significantly reduces the pressure load required for all-solid-state batteries."
     }
   ],
   "layers_ja": {

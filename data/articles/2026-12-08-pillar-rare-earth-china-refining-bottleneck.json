@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-china-refining-bottleneck",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-21",
+  "last_pillar_checked": "2026-12-22",
   "layers_ja": {
     "fact": [
       "レアアースの供給網において、中国が精錬・分離プロセスの大部分を占めている。",
@@ -50,6 +50,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月、日本政府は南鳥島沖レアアースの商業生産に向けて、今後5年間で3000億円規模の巨額投資を行う方針を固め、開発を一段と加速させています。"
+    },
+    {
+      "date": "2026-12-22",
+      "note": "2026年12月、日本政府は南鳥島沖レアアースの2031年度の商用利用開始に向けた詳細なプロジェクト計画を固め、中国の供給網支配に対抗する国内資源の自給体制構築へ向けた動きを具体化させています。"
     }
   ],
   "revision_logs_en": [
@@ -60,6 +64,10 @@
     {
       "date": "2026-12-19",
       "note": "In December 2026, the Japanese government decided to invest approximately 300 billion yen over the next five years toward the commercial production of rare earths in the waters around Minamitorishima, further accelerating development efforts."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "In December 2026, the Japanese government finalized detailed project plans for the commercial utilization of rare earth elements off Minamitorishima by fiscal 2031, solidifying efforts to establish domestic resource self-sufficiency to counter China's dominance over supply chains."
     }
   ]
 }
