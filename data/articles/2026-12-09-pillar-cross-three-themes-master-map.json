@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "source_urls": [],
   "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3",
-  "last_pillar_checked": "2026-12-22",
+  "last_pillar_checked": "2026-12-24",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -35,6 +35,10 @@
     {
       "date": "2026-12-21",
       "note": "2026年12月下旬の最新状況：核融合分野において57社が参画する産業横断コンソーシアム「FASTA」が発足し、2030年代の実証運転に向けたサプライチェーン構築の動きが本格化している。"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "2026年12月下旬の最新状況：トヨタによる全固体電池の2027年上市に向けたパイロットラインの建設や資機材調達が本格化し、計画がハードウェアの実装フェーズへと大きく前進している。"
     }
   ],
   "revision_logs_en": [
@@ -61,6 +65,10 @@
     {
       "date": "2026-12-21",
       "note": "Latest status as of late December 2026: In the nuclear fusion sector, an industrial cross-sector consortium named 'FASTA' comprising 57 companies has been launched, accelerating efforts to build a robust supply chain aimed at demonstration operations in the 2030s."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "Update as of late December 2026: Toyota has accelerated the construction of pilot lines and equipment procurement for the commercialization of solid-state batteries targeted for 2027, shifting the initiative into a concrete hardware implementation phase."
     }
   ],
   "layers_ja": {

@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-sulfide-vs-oxide",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-22",
+  "last_pillar_checked": "2026-12-24",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -34,6 +34,10 @@
     {
       "date": "2026-12-22",
       "note": "2026年12月：韓国・UNISTが全固体電池の加圧負担を大幅に軽減するシリコン負極技術を開発するなど、構造的課題の克服に向けた技術的進展が見られる。"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "2026年12月：トヨタが全固体電池の2027年上市に向けたパイロットラインの建設や資機材調達を本格化させるなど、実用化に向けたハードウェア投資が急速に具体化している。"
     }
   ],
   "revision_logs_en": [
@@ -60,6 +64,10 @@
     {
       "date": "2026-12-22",
       "note": "Dec 2026: Technological advancements toward overcoming structural hurdles have emerged, such as UNIST in South Korea developing a silicon anode technology that significantly reduces the pressure load required for all-solid-state batteries."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "Dec 2026: Toyota has accelerated pilot line construction and equipment procurement toward its 2027 target for solid-state batteries, marking a concrete shift toward practical manufacturing."
     }
   ],
   "layers_ja": {

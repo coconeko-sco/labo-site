@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-beyond-ev-drones-robots",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-22",
+  "last_pillar_checked": "2026-12-24",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -34,6 +34,10 @@
     {
       "date": "2026-12-22",
       "note": "2026年12月には、UNISTの研究チームが全固体電池の加圧負担を大幅に軽減するシリコン負極を開発するなど、実用化のハードルとなる技術的課題の克服に向けた研究開発も着実に進展している。"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "2026年12月には、トヨタが2027年の市場投入に向けた全固体電池のパイロットラインの建設や資機材調達を急ピッチで進めるなど、量産化に向けたハードウェアの実務フェーズが一段と加速している。"
     }
   ],
   "revision_logs_en": [
@@ -60,6 +64,10 @@
     {
       "date": "2026-12-22",
       "note": "In December 2026, research advancements such as UNIST's development of a silicon anode that significantly reduces the mechanical pressure required for solid-state batteries marked steady progress in overcoming key technical hurdles for practical implementation."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "In December 2026, practical phases toward mass production accelerated further, with Toyota rapidly advancing the construction of pilot lines and equipment procurement aiming for a 2027 market launch."
     }
   ],
   "layers_ja": {

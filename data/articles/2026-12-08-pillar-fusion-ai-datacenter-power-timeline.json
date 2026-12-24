@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-22",
+  "last_pillar_checked": "2026-12-24",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -30,6 +30,10 @@
     {
       "date": "2026-12-21",
       "note": "2026年12月下旬の動向として、57社が参加する核融合の産業横断コンソーシアム「FASTA」が発足し、2030年代の実証運転に向けたサプライチェーン構築やものづくり企業の参画が本格化している。"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "2026年12月下旬の動向として、商用化を見据えた核融合炉の設計や、消耗・交換を前提とした保守システムの重要性が指摘されるなど、AIデータセンターの電力需要を支える実務的な運用課題や炉設計の議論が具体化している。"
     }
   ],
   "revision_logs_en": [
@@ -52,6 +56,10 @@
     {
       "date": "2026-12-21",
       "note": "In late December 2026, a cross-industry nuclear fusion consortium named 'FASTA' was launched with 57 participating companies, accelerating supply chain development and manufacturing sector involvement toward demonstration operations in the 2030s."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "As of late December 2026, discussions regarding practical operational challenges and reactor designs—such as maintenance systems assuming component replacement—have materialized to support the power demands of AI data centers."
     }
   ],
   "layers_ja": {
