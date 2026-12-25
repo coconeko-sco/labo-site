@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-minamitorishima-6000m-mining",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-24",
+  "last_pillar_checked": "2026-12-25",
   "layers_ja": {
     "fact": [
       "南鳥島周辺の排他的経済水域（EEZ）にはレアアース泥が眠っており、水深約6,000mという極限環境からの揚泥管による引き揚げが求められる。",
@@ -54,6 +54,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月、政府は南鳥島沖レアアースの海底資源開発を加速させるため、今後5年間で3000億円規模の投資を行う方針を固めました。"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "2026年12月、政府は南鳥島沖レアアース開発を加速させるため次期5年計画に3702億円を投入し、関連投資を含めて約4300億円規模の資金で2031年度の商業生産開始を目指す方針を固めました。"
     }
   ],
   "revision_logs_en": [
@@ -64,6 +68,10 @@
     {
       "date": "2026-12-19",
       "note": "In December 2026, the Japanese government decided to invest approximately 300 billion yen over the next five years to accelerate offshore rare earth resource development near Minamitorishima."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "In December 2026, the government finalized a plan to invest 370.2 billion yen in the next five-year plan—totaling approximately 430,000 billion yen including related investments—to accelerate offshore rare earth development around Minamitorishima and achieve commercial production by fiscal 2031."
     }
   ]
 }

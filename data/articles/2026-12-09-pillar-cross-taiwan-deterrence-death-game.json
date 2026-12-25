@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "source_urls": [],
   "mp3_file": "/audio/2026-12-09-pillar-cross-taiwan-deterrence-death-game.mp3",
-  "last_pillar_checked": "2026-12-24",
+  "last_pillar_checked": "2026-12-25",
   "revision_logs_ja": [
     {
       "date": "2026-12-14",
@@ -27,6 +27,10 @@
     {
       "date": "2026-12-24",
       "note": "2026年12月、トヨタ自動車が2027年の全固体電池の実用化・市場投入に向けてパイロットラインの建設や資機材調達を急ピッチで本格化させており、次世代インフラ技術の実装とサプライチェーン強靭化の動きが一段と現実味を帯びている。"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "2026年12月、日本政府は南鳥島周辺の海底レアアース開発をさらに加速し、次期5年計画に3702億円を投じて2031年度の商業生産を目指す方針を正式決定した。これにより、資源自立と経済安全保障を軸とした次世代インフラ構築の動きが国家予算レベルで一層具体化している。"
     }
   ],
   "revision_logs_en": [
@@ -45,6 +49,10 @@
     {
       "date": "2026-12-24",
       "note": "In December 2026, Toyota accelerated the construction of pilot lines and procurement for the commercialization of solid-state batteries slated for 2027, making the implementation of next-generation infrastructure technology and supply chain resilience increasingly tangible."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "In December 2026, the Japanese government officially decided to accelerate offshore rare earth development around Minamitorishima Island, investing 3702 billion yen in the next five-year plan to achieve commercial production by fiscal 2031, further materializing the establishment of next-generation infrastructure centered on resource independence and economic security."
     }
   ],
   "layers_ja": {

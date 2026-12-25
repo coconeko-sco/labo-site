@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-self-sufficiency-impact",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-24",
+  "last_pillar_checked": "2026-12-25",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -22,6 +22,10 @@
     {
       "date": "2026-12-19",
       "note": "2026年12月：政府が南鳥島沖レアアース開発を加速させるため、今後5年間で3000億円規模の投資を行う方針を固め、国内供給網構築に向けた財政支援が一段と強化されています。"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "2026年12月：政府が南鳥島沖の海底レアアース開発に向け、次期5年計画に3702億円を投じる方針を固め、2031年度の商業生産開始に向けた財政支援とサプライチェーン自給化の動きがさらに具体化・加速しています。"
     }
   ],
   "revision_logs_en": [
@@ -36,6 +40,10 @@
     {
       "date": "2026-12-19",
       "note": "December 2026: The Japanese government has decided to invest approximately 300 billion yen over the next five years to accelerate rare earth development off Minami-Torishima, further strengthening financial support for establishing a domestic supply chain."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "December 2026: The Japanese government has decided to allocate 3.702 billion yen in the upcoming five-year plan for seabed rare earth development off Minamitorishima, further accelerating financial support and domestic supply chain autonomy toward commercial production in fiscal 2031."
     }
   ],
   "layers_ja": {
