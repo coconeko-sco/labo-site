@@ -9,7 +9,7 @@
   "slug": "pillar-solid-state-sulfide-vs-oxide",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-27",
+  "last_pillar_checked": "2026-12-28",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -42,6 +42,10 @@
     {
       "date": "2026-12-25",
       "note": "2026年12月：GSユアサによる硫化物系固体電解質の劣化メカニズムの解明など、素材の信頼性向上に向けた基礎研究の進展も見られ、2027年の量産化に向けた実証と技術的裏付けが着実に進んでいる。"
+    },
+    {
+      "date": "2026-12-28",
+      "note": "2026年12月：トヨタ自動車が航続距離1000km超の全固体電池について2027〜2028年の量産化方針を改めて表明するなど、実用化に向けたスケジュールが着実に維持されている。"
     }
   ],
   "revision_logs_en": [
@@ -76,6 +80,10 @@
     {
       "date": "2026-12-25",
       "note": "December 2026: Advances in foundational research, such as GSユアサ's elucidation of the degradation mechanism in sulfide-based solid electrolytes, are steadily supporting the technological validation for mass production targeted for 2027."
+    },
+    {
+      "date": "2026-12-28",
+      "note": "December 2026: Toyota reaffirmed its policy to mass-produce solid-state batteries with a cruising range of over 1,000 km between 2027 and 2028, keeping the commercialization schedule steadily on track."
     }
   ],
   "layers_ja": {
