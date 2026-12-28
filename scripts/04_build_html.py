@@ -92,6 +92,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
     nav_home = "Analysis" if lang == "en" else "最新考察"
     nav_map = "System Map" if lang == "en" else "全体相関図"
     nav_vault = "Fact Vault" if lang == "en" else "網羅年表 (Fact Vault)"
+    nav_radar = "Tech Radar" if lang == "en" else "技術レーダー"
     lang_btn_label = "🌐 日本語" if lang == "en" else "🌐 EN"
     footer_links = (
         '<div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>'
@@ -231,6 +232,7 @@ def base_layout(title: str, content: str, lang: str = "ja", switch_url: str = "/
       <a href="{home_href}">{nav_home}</a>
       <a href="{map_href}">{nav_map}</a>
       <a href="{vault_href}">{nav_vault}</a>
+          <a href="/radar/">{nav_radar}</a>
       <a class="lang-switch" href="{switch_url}">{lang_btn_label}</a>
     </nav>
   </div>
