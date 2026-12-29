@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-28",
+  "last_pillar_checked": "2026-12-29",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -34,6 +34,10 @@
     {
       "date": "2026-12-24",
       "note": "2026年12月下旬の動向として、商用化を見据えた核融合炉の設計や、消耗・交換を前提とした保守システムの重要性が指摘されるなど、AIデータセンターの電力需要を支える実務的な運用課題や炉設計の議論が具体化している。"
+    },
+    {
+      "date": "2026-12-29",
+      "note": "2026年12月下旬の動向として、核融合炉における複雑なプラズマ制御や膨大なデータ処理において専用半導体チップの不可欠性が改めて指摘されるなど、AIインフラと核融合技術の密接な連動が浮き彫りになっている。"
     }
   ],
   "revision_logs_en": [
@@ -60,6 +64,10 @@
     {
       "date": "2026-12-24",
       "note": "As of late December 2026, discussions regarding practical operational challenges and reactor designs—such as maintenance systems assuming component replacement—have materialized to support the power demands of AI data centers."
+    },
+    {
+      "date": "2026-12-29",
+      "note": "In late December 2026, discussions highlighted the critical role of specialized semiconductor chips in managing complex plasma control and massive data processing for fusion reactors, underscoring the tight integration between AI infrastructure and fusion technology."
     }
   ],
   "layers_ja": {
