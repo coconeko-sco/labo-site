@@ -4,6 +4,13 @@ import os
 from datetime import datetime, timezone, timedelta
 
 DATA_DIR = "data"
+
+SITE_URLS = {
+    "tsunagaro-portal": "https://tsunagaro-portal.com/",
+    "tsunagaro-labo": "https://labo.tsunagaro-portal.com/",
+    "rewire-lab": "https://rewire-lab.com/",
+}
+
 OUT_HTML = "../public/hub-8f3k9x2m/index.html"
 OUT_LINE = "data/line_summary.txt"
 DASHBOARD_URL = os.getenv("DASHBOARD_URL", "https://labo.tsunagaro-portal.com/hub-8f3k9x2m/")
@@ -91,7 +98,7 @@ def render_web_site_tab(site_key, display_name, ga4_sites, gsc_sites, diff_web):
 
     return f"""
     <section class="panel" id="tab-{esc(site_key)}">
-      <h2>{esc(display_name)}</h2>
+      <h2><a href="{esc(SITE_URLS.get(site_key, '#'))}" target="_blank" rel="noopener">{esc(display_name)} ↗</a></h2>
       {cards}
       <div class="grid-2">
         <div class="box"><h3>直近7日間の推移 (GA4)</h3>{daily_html}</div>
@@ -201,7 +208,7 @@ def main():
         ss = gsc_sites.get(key, {}).get("summary_28d", {})
         dw = diff_web.get(key, {})
         overview_rows.append([
-            f"<strong>{esc(label)}</strong>",
+            f'<strong><a href="{esc(SITE_URLS.get(key, '#'))}" target="_blank" rel="noopener">{esc(label)} ↗</a></strong>',
             f'{gs.get("active_users", 0)}{fmt_delta(dw.get("users"))}',
             f'{gs.get("page_views", 0)}{fmt_delta(dw.get("pv"))}',
             f'{gs.get("avg_engagement_sec", 0)}秒',
