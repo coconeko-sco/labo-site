@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "トヨタのマルチパスウェイ戦略：全固体電池搭載車の実行フェーズへ",
+    "summary": "トヨタが次世代ハイブリッドや新車台と並び、全固体電池の実用化に向けた戦略を加速。実行段階への移行を強調。",
+    "labo_memo": "技術の完成度と量産コストのバランスが、EV市場の勢力図を塗り替える鍵となる。",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcDdPR3gtNFVWYjNZSHVOVUxtQUNoOGFXdXlraG5ubk12WElUU09GSjgtdVA3V0dEWTlaR0l0ZDBBVm5sLVdMaTJRR2VfMjZhcGs1eG5qZ1ZIVlNhdmF2R1ZQWnd1NmYwOTE5Q3lDZDZmT3lZa1drdkdWWkF2MkNvUW9Eb3Q5QlE0?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "全固体電池市場、2035年に約150億ドル規模へ急拡大の予測",
+    "summary": "EV向け高性能バッテリー需要の拡大に伴い、全固体電池市場が年平均成長率32.5％で成長するとの予測。市場の将来性は極めて高い。",
+    "labo_memo": "予測値はあくまで目安。サプライチェーンの自立化が伴わなければ、この市場も中国の安値攻勢に晒される。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRS2RSaVFLYUN6aTNncU9RbDZFLUROZnZMRDMwZFZoVUk2dF9vRTZfQmFldkVZZWdBNEJ1TGJJN0hRcUN6Y1RLbUJ0RUh4STA?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-29",
     "theme": "AI開発",
     "score": 4,
@@ -28,6 +48,106 @@
     "labo_memo": "規制強化がサプライチェーンのデカップリングと特需を同時に生み出している。",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSUJydFZVSjFvTExRWDhtRGQtQWJPRWlCYTlqOW8xMWp4M29valN4bmYtN1J3NzFJNW9mazYyTGVTWk9FVHgxUEdQUVVrQ2pZamktMU9hQW1sN0lMYTdaRi1FSDh0NFNYM1ZRQnNqdm9yek4ycG9aaDQ5bzgweFZTMjhrb2c5dGU3MS1UQkJMVkpzYXNUb1JDal8xWTBaVUVBOEFlYl8xbXo1ODBRcGV3Y0QzbFpLZjloeHRfRTJXT0ZCdGwwRzBzNl96RUpzMGxVVTBBTVI2ei1wRG8tQjVBMU42SdIB6AFBVV95cUxOMlB1WkpOWmJOU2thWVJpa1Z6Q0ZEbnQ0Q0lRUWdsZExDTG9iMy1vUTY3ckQ0ODVtSDNLNTJhb3dsZk5BOWx4NFpEWk5TdUVIXzNUVE4yaVBPaGNhUWc2SEpoYk9DZFIySkdidjlEOHBkM01zUFZnQjZ5bzMtVWlyZ3RmX2RjWlVjeFdSNGd4WGlFeW5KOGJzVHYxdDdkajBickJxZXBXU3o2TFlpSnY0WHVTaDFLbURPYjhrRlV0TzVYc2M1ZExobjF2QTV5R3ZTcHRTbjROVFBKeWFCWHJQUjZJVTdKVzNi?oc=5",
     "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "核融合",
+    "score": 6,
+    "title": "NovaFusionX社、核融合装置「Nova-1」で初プラズマ生成に成功",
+    "summary": "民間核融合ベンチャーが装置の稼働とプラズマ生成を達成。商用化に向けた実証ステップが着実に進んでいることを示す事例。",
+    "labo_memo": "トカマク型かヘリカル型か、方式の優劣よりも「安定稼働とコスト」の証明が今後の焦点。",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlU5cXFkWFJaUjcwUmJlNzQzMGd4YWk5TnVyMWNDTVZ0RkFubTd5Um5FSHZ3WU91NS02RDNJNTJILW85TWxLamNseG51b3JvVFRGNzhUZjJTTnM0bDE1MFpCMTA5Yjl1MWRvUFZ4blFvM1ZqRHJtaTRyMkZGV210Y2Z1MXNKLTZEUDBZRQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "全固体電池",
+    "score": 3,
+    "title": "粒子充填設計による全固体電池の性能向上技術",
+    "summary": "電池内部の粒子充填構造を最適化することで、全固体電池の性能を向上させる新たな設計手法が報告された。",
+    "labo_memo": "ラボレベルの改善が、いかにして量産時の歩留まり向上に直結するかが課題。",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMzBsT3Rod0JTX0dKLUt0ZGNmU0R2dGRLM3lTS3RjRG1kQjAwWW55VmI2MVU3ZlNKMi1yS1N0RHRpM2ZLaWFxRUpTZXZaLS1rQXRvRjJOMjlVNEN6ZjBzYkF3WkFfYmFhaERicmthNGdwR3NrMTMwM2RtNjdxV1VoMTUyal8?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "トヨタ、全固体電池の投入時期を2027〜2028年に設定",
+    "summary": "トヨタが次世代全固体電池の市場投入目標を2027年から2028年に設定。実用化のタイムラインがより具体化。",
+    "labo_memo": "この時期に投入できれば、EV競争における日本の優位性を確保する強力な武器になる。",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXN3SERHTFYtSnBoZUFsSW1RcE9zRGFWSE5FakY1SHVXcm96eWtOUldXYjVPUDdHejVSN1ZVdUhkY1dXQ3c5ZFlDNUlBaGExMWlMbHNRUktWb3d2WXE2bGh6N1lBSnpXY3h0OHZDQXFlQ0FCel9XNUJhcmExZ2t6aEFzcUhjT01TTnN4ZTBadWRiMTRBZ2lhNWV0cFNjRTVvRk9PV0UzSlRkQQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "トヨタの全固体電池商用化計画：2027-2028年のローンチへ",
+    "summary": "トヨタが全固体電池の商用化に向けた具体的なスケジュールを公表。次世代インフラとしての電池技術の重要性が高まっている。",
+    "labo_memo": "重複報道だが、トヨタのコミットメントの強さが市場の期待値を支えている。",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWh1M3pjZVlwZGFyYUtubGlFOFJPaGtNSEV1dTlyUFVSS2kyODFjdUI5YkNrWEwwQldNcGlZTnd1SkRkTjFwQlItN1QyY2JEQ2xIWGcyVEsyemo5N0plZVd5NGFLaXlpenExV0lab09WMk5NWW5HdkJjN1B2VXdWYkJSRXRLdWhnb3lDc3ZTT0lkcTJaTmoweTRWd0JWd2VveXBBU2JtNm9CXzNLaGItWFgzRnc2d0JuMmY5M1ZfWDF1aU9laUE?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 3,
+    "title": "2027年のAIトレンド：利用コスト低下と開発コスト増大の二極化",
+    "summary": "AIの利用コストは下がる一方、最先端モデルの開発コストは増大する傾向。技術格差がさらに広がる可能性がある。",
+    "labo_memo": "開発コストの増大は、必然的に核融合電力による低コストな計算資源を確保できる国が勝つ構造。",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ1Q5WVFwbGFrMHJpMXhWS01tTVNYMzFyeHBydC1WeTY0WFpJQmRsTDhnZEtQUERRdWhPY2l1MlpFOERaQjZRYmVtQkttRklUZjJ3WmJGYzhqaXBhRWxSeDdRTDJ4czRRU0gxNWJaanRDOVlSLVNSWmJINkRiQkJCSV9VcFpKdlNHS3RaYnNtVDZiY2ph?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 4,
+    "title": "米中AI開発競争の再考：単なる「レース」ではない構造的対立",
+    "summary": "米中のAI競争を単なるスピード勝負ではなく、国家戦略や地政学的な相互依存関係から再評価する動き。",
+    "labo_memo": "「撤退できない競争構造」にある以上、両国ともAIと核融合のセット開発を止める選択肢はない。",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1WXlvVXVaMHgtaUl5UFNBNGw1eUFOLXdvRmxSQ25iQU11WXBFaUI1UVdVV09CS1dSbXhUc3lQUUxlNDJVVnlMOXV4NkpNV2VnZ3FuR2dPWTROejNRZElId0RrYnJoVm9xZVZz?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "米国のAIチップ輸出規制のジレンマ：中国封じ込めか、市場維持か",
+    "summary": "中国へのAIチップ輸出を制限すべきか、市場を維持すべきかで揺れる米国のジレンマ。安全保障と経済利益の板挟み。",
+    "labo_memo": "この「中途半端な規制」が続く限り、中国は国内完結型の自給体制構築を急ぐだけである。",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmpDY1NESFhtVlFPMG5IcWJNZjVORkdIaHVpb1lWd2V5LW1zeTFqSjdXMlFNRnQ0TTF5OTd4RFhLbWVKcWRETHE4S2NvbGh5Tkl5bmtSR3dqcXl4WHZyYzNscXpRemI1cnNKLThUNWpvdnZMNzhfN0JhUWFSenBrNFU5aGJNVHpOdkRkNWhVeWdPUzFEaElPR1R6dFI3VzNTZ3RrM0hGWUMwdDVJeXdSbEJ5a0ZTa0ViVkh0by1HR0h2d9IBwgFBVV95cUxPWFgwTGcxZnhiSXp0elItSHVGUGpuOHF4RXRRQlphLUpIYlQ5Y0E3ZzZLY2R2Z2czZDI5T1gwbW9DNktDUjVjMElURWFMN3Q4d20xZkdBaG9hemEtTTdJTkRoRHcwSlRtNjFIdzhodEItNG4zVnItMFFPVmZPTmZ3V01DazF5R08ySTJULXdqRXFfM2tsYXZobVdYem5TenZmZ1U1M2dkMmVEMTZCWWpIWkpZOVNYVzVLMjBBQmdsNVUtQQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 2,
+    "title": "半導体エンジニアリング社が選ぶ今年のトップ技術動画まとめ",
+    "summary": "半導体技術の最新動向を振り返る専門メディアの動画コンテンツが公開されています。",
+    "labo_memo": "単なる年末のまとめ動画のためスコアは控えめです。",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSjQ2Q1ZNcTNzaERHZ3NnUGxzc1F6WS1IVzBYTnJWdFMtUnBqT3VDckIycGFwM0lUZXAyNG9jRktUSE13ZmNqRW1ERnZSdWc2dWJZVVh5MHFhbmRVMWJKM1ZaOVdDdHFmUWtyRV9jVFlrWEdZ?oc=5",
+    "analyzed": true
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 2,
+    "title": "2027年に大躍進が期待される半導体関連の注目4銘柄",
+    "summary": "金融プラットフォーム上で、来たる2027年に大きな成長が見込まれる半導体株の分析記事が公開されています。",
+    "labo_memo": "個別株の投資予測ニュースであり、インフラ構造の分析からは外れます。",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGlTWGJ3d3BqcGNBZmdmYWo0UWg1Ujc2T0l1blh4MzhiZ0lncUc3VWpRdkw3RXlQc0ROYWwtOVBDU3BfbWlVLU9ybFVFTUhrTDU5YlNrNWJDcXdvNTlPWnlEY1hXV1l0c1o1R1p5Tjg2Tlg5cnhLdkYyNGhaY1hTN1VhbDhQbW9GT1dLSENwMkhlYnN3ZmQ3emdmdmhITUpDRElSS2Fwa1JYQWtU?oc=5",
+    "analyzed": true
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 2,
+    "title": "ザックス・アナリストブログが取り上げた注目IT・半導体企業群",
+    "summary": "デルやサンディスク、ラティス、クラウドストライクなどの市場動向をアナリストが解説しています。",
+    "labo_memo": "個別企業の市況解説に終始しており、マクロなインフラシフトとは距離があります。",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNX0dKM09lNDhsbXEtRDlnUWNCNkFWTGpCZTl6bEF6SUhqaWw4Zkt4akcxNmhzQTNTQ2E3QU9GUlRRSDB4c2dmOGo3T09YbnhXTDNndTBram55cEg3ZkNvTldrUWxXOGxKZWo5ZTNNVVJmNWtuMDEzZURLRDRmZFlMSW90UlE2T0dDLVJZMml5U2FzUm11aVNIZmdpUHI4dHgwUUduaUd6R2hvcEREUHljVUIzUkZkYnZWU1VRVFdWUjZKaEpiaXJObnBORE5hNER5SzA1NzUtcVIyZVpGOFp2b2F1dmRCVDZrb21ZU0VmWVZWZGVsWHgzb0otOUhXelV3WmMwcTRiYzNNdHh5cFM0?oc=5",
+    "analyzed": true
   },
   {
     "date": "2026-12-28",
@@ -191,6 +311,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-28",
+    "theme": "全固体電池",
+    "score": 3,
+    "title": "2026年を振り返る自動車業界の注目トピック：全固体電池とbZ4X",
+    "summary": "2026年の自動車業界における主要な進展として、全固体電池の動向とEV戦略を総括。技術革新の重要性が改めて浮き彫りに。",
+    "labo_memo": "過去の総括よりも、2027年以降の量産ラインの稼働状況こそが真の評価対象。",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5HQjg2SjFmSUdCOEwxVGVGUTNuZmkzZGdyd2MzZWVWOHZIdWRMLXNlMHEwcnJXRm5RVjMxMHU3TGhuUQ?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-27",
     "theme": "南鳥島レアアース",
     "score": 7,
@@ -301,6 +431,26 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-27",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "オープンAIモデル開発における米中の競争力比較",
+    "summary": "オープンソースAIモデルの覇権を巡る米中の競争を分析。中国の追い上げに対し、米国がどう優位性を保つかが焦点。",
+    "labo_memo": "AIモデルの覇権は、そのまま次世代インフラの運用効率に直結する。",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6RkFsYlNxaEZUUk5ZTFJTX0xHaUJTSGdFaGZTWFIzNEVUcThDN3lCeV82X3MwTExWM1ZCbGJRc0Rpd1NqMS1LOFFZRUktMFlwZ3E5U2J4TGJ4RFRNZktGMF9tb3ZWWlF3VlNKQnU2eV9PY3RDMmhBck1fZE5GR2pjXzF5aw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "NVIDIAの戦略転換：AIハードウェアの貸出と長期モニタリングへ",
+    "summary": "NVIDIAが単なるチップ販売からAIハードウェアのレンタル・運用監視企業へと転換を図る。継続的な収益源の確保を目指す。",
+    "labo_memo": "ハードウェアの「所有」から「利用」へのシフトは、AIインフラの寡占をさらに加速させる。",
+    "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-26",
     "theme": "核融合",
     "score": 3,
@@ -398,7 +548,8 @@
     "summary": "フュージョンエネルギー（核融合発電）の社会実装に向けて、青森県や六ヶ所村、関連企業が参加する拠点形成推進会議が新たに立ち上げられた。",
     "labo_memo": "次世代インフラとしての実験基盤作りが地方自治体を巻き込んで具体化。",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KRDBGM1lxWjN0M0VRWVRGeVFFTnZOeUU4NFVrcjBTalE3MEhUcV9EbWpDLTZ0WklzbFpQb2o2YXhFMUNfeGZPRWRxQ2NLaXl4dFdfdGFjSlczaHVSaDNF?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-26-nuclear-fusion-commercialization-2026-turning-point"
   },
   {
     "date": "2026-12-26",
@@ -428,6 +579,26 @@
     "summary": "読売新聞が南鳥島沖におけるレアアースの本格的な生産体制の構築に向けた動きを報じた。",
     "labo_memo": "日本が中国依存から脱却するためのサプライチェーン切り離しの一手。",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91Y2s2aWZHS2lTNDRKY0xGZ1dydkpHeWtSaTZETGJ4Nmlld1NUQ2RoWUo0UVgxcjNWODFET003VzZOZUVTYUFVRTJmc0JMdVdHamVSU01Xa2FMbjVqczE1RVlVbw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-26",
+    "theme": "核融合",
+    "score": 3,
+    "title": "データセンターの電力需要と核融合の未来：細田守監督とベンチャーCEOの対談",
+    "summary": "AIデータセンターの膨大な電力需要を解決する手段として、核融合技術への期待と社会実装の課題を議論。未来のインフラとしての核融合の重要性を再確認する内容。",
+    "labo_memo": "エンタメと技術の融合は重要だが、実証フェーズの現実的な進捗を冷静に見極める必要がある。",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RTkQwRFlBY1hnQVl5aHUtdi1MeFF3RU9NNmhkVkxuanNKbUVoQ0tUVVBsamZld2RVVF9yMUVPdFo2SGlmUktTLVdGMVpmUEFfZk9pVWJUcEV0RHlabDVkVEZyRkdJZUVFak1ma3NDa1ZaZnpHQ0E?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-26",
+    "theme": "AI開発",
+    "score": 6,
+    "title": "電力不足に悩むAIデータセンター、2027年にアナログチップの導入が進む見通し",
+    "summary": "AIの膨大な電力消費を抑えるため、2027年には省電力性に優れるアナログチップがデータセンターで本格的に活用される見込みです。",
+    "labo_memo": "AIの電力消費問題に対する現実的な回路レベルの省エネアプローチですね。",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GMG1MUF83ZzljV3JZNFA0TFY5UlUyQUw5cUk0YzF4bms1YlNwNlZIenZKNWFFSVQyOVhyWndNZlk2b1lPSDFKWld3X3JZQWF1YWw4?oc=5",
     "analyzed": false
   },
   {
@@ -720,7 +891,8 @@
     "summary": "日本の核融合産業が米中に後れを取らないための戦略と、2027年の重要性について語られている。",
     "labo_memo": "日本の技術が商用化に向けてどう食い込むか、正念場を迎えています。",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pWDlfMEo4c3ZEM3FHUHRwbV8wSm1oU3EyMnNpOEhkUHJuNjRtbmJDWkdSRkFZal9ycUpNdUZHWUN5LWMzLUZXZ3RIclE?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-26-nuclear-fusion-commercialization-2026-turning-point"
   },
   {
     "date": "2026-12-24",
@@ -1016,7 +1188,8 @@
     "summary": "高温超電導磁石の進化により、トカマク型核融合炉で投入エネルギーを上回る出力（Q＞1）の達成が視野に入る。",
     "labo_memo": "AIデータセンター直結炉の実現に向けた決定的な一歩となるか。",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmNMMmxOUld2elRsTzQzamp0WVZQQ1VwN3lIeWJIUUl1RVQ0RkpOLTREUEVFd1NwWUFZQk91c21IZ1g5Y1AwbV81NHFTYk8xWEZ1QmxxSVB2eHBzSUVCSnUtdlpDeFdGaFB2SGNvQzlTeGNwV2JTSzc5STZ3Z2JpUURIaThtVUU?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-26-nuclear-fusion-commercialization-2026-turning-point"
   },
   {
     "date": "2026-12-23",
@@ -1318,7 +1491,8 @@
     "summary": "日本経済新聞が、近年の技術的・地政学的変化を背景に、核融合発電が商用化に向けて急激に加速していると総括した。",
     "labo_memo": "燃料高騰やAI需要の爆発が、長年停滞していた核融合のタイムラインを強制前倒しさせた。",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHJTZmhWOWRIcm5jSDE4UTdteWZYanpJY0dHdFNTYjVRR0ZfbE9GR3dWaU1oMWVhYkRzcDgwZVpZYUpjMlA5b3RfU2FxMU1sN3ZvQzN6bHVaV1I4WDVmcUh1X1FDcGt6WWZaV3U0eXY2eVJBbDNWSF9QdDBKellzNFd1azU4djQ?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-26-nuclear-fusion-commercialization-2026-turning-point"
   },
   {
     "date": "2026-12-22",
@@ -1555,6 +1729,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-22",
+    "theme": "地政学",
+    "score": 5,
+    "title": "北朝鮮の「現代戦の学校」化とロシアへの軍事協力の深層",
+    "summary": "北朝鮮がロシアへの兵器供給を通じて最新技術や外貨を獲得し、軍事力を強化。東アジアの安保リスクを増大させている。",
+    "labo_memo": "北朝鮮の技術向上は、日本の防衛・エネルギー自給のタイムリミットを物理的に縮める圧力となる。",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQckphQTJfdkFiekF2bUpZalZidHBUTmFfUlF1bjlCZ2s0N3FNb2ZQS3NpdVB4MGdwN1ZkM0p1NlgwZEs3NTNrdnNtTGF3eXljcDZVVXVYdFh3ZmJ6SzZ1OUhld1doS2NFQVFtbnhpWm01djkxamJqdjhta3JtMVZQVA?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-21",
     "theme": "南鳥島レアアース",
     "score": 8,
@@ -1762,7 +1946,8 @@
     "summary": "中国が巨額投資で進める核融合開発において、冷却や材料などの工学的課題と現実的な開発スピードの限界が分析されている。",
     "labo_memo": "安値攻勢の一方で、高度な技術的ボトルネックには中国も苦戦している様子がうかがえる。",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzBJcExlajhYTDV1algxYi02RDl5ZkJQQUppY3VYZG1lejhxU2VHM0Y0NWNqQ3ZLUV82MXgzX2ptWlJjcGUzRDFMRHMyWk1DZHZ0TTFyakRWOTdxbzJ4MFpLY05kRXBuT2VyVjNiLUFqczZNNHAwejV0OGxRUGJxQzQ2U2hweEJsLWp4U3lPZmo0SGJYYm9Kd21ndndPZ29k?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-26-nuclear-fusion-commercialization-2026-turning-point"
   },
   {
     "date": "2026-12-21",
@@ -4032,6 +4217,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-11",
+    "theme": "AI開発",
+    "score": 4,
+    "title": "安価な中国製AIモデルの台頭と米大手への脅威",
+    "summary": "低コストな中国製AIモデルが市場に浸透し、OpenAIやAnthropicなどの米大手モデルに対する競争上の脅威となっている。",
+    "labo_memo": "価格競争で勝負する中国に対し、西側はセキュリティと信頼性で差別化できるかが分水嶺。",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtOXFiMUFLT1JQSGF2WDBoZTRDMG1xYUZMVEhwdm1Mak14QUswQnU0N1hvRlo3ZXFFUFRaTWxDOWliS3RyRW9XZjhNVHQ?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-10",
     "theme": "全固体電池",
     "score": 7,
@@ -6222,6 +6417,16 @@
     "summary": "中国による出国規制の裏にある意図と、半導体製造の要であるTSMCを巡る地政学的リスクを分析する。",
     "labo_memo": "台湾有事は半導体インフラの生死を分ける裏の引き金。日本も無縁ではいられない。",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43TU9jbWZ6bU1VQmd4U0cyRUxQZGtoM3JYUTBtMHVaWmRCX0ZUV09RTnZnLTVSZjk0bjBtS09DNElqRnAwbUp1ZDAxZXdvamZpd2JXRWtwV2tINl8tcXh3?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-09-29",
+    "theme": "AI開発",
+    "score": 7,
+    "title": "AIデータセンターの急増：本当に物理的な建設は間に合うのか",
+    "summary": "コンサルティング大手のベイン・アンド・カンパニーが、AI特需に伴うインフラ建設や電力供給の限界について警鐘を鳴らしています。",
+    "labo_memo": "AI需要と電力・インフラのボトルネックという、まさに次世代インフラの急務を突いた好記事。",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWNvX2lrSDdtMnFwTDUtWUV3WjhUQ2w4d1hmalI3bHA0bUF2MmVMeDFQLVpYMUJIQjg3OXo1dFN1RUZtYll5OHkxUlpSa1FBajRBeVB3N3d5SmpwN0RmempoOV9WdnlzeV9URURzNU93RkhVV1poTmNFdVNkQ2VjNWRReDQyN24wODVNbWRqUUE4V1JmWjFzb0tPNGNDWXJsN2d1dg?oc=5",
     "analyzed": false
   },
   {

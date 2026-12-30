@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-29",
+  "last_pillar_checked": "2026-12-30",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -38,6 +38,10 @@
     {
       "date": "2026-12-29",
       "note": "2026年12月下旬の動向として、核融合炉における複雑なプラズマ制御や膨大なデータ処理において専用半導体チップの不可欠性が改めて指摘されるなど、AIインフラと核融合技術の密接な連動が浮き彫りになっている。"
+    },
+    {
+      "date": "2026-12-30",
+      "note": "2026年12月下旬の動向として、民間核融合ベンチャーによる「Nova-1」の初プラズマ生成成功が報告されるなど、AIデータセンターの膨大な電力需要を支える次世代エネルギーとしての核融合炉の実証ステップが着実に進展している。"
     }
   ],
   "revision_logs_en": [
@@ -68,6 +72,10 @@
     {
       "date": "2026-12-29",
       "note": "In late December 2026, discussions highlighted the critical role of specialized semiconductor chips in managing complex plasma control and massive data processing for fusion reactors, underscoring the tight integration between AI infrastructure and fusion technology."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "As of late December 2026, private nuclear fusion ventures have reported successful initial plasma generation with devices like 'Nova-1', marking steady progress in demonstration steps for fusion reactors as a next-generation energy source to support the massive power demands of AI data centers."
     }
   ],
   "layers_ja": {

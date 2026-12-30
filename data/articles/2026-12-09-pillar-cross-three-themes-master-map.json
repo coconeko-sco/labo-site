@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "source_urls": [],
   "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3",
-  "last_pillar_checked": "2026-12-29",
+  "last_pillar_checked": "2026-12-30",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -47,6 +47,10 @@
     {
       "date": "2026-12-28",
       "note": "2026年12月下旬の最新状況：トヨタ自動車が航続距離1000km超の全固体電池について2027〜2028年の量産化方針を堅持し、政府も南鳥島沖レアアースの2031年度商業生産に向けた本格始動を進めるなど、次世代テクノロジーの社会実装に向けた動きが一段と具体化している。"
+    },
+    {
+      "date": "2026-12-30",
+      "note": "2026年12月下旬の最新状況：民間核融合ベンチャーによる初プラズマ生成成功など技術実証が着実に進む一方、トヨタの全固体電池の実用化・量産化に向けた実行フェーズへの移行が鮮明となり、次世代エネルギーとモビリティの社会実装に向けた動きが一段と加速している。"
     }
   ],
   "revision_logs_en": [
@@ -85,6 +89,10 @@
     {
       "date": "2026-12-28",
       "note": "Update as of late December 2026: Movements toward the societal implementation of next-generation technologies have become increasingly concrete, with Toyota maintaining its policy to mass-produce solid-state batteries with a cruising range of over 1,000 km between 2027 and 2028, and the Japanese government advancing full-scale initiatives toward the commercial production of Minami-Torishima rare earths by fiscal 2031."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Update as of late December 2026: Technical demonstrations continue to make steady progress, such as the successful first plasma generation by a private nuclear fusion venture, while Toyota's shift toward the execution phase for the practical application and mass production of solid-state batteries has become increasingly clear, further accelerating the movement toward the social implementation of next-generation energy and mobility."
     }
   ],
   "layers_ja": {
