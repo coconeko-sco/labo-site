@@ -1,0 +1,561 @@
+{
+  "fetched_at": "2026-12-30T14:34:11.829785+09:00",
+  "date_range": {
+    "start": "2026-12-01",
+    "end": "2026-12-28"
+  },
+  "sites": {
+    "tsunagaro-portal": {
+      "site_url": "sc-domain:tsunagaro-portal.com",
+      "page_prefix": "https://tsunagaro-portal.com/",
+      "summary_28d": {
+        "clicks": 3,
+        "impressions": 16,
+        "ctr_pct": 18.75,
+        "avg_position": 44.6
+      },
+      "top_queries_28d": [],
+      "top_pages_28d": [
+        {
+          "page": "https://tsunagaro-portal.com/",
+          "clicks": 1,
+          "impressions": 3,
+          "ctr_pct": 33.33,
+          "position": 1.3
+        },
+        {
+          "page": "https://tsunagaro-portal.com/about/privacy.html",
+          "clicks": 1,
+          "impressions": 7,
+          "ctr_pct": 14.29,
+          "position": 97.6
+        },
+        {
+          "page": "https://tsunagaro-portal.com/akinai/akinai.html",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr_pct": 100,
+          "position": 9
+        },
+        {
+          "page": "https://tsunagaro-portal.com/about/about.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 2.5
+        },
+        {
+          "page": "https://tsunagaro-portal.com/fukuoka/iizuka/4mini-kahoterasu/gallery2026.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 5
+        },
+        {
+          "page": "https://tsunagaro-portal.com/jobs/jobs.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 4
+        }
+      ]
+    },
+    "tsunagaro-labo": {
+      "site_url": "sc-domain:tsunagaro-portal.com",
+      "page_prefix": "https://labo.tsunagaro-portal.com/",
+      "summary_28d": {
+        "clicks": 0,
+        "impressions": 73,
+        "ctr_pct": 0,
+        "avg_position": 12.4
+      },
+      "top_queries_28d": [
+        {
+          "query": "300 billion yen",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 3
+        },
+        {
+          "query": "iotシステム コイン型電池 システム",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 2
+        },
+        {
+          "query": "site:satou-lab.com",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 1
+        },
+        {
+          "query": "site:www.tsukuba-i-lab.com",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 3
+        },
+        {
+          "query": "全固体電池 周辺機器",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 21
+        },
+        {
+          "query": "全固体電池 開発状況 世界",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 77
+        },
+        {
+          "query": "全固体電池開発状況 世界",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 80
+        }
+      ],
+      "top_pages_28d": [
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-04-nuclear-fusion-helix-kanata-2026/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 1
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 4
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-nuclear-fusion-2030s-death-game/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 14.5
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-fusion-superconducting-coil-supply-chain/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 6.7
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 80
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-rare-earth-self-sufficiency-impact/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 7
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_pct": 0,
+          "position": 56.3
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 29
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-solid-state-toyota-idemitsu-vs-china/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 6
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-09-nuclear-fusion-helix-kanata-2026/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 15.3
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/articles/2026-12-09-pillar-cross-taiwan-deterrence-death-game/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 4.3
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_pct": 0,
+          "position": 3
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 5.5
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-fast-alliance-beryllium-202612/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 6
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 4.3
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-fusion-ai-datacenter-power-timeline/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 7
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 2
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_pct": 0,
+          "position": 17.8
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 1
+        },
+        {
+          "page": "https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 3
+        }
+      ]
+    },
+    "rewire-lab": {
+      "site_url": "sc-domain:rewire-lab.com",
+      "page_prefix": "all",
+      "summary_28d": {
+        "clicks": 8,
+        "impressions": 379,
+        "ctr_pct": 2.11,
+        "avg_position": 13.5
+      },
+      "top_queries_28d": [
+        {
+          "query": "a video",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 7
+        },
+        {
+          "query": "aneros binaural beats",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 11
+        },
+        {
+          "query": "aneros helix syn",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 10
+        },
+        {
+          "query": "artificial stimulation",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 85
+        },
+        {
+          "query": "dildo play",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 8
+        },
+        {
+          "query": "hfdo meaning",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr_pct": 0,
+          "position": 7.6
+        },
+        {
+          "query": "hfo meaning",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_pct": 0,
+          "position": 23
+        },
+        {
+          "query": "hfo sex meaning",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 10
+        },
+        {
+          "query": "hfwo meaning",
+          "clicks": 0,
+          "impressions": 19,
+          "ctr_pct": 0,
+          "position": 6.5
+        },
+        {
+          "query": "hissing prostrate",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 9
+        },
+        {
+          "query": "nipple orgasm hypno",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 5
+        },
+        {
+          "query": "njoy pure wand dimensions",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 24
+        },
+        {
+          "query": "prostate rewiring",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_pct": 0,
+          "position": 8.8
+        },
+        {
+          "query": "pure wand",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 89
+        },
+        {
+          "query": "resensitize",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_pct": 0,
+          "position": 85.4
+        },
+        {
+          "query": "reverse engineering equipment for couples",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_pct": 0,
+          "position": 3.8
+        },
+        {
+          "query": "rewire clinical",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 7
+        },
+        {
+          "query": "rewire lab",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_pct": 0,
+          "position": 5.4
+        },
+        {
+          "query": "rewire labs",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 6.5
+        },
+        {
+          "query": "site reliability engineering equipment for couples",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 4.3
+        }
+      ],
+      "top_pages_28d": [
+        {
+          "page": "https://rewire-lab.com/reset/",
+          "clicks": 2,
+          "impressions": 11,
+          "ctr_pct": 18.18,
+          "position": 4.6
+        },
+        {
+          "page": "http://rewire-lab.com/en/logs/vol-002",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr_pct": 100,
+          "position": 6
+        },
+        {
+          "page": "https://rewire-lab.com/deep-pelvic/prostate-wall.html",
+          "clicks": 1,
+          "impressions": 18,
+          "ctr_pct": 5.56,
+          "position": 21.2
+        },
+        {
+          "page": "https://rewire-lab.com/en/",
+          "clicks": 1,
+          "impressions": 18,
+          "ctr_pct": 5.56,
+          "position": 9.9
+        },
+        {
+          "page": "https://rewire-lab.com/en/glossary/",
+          "clicks": 1,
+          "impressions": 106,
+          "ctr_pct": 0.94,
+          "position": 8.0
+        },
+        {
+          "page": "https://rewire-lab.com/mechanism/",
+          "clicks": 1,
+          "impressions": 3,
+          "ctr_pct": 33.33,
+          "position": 7.3
+        },
+        {
+          "page": "https://rewire-lab.com/toys/prostate-comparison.html",
+          "clicks": 1,
+          "impressions": 2,
+          "ctr_pct": 50.0,
+          "position": 25.5
+        },
+        {
+          "page": "http://rewire-lab.com/advanced/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 36
+        },
+        {
+          "page": "http://rewire-lab.com/deep-pelvic/prostate-wall",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 38
+        },
+        {
+          "page": "http://rewire-lab.com/deep-pelvic/prostate-wall.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_pct": 0,
+          "position": 12.2
+        },
+        {
+          "page": "http://rewire-lab.com/en/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 2
+        },
+        {
+          "page": "http://rewire-lab.com/en/deep-pelvic/prostate-wall",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_pct": 0,
+          "position": 6.9
+        },
+        {
+          "page": "http://rewire-lab.com/en/deep-pelvic/prostate-wall.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_pct": 0,
+          "position": 6.8
+        },
+        {
+          "page": "http://rewire-lab.com/logs/vol-003",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 83
+        },
+        {
+          "page": "http://rewire-lab.com/mechanism/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 6.5
+        },
+        {
+          "page": "https://rewire-lab.com/deep-pelvic/prep-lube.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 9
+        },
+        {
+          "page": "https://rewire-lab.com/en/advanced/",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_pct": 0,
+          "position": 19.4
+        },
+        {
+          "page": "https://rewire-lab.com/en/deep-pelvic/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_pct": 0,
+          "position": 11
+        },
+        {
+          "page": "https://rewire-lab.com/en/deep-pelvic/prep-lube",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_pct": 0,
+          "position": 25.6
+        },
+        {
+          "page": "https://rewire-lab.com/en/deep-pelvic/prep-lube.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 9
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>My Analytics Hub</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --line:#334155; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { padding:16px 20px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+  header h1 { margin:0; font-size:1.15rem; }
+  .updated { font-size:0.8rem; color:var(--muted); }
+  nav { display:flex; gap:6px; padding:12px 20px; overflow-x:auto; border-bottom:1px solid var(--line); background:#111c33; }
+  nav button { background:var(--card); color:var(--text); border:1px solid var(--line); padding:8px 14px; border-radius:8px; cursor:pointer; white-space:nowrap; font-size:0.9rem; }
+  nav button.active { background:var(--accent); color:#0f172a; border-color:var(--accent); font-weight:700; }
+  main { max-width:1200px; margin:0 auto; padding:20px; }
+  .panel { display:none; }
+  .panel.active { display:block; }
+  h2 { margin:0 0 16px; font-size:1.25rem; }
+  h3 { margin:0 0 12px; font-size:1rem; color:var(--accent); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin-bottom:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .card .label { font-size:0.78rem; color:var(--muted); }
+  .card .val { font-size:1.45rem; font-weight:700; margin:4px 0; }
+  .card .sub { font-size:0.78rem; color:var(--muted); }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:16px; margin-bottom:16px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .audit-box { border-color:#0284c7; background:linear-gradient(180deg, #172554 0%, #1e293b 100%); }
+  .audit-text { white-space:pre-wrap; font-size:0.92rem; line-height:1.7; }
+  .delta { font-size:0.75rem; font-weight:700; padding:2px 6px; border-radius:999px; vertical-align:middle; }
+  .delta.up { background:#064e3b; color:#6ee7b7; }
+  .delta.down { background:#7f1d1d; color:#fca5a5; }
+  .delta.flat { background:#334155; color:#cbd5e1; }
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:0.86rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; white-space:nowrap; }
+  code { color:#7dd3fc; word-break:break-all; font-size:0.82rem; }
+  .sub-title { font-size:0.76rem; color:var(--muted); margin-top:4px; }
+  a { color:#7dd3fc; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .bars { display:flex; flex-direction:column; gap:8px; }
+  .bar-row { display:grid; grid-template-columns:46px 1fr 110px; align-items:center; gap:8px; font-size:0.82rem; }
+  .bar-track { background:#0f172a; height:14px; border-radius:7px; overflow:hidden; }
+  .bar-fill { background:var(--accent); height:100%; border-radius:7px; }
+  .bar-val { text-align:right; color:var(--muted); white-space:nowrap; }
+  .big-stat { font-size:1.25rem; font-weight:700; margin:4px 0; }
+  .big-stat span { font-size:0.85rem; color:var(--muted); font-weight:400; }
+  .empty { color:var(--muted); font-size:0.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>My Analytics Hub</h1>
+  <div class="updated">更新: 2026-12-30 14:34 JST</div>
+</header>
+<nav>
+  <button class="active" data-tab="overview">全体サマリー</button>
+  <button data-tab="tsunagaro-portal">ポータル</button>
+  <button data-tab="tsunagaro-labo">ラボ</button>
+  <button data-tab="rewire-lab">RW</button>
+  <button data-tab="note">note</button>
+  <button data-tab="kakuyomu">カクヨム</button>
+</nav>
+<main>
+  
+    <section class="panel active" id="tab-overview">
+      <div class="box audit-box">
+        <h3>🤖 Gemini 日次監査レポート</h3>
+        <div class="audit-text">【全体所感】
+- つながろポータルは、バイクイベント関連（カホテラス2026/2027）がPVの大部分を牽引し、単日ユーザー数173・PV507と強力な集客力を発揮。
+- Rewire-Labはユーザー数104を記録し、トップページおよび「深層骨盤ラボ」などの専門コンテンツが順調に閲覧されている。
+- つながろラボはユーザー9名と少いものの、PVは210と高く、網羅年表や相関図などの深掘りコンテンツが関心を集めている。
+- noteはフォロワー9名・記事52本・総スキ数198と安定。カクヨムはデータ未稼働。
+
+【注目ポイント・チャンス】
+- つながろポータルでは「2027年開催情報」および「2026年ギャラリー」への回遊が高く、イベント情報の需要が明確。
+- つながろラボでは「全固体電池」や「IoTシステム」関連の検索クエリが発生しており、先端技術・地政学テーマのSEO流入拡大の萌芽が見られる。
+- Rewire-Labでは「hfo meaning」や特殊な器具・生理学関連の海外・専門クエリが複数確認され、ニッチな検索ニーズを確実に捉えている。
+
+【今日のおすすめアクション】
+- つながろポータル：カホテラス関連記事の導線を強化し、2026年アーカイブから2027年最新情報へのスムーズな回遊を促す。
+- つながろラボ：全固体電池や相関図の記事群に対し、内部リンクや関連記事の充実を図り検索順位の底上げを狙う。
+- Rewire-Lab：流入が見られる深層骨盤筋・海外ログ観測室のキーワードに関連した、専門性の高い検証データを追加する。</div><div class="sub-title">Model: gemini-3.5-flash-lite</div>
+      </div>
+      <div class="box">
+        <h3>Web 3サイト一覧（過去28日 / 初回記録（次回から前日比表示））</h3>
+        <div class="table-wrap"><table><thead><tr><th>サイト</th><th>ユーザー</th><th>PV</th><th>平均滞在</th><th>GSCクリック</th><th>GSC表示</th><th>平均順位</th></tr></thead><tbody><tr><td><strong>つながろポータル</strong></td><td>173</td><td>507</td><td>65.4秒</td><td>3</td><td>16</td><td>44.6位</td></tr><tr><td><strong>つながろラボ</strong></td><td>9</td><td>210</td><td>607.3秒</td><td>0</td><td>73</td><td>12.4位</td></tr><tr><td><strong>RW</strong></td><td>104</td><td>259</td><td>26.4秒</td><td>8</td><td>379</td><td>13.5位</td></tr></tbody></table></div>
+      </div>
+      <div class="grid-2">
+        <div class="box">
+          <h3>note</h3>
+          <p class="big-stat">198 <span>総スキ</span> / 9 <span>フォロワー</span> (52記事)</p>
+        </div>
+        <div class="box">
+          <h3>カクヨム</h3>
+          <p class="big-stat">0 <span>累計PV</span> / ★0 / 0 <span>フォロー</span></p>
+        </div>
+      </div>
+    </section>
+    
+  
+    <section class="panel" id="tab-tsunagaro-portal">
+      <h2>つながろポータル (tsunagaro-portal.com)</h2>
+      
+    <div class="cards">
+      <div class="card"><div class="label">GA4 ユーザー (28日)</div><div class="val">173</div><div class="sub">新規 163</div></div>
+      <div class="card"><div class="label">GA4 PV (28日)</div><div class="val">507</div><div class="sub">セッション 271</div></div>
+      <div class="card"><div class="label">平均滞在時間</div><div class="val">65.4秒</div><div class="sub">イベント 1420</div></div>
+      <div class="card"><div class="label">GSC クリック (28日)</div><div class="val">3</div><div class="sub">表示 16 / CTR 18.75%</div></div>
+      <div class="card"><div class="label">GSC 平均順位</div><div class="val">44.6位</div><div class="sub">2日前までの28日</div></div>
+    </div>
+    
+      <div class="grid-2">
+        <div class="box"><h3>直近7日間の推移 (GA4)</h3><div class="bars"><div class="bar-row"><span class="bar-date">12/23</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span class="bar-val">5 PV / 4人</span></div><div class="bar-row"><span class="bar-date">12/24</span><div class="bar-track"><div class="bar-fill" style="width:4%"></div></div><span class="bar-val">15 PV / 4人</span></div><div class="bar-row"><span class="bar-date">12/25</span><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div><span class="bar-val">27 PV / 6人</span></div><div class="bar-row"><span class="bar-date">12/27</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">304 PV / 145人</span></div><div class="bar-row"><span class="bar-date">12/28</span><div class="bar-track"><div class="bar-fill" style="width:6%"></div></div><span class="bar-val">19 PV / 6人</span></div><div class="bar-row"><span class="bar-date">12/29</span><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div><span class="bar-val">27 PV / 6人</span></div></div></div>
+        <div class="box"><h3>流入チャネル (GA4 / 28日)</h3><div class="table-wrap"><table><thead><tr><th>チャネル</th><th>セッション</th><th>ユーザー</th></tr></thead><tbody><tr><td>Direct</td><td>258</td><td>166</td></tr><tr><td>Organic Social</td><td>5</td><td>4</td></tr><tr><td>AI Assistant</td><td>3</td><td>0</td></tr><tr><td>Organic Search</td><td>3</td><td>3</td></tr><tr><td>Referral</td><td>2</td><td>1</td></tr></tbody></table></div></div>
+      </div>
+      <div class="box"><h3>人気ページ 上位15 (GA4 / 28日)</h3><div class="table-wrap"><table><thead><tr><th>ページ</th><th>PV</th><th>ユーザー</th></tr></thead><tbody><tr><td><code>/fukuoka/iizuka/4mini-kahoterasu/</code><div class="sub-title">4MINI BIKE MEETING IN カホテラス #6（2027） | つながろ</div></td><td>262</td><td>140</td></tr><tr><td><code>/fukuoka/iizuka/4mini-kahoterasu/gallery2026.html</code><div class="sub-title">PHOTO GALLERY | 4MINI BIKE MEETING IN 2026 | つながろ</div></td><td>133</td><td>68</td></tr><tr><td><code>/fukuoka/iizuka/4mini-kahoterasu/</code><div class="sub-title">4MINI BIKE MEETING IN 2026 | つながろ</div></td><td>40</td><td>3</td></tr><tr><td><code>/fukuoka/iizuka/4mini-kahoterasu/draft2027.html</code><div class="sub-title">4MINI BIKE MEETING IN カホテラス #6（2027） | つながろ</div></td><td>34</td><td>3</td></tr><tr><td><code>/</code><div class="sub-title">つながろ - 地域を選ぶ</div></td><td>16</td><td>14</td></tr><tr><td><code>/fukuoka/iizuka/4mini-kahoterasu/index.html</code><div class="sub-title">4MINI BIKE MEETING IN カホテラス #6（2027） | つながろ</div></td><td>13</td><td>6</td></tr><tr><td><code>/fukuoka/iizuka/4mini-kahoterasu/index.html</code><div class="sub-title">4MINI BIKE MEETING IN 2026 | つながろ</div></td><td>7</td><td>5</td></tr><tr><td><code>/about/privacy.html</code><div class="sub-title">プライバシーポリシー - つながろ</div></td><td>1</td><td>1</td></tr><tr><td><code>/akinai/akinai.html</code><div class="sub-title">つながろ あきない | つながろ</div></td><td>1</td><td>1</td></tr></tbody></table></div></div>
+      <div class="grid-2">
+        <div class="box"><h3>検索クエリ 上位20 (GSC / 28日)</h3><p class="empty">データがありません</p></div>
+        <div class="box"><h3>検索流入ページ 上位20 (GSC / 28日)</h3><div class="table-wrap"><table><thead><tr><th>URL</th><th>クリック</th><th>表示</th><th>順位</th></tr></thead><tbody><tr><td><code>https://tsunagaro-portal.com/</code></td><td>1</td><td>3</td><td>1.3位</td></tr><tr><td><code>https://tsunagaro-portal.com/about/privacy.html</code></td><td>1</td><td>7</td><td>97.6位</td></tr><tr><td><code>https://tsunagaro-portal.com/akinai/akinai.html</code></td><td>1</td><td>1</td><td>9位</td></tr><tr><td><code>https://tsunagaro-portal.com/about/about.html</code></td><td>0</td><td>2</td><td>2.5位</td></tr><tr><td><code>https://tsunagaro-portal.com/fukuoka/iizuka/4mini-kahoterasu/gallery2026.html</code></td><td>0</td><td>1</td><td>5位</td></tr><tr><td><code>https://tsunagaro-portal.com/jobs/jobs.html</code></td><td>0</td><td>2</td><td>4位</td></tr></tbody></table></div></div>
+      </div>
+    </section>
+    
+  
+    <section class="panel" id="tab-tsunagaro-labo">
+      <h2>つながろラボ (labo.tsunagaro-portal.com)</h2>
+      
+    <div class="cards">
+      <div class="card"><div class="label">GA4 ユーザー (28日)</div><div class="val">9</div><div class="sub">新規 6</div></div>
+      <div class="card"><div class="label">GA4 PV (28日)</div><div class="val">210</div><div class="sub">セッション 38</div></div>
+      <div class="card"><div class="label">平均滞在時間</div><div class="val">607.3秒</div><div class="sub">イベント 468</div></div>
+      <div class="card"><div class="label">GSC クリック (28日)</div><div class="val">0</div><div class="sub">表示 73 / CTR 0%</div></div>
+      <div class="card"><div class="label">GSC 平均順位</div><div class="val">12.4位</div><div class="sub">2日前までの28日</div></div>
+    </div>
+    
+      <div class="grid-2">
+        <div class="box"><h3>直近7日間の推移 (GA4)</h3><div class="bars"><div class="bar-row"><span class="bar-date">12/23</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">7 PV / 1人</span></div><div class="bar-row"><span class="bar-date">12/24</span><div class="bar-track"><div class="bar-fill" style="width:14%"></div></div><span class="bar-val">1 PV / 1人</span></div><div class="bar-row"><span class="bar-date">12/28</span><div class="bar-track"><div class="bar-fill" style="width:28%"></div></div><span class="bar-val">2 PV / 1人</span></div><div class="bar-row"><span class="bar-date">12/29</span><div class="bar-track"><div class="bar-fill" style="width:42%"></div></div><span class="bar-val">3 PV / 3人</span></div></div></div>
+        <div class="box"><h3>流入チャネル (GA4 / 28日)</h3><div class="table-wrap"><table><thead><tr><th>チャネル</th><th>セッション</th><th>ユーザー</th></tr></thead><tbody><tr><td>Direct</td><td>20</td><td>7</td></tr><tr><td>Referral</td><td>9</td><td>1</td></tr><tr><td>Organic Search</td><td>6</td><td>1</td></tr><tr><td>AI Assistant</td><td>3</td><td>1</td></tr></tbody></table></div></div>
+      </div>
+      <div class="box"><h3>人気ページ 上位15 (GA4 / 28日)</h3><div class="table-wrap"><table><thead><tr><th>ページ</th><th>PV</th><th>ユーザー</th></tr></thead><tbody><tr><td><code>/</code><div class="sub-title">トップ | つながろ LABO</div></td><td>112</td><td>9</td></tr><tr><td><code>/vault/</code><div class="sub-title">網羅年表 (Fact Vault) | つながろ LABO</div></td><td>24</td><td>3</td></tr><tr><td><code>/map/</code><div class="sub-title">全体相関図 | つながろ LABO</div></td><td>18</td><td>3</td></tr><tr><td><code>/articles/2026-12-09-pillar-cross-three-themes-master-map/</code><div class="sub-title">なぜ3大テーマは「1つの話」なのか：核融合×南鳥島レアアース×全固体電池の全体相関図 | つながろ LABO</div></td><td>12</td><td>3</td></tr><tr><td><code>/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/</code><div class="sub-title">「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地 | つながろ LABO</div></td><td>7</td><td>2</td></tr><tr><td><code>/articles/2026-12-10-solid-state-battery-patent-and-structure/</code><div class="sub-title">特許の要塞と「加圧ゼロ」の衝撃：全固体電池を巡る日中知財覇権と現場の逆転劇 | つながろ LABO</div></td><td>5</td><td>1</td></tr><tr><td><code>/articles/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution/</code><div class="sub-title">CO2の「万能レゴブロック」化と人工ガソリン・食の革命：作れるもの／作れないものの二極化 | つながろ LABO</div></td><td>3</td><td>1</td></tr><tr><td><code>/articles/2026-12-09-pillar-cross-taiwan-deterrence-death-game/</code><div class="sub-title">台湾有事の「確率低下」逆転仮説：核融合・AIデスゲームとシリコンの盾のリアル | つながろ LABO</div></td><td>3</td><td>2</td></tr><tr><td><code>/articles/2026-12-19-nuclear-fusion-ai-acceleration-202612/</code><div class="sub-title">AIが前倒しする核融合のタイムライン：米研究所のブレイクスルーと国家間競争の現実 | つながろ LABO</div></td><td>3</td><td>1</td></tr><tr><td><code>/en/</code><div class="sub-title">Top | TSUNAGARO LABO</div></td><td>3</td><td>1</td></tr><tr><td><code>/privacy/</code><div class="sub-title">プライバシーポリシー | つながろ LABO</div></td><td>3</td><td>1</td></tr><tr><td><code>/articles/2026-10-16-kyushu-silicon-shield-2026/</code><div class="sub-title">熊本TSMC「3ナノ全面転換」の真意：シリコンの盾が九州を「要塞」に変える日 | つながろ LABO</div></td><td>2</td><td>1</td></tr><tr><td><code>/articles/2026-12-08-minamitorishima-rare-earth-refining-hub/</code><div class="sub-title">南鳥島レアアース開発と「精錬の罠」：中国への依存を脱却する九州ルートの現実 | つながろ LABO</div></td><td>2</td><td>1</td></tr><tr><td><code>/articles/2026-12-09-pillar-cross-kyushu-decoupling-fortress/</code><div class="sub-title">九州「完全デカップリング要塞」計画：熊本・大牟田・宗像周辺のインフラと衣食住はどう書き換わるか | つながろ LABO</div></td><td>2</td><td>1</td></tr><tr><td><code>/terms/</code><div class="sub-title">利用規約 | つながろ LABO</div></td><td>2</td><td>1</td></tr></tbody></table></div></div>
+      <div class="grid-2">
+        <div class="box"><h3>検索クエリ 上位20 (GSC / 28日)</h3><div class="table-wrap"><table><thead><tr><th>検索クエリ</th><th>クリック</th><th>表示</th><th>CTR</th><th>順位</th></tr></thead><tbody><tr><td>300 billion yen</td><td>0</td><td>1</td><td>0%</td><td>3位</td></tr><tr><td>iotシステム コイン型電池 システム</td><td>0</td><td>1</td><td>0%</td><td>2位</td></tr><tr><td>site:satou-lab.com</td><td>0</td><td>1</td><td>0%</td><td>1位</td></tr><tr><td>site:www.tsukuba-i-lab.com</td><td>0</td><td>1</td><td>0%</td><td>3位</td></tr><tr><td>全固体電池 周辺機器</td><td>0</td><td>1</td><td>0%</td><td>21位</td></tr><tr><td>全固体電池 開発状況 世界</td><td>0</td><td>1</td><td>0%</td><td>77位</td></tr><tr><td>全固体電池開発状況 世界</td><td>0</td><td>1</td><td>0%</td><td>80位</td></tr></tbody></table></div></div>
+        <div class="box"><h3>検索流入ページ 上位20 (GSC / 28日)</h3><div class="table-wrap"><table><thead><tr><th>URL</th><th>クリック</th><th>表示</th><th>順位</th></tr></thead><tbody><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-04-nuclear-fusion-helix-kanata-2026/</code></td><td>0</td><td>1</td><td>1位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/</code></td><td>0</td><td>1</td><td>4位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-nuclear-fusion-2030s-death-game/</code></td><td>0</td><td>2</td><td>14.5位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-fusion-superconducting-coil-supply-chain/</code></td><td>0</td><td>3</td><td>6.7位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/</code></td><td>0</td><td>1</td><td>80位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-rare-earth-self-sufficiency-impact/</code></td><td>0</td><td>1</td><td>7位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/</code></td><td>0</td><td>6</td><td>56.3位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/</code></td><td>0</td><td>1</td><td>29位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-08-pillar-solid-state-toyota-idemitsu-vs-china/</code></td><td>0</td><td>1</td><td>6位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-09-nuclear-fusion-helix-kanata-2026/</code></td><td>0</td><td>3</td><td>15.3位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/articles/2026-12-09-pillar-cross-taiwan-deterrence-death-game/</code></td><td>0</td><td>3</td><td>4.3位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/</code></td><td>0</td><td>4</td><td>3位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-04-fusion-energy-57-companies-alliance-202612/</code></td><td>0</td><td>2</td><td>5.5位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-fast-alliance-beryllium-202612/</code></td><td>0</td><td>3</td><td>6位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-minamitorishima-rare-earth-3000oku-202612/</code></td><td>0</td><td>3</td><td>4.3位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-fusion-ai-datacenter-power-timeline/</code></td><td>0</td><td>1</td><td>7位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-fusion-tokamak-vs-helical-vs-laser/</code></td><td>0</td><td>2</td><td>2位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-rare-earth-china-refining-bottleneck/</code></td><td>0</td><td>4</td><td>17.8位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-solid-state-beyond-ev-drones-robots/</code></td><td>0</td><td>1</td><td>1位</td></tr><tr><td><code>https://labo.tsunagaro-portal.com/en/articles/2026-12-08-pillar-solid-state-sulfide-vs-oxide/</code></td><td>0</td><td>1</td><td>3位</td></tr></tbody></table></div></div>
+      </div>
+    </section>
+    
+  
+    <section class="panel" id="tab-rewire-lab">
+      <h2>Rewire-Lab</h2>
+      
+    <div class="cards">
+      <div class="card"><div class="label">GA4 ユーザー (28日)</div><div class="val">104</div><div class="sub">新規 105</div></div>
+      <div class="card"><div class="label">GA4 PV (28日)</div><div class="val">259</div><div class="sub">セッション 118</div></div>
+      <div class="card"><div class="label">平均滞在時間</div><div class="val">26.4秒</div><div class="sub">イベント 827</div></div>
+      <div class="card"><div class="label">GSC クリック (28日)</div><div class="val">8</div><div class="sub">表示 379 / CTR 2.11%</div></div>
+      <div class="card"><div class="label">GSC 平均順位</div><div class="val">13.5位</div><div class="sub">2日前までの28日</div></div>
+    </div>
+    
+      <div class="grid-2">
+        <div class="box"><h3>直近7日間の推移 (GA4)</h3><div class="bars"><div class="bar-row"><span class="bar-date">12/23</span><div class="bar-track"><div class="bar-fill" style="width:6%"></div></div><span class="bar-val">2 PV / 2人</span></div><div class="bar-row"><span class="bar-date">12/24</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span class="bar-val">1 PV / 1人</span></div><div class="bar-row"><span class="bar-date">12/25</span><div class="bar-track"><div class="bar-fill" style="width:10%"></div></div><span class="bar-val">3 PV / 3人</span></div><div class="bar-row"><span class="bar-date">12/26</span><div class="bar-track"><div class="bar-fill" style="width:20%"></div></div><span class="bar-val">6 PV / 4人</span></div><div class="bar-row"><span class="bar-date">12/27</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">30 PV / 4人</span></div><div class="bar-row"><span class="bar-date">12/28</span><div class="bar-track"><div class="bar-fill" style="width:70%"></div></div><span class="bar-val">21 PV / 5人</span></div><div class="bar-row"><span class="bar-date">12/29</span><div class="bar-track"><div class="bar-fill" style="width:66%"></div></div><span class="bar-val">20 PV / 2人</span></div><div class="bar-row"><span class="bar-date">12/30</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span class="bar-val">1 PV / 1人</span></div></div></div>
+        <div class="box"><h3>流入チャネル (GA4 / 28日)</h3><div class="table-wrap"><table><thead><tr><th>チャネル</th><th>セッション</th><th>ユーザー</th></tr></thead><tbody><tr><td>Direct</td><td>110</td><td>96</td></tr><tr><td>Organic Search</td><td>8</td><td>8</td></tr></tbody></table></div></div>
+      </div>
+      <div class="box"><h3>人気ページ 上位15 (GA4 / 28日)</h3><div class="table-wrap"><table><thead><tr><th>ページ</th><th>PV</th><th>ユーザー</th></tr></thead><tbody><tr><td><code>/</code><div class="sub-title">Rewire-Lab | 神経・骨盤底筋・感覚再配線のデータ検証ラボ | Rewire-Lab</div></td><td>105</td><td>81</td></tr><tr><td><code>/deep-pelvic/</code><div class="sub-title">アナル・深層骨盤ラボ（Deep Pelvic &amp; Anal） | Rewire-Lab</div></td><td>9</td><td>4</td></tr><tr><td><code>/logs/</code><div class="sub-title">海外ログ観測室（ジャンル横断ダイジェスト） | Rewire-Lab</div></td><td>9</td><td>1</td></tr><tr><td><code>/toys/</code><div class="sub-title">器具・製品・技術（Hardware Lab） | Rewire-Lab</div></td><td>9</td><td>1</td></tr><tr><td><code>/deep-pelvic/prostate-wall</code><div class="sub-title">前立腺開発で「動かない・痛い・尿意が出る」原因と突破データ | Rewire-Lab</div></td><td>8</td><td>3</td></tr><tr><td><code>/female/</code><div class="sub-title">女性の性感・オーガズム（Female Sexuality） | Rewire-Lab</div></td><td>8</td><td>2</td></tr><tr><td><code>/male/</code><div class="sub-title">男性の性感・オーガズム（Male Sexuality） | Rewire-Lab</div></td><td>8</td><td>1</td></tr><tr><td><code>/toys/aneros-helix</code><div class="sub-title">Aneros Helix Syn V 検証カルテ：公式仕様 vs 数千件のコミュニティ実態 | Rewire-Lab</div></td><td>8</td><td>3</td></tr><tr><td><code>/advanced/</code><div class="sub-title">非接触・催眠・高度感覚領域（Advanced Neuro） | Rewire-Lab</div></td><td>7</td><td>4</td></tr><tr><td><code>/experiences/</code><div class="sub-title">性的な嗜好・体験・文化（Experiences &amp; Culture） | Rewire-Lab</div></td><td>7</td><td>1</td></tr><tr><td><code>/toys/</code><div class="sub-title">器具工学・スペック比較データベース（Hardware Lab） | Rewire-Lab</div></td><td>7</td><td>2</td></tr><tr><td><code>/en/</code><div class="sub-title">Rewire-Lab | Data-Driven Neuro &amp; Pelvic Rewiring Lab | Rewire-Lab</div></td><td>6</td><td>5</td></tr><tr><td><code>/reset/</code><div class="sub-title">感度リセット・刺激コントロール（Sensitivity Reset） | Rewire-Lab</div></td><td>6</td><td>5</td></tr><tr><td><code>/</code><div class="sub-title">Rewire-Lab｜データと一次資料で解き明かす神経・感覚開発アーカイブ | Rewire-Lab</div></td><td>5</td><td>4</td></tr><tr><td><code>/gap/</code><div class="sub-title">男女の不満・すれ違い（Gender Gap） | Rewire-Lab</div></td><td>5</td><td>1</td></tr></tbody></table></div></div>
+      <div class="grid-2">
+        <div class="box"><h3>検索クエリ 上位20 (GSC / 28日)</h3><div class="table-wrap"><table><thead><tr><th>検索クエリ</th><th>クリック</th><th>表示</th><th>CTR</th><th>順位</th></tr></thead><tbody><tr><td>a video</td><td>0</td><td>1</td><td>0%</td><td>7位</td></tr><tr><td>aneros binaural beats</td><td>0</td><td>1</td><td>0%</td><td>11位</td></tr><tr><td>aneros helix syn</td><td>0</td><td>1</td><td>0%</td><td>10位</td></tr><tr><td>artificial stimulation</td><td>0</td><td>1</td><td>0%</td><td>85位</td></tr><tr><td>dildo play</td><td>0</td><td>1</td><td>0%</td><td>8位</td></tr><tr><td>hfdo meaning</td><td>0</td><td>14</td><td>0%</td><td>7.6位</td></tr><tr><td>hfo meaning</td><td>0</td><td>6</td><td>0%</td><td>23位</td></tr><tr><td>hfo sex meaning</td><td>0</td><td>1</td><td>0%</td><td>10位</td></tr><tr><td>hfwo meaning</td><td>0</td><td>19</td><td>0%</td><td>6.5位</td></tr><tr><td>hissing prostrate</td><td>0</td><td>1</td><td>0%</td><td>9位</td></tr><tr><td>nipple orgasm hypno</td><td>0</td><td>2</td><td>0%</td><td>5位</td></tr><tr><td>njoy pure wand dimensions</td><td>0</td><td>1</td><td>0%</td><td>24位</td></tr><tr><td>prostate rewiring</td><td>0</td><td>8</td><td>0%</td><td>8.8位</td></tr><tr><td>pure wand</td><td>0</td><td>1</td><td>0%</td><td>89位</td></tr><tr><td>resensitize</td><td>0</td><td>13</td><td>0%</td><td>85.4位</td></tr><tr><td>reverse engineering equipment for couples</td><td>0</td><td>31</td><td>0%</td><td>3.8位</td></tr><tr><td>rewire clinical</td><td>0</td><td>1</td><td>0%</td><td>7位</td></tr><tr><td>rewire lab</td><td>0</td><td>5</td><td>0%</td><td>5.4位</td></tr><tr><td>rewire labs</td><td>0</td><td>2</td><td>0%</td><td>6.5位</td></tr><tr><td>site reliability engineering equipment for couples</td><td>0</td><td>3</td><td>0%</td><td>4.3位</td></tr></tbody></table></div></div>
+        <div class="box"><h3>検索流入ページ 上位20 (GSC / 28日)</h3><div class="table-wrap"><table><thead><tr><th>URL</th><th>クリック</th><th>表示</th><th>順位</th></tr></thead><tbody><tr><td><code>https://rewire-lab.com/reset/</code></td><td>2</td><td>11</td><td>4.6位</td></tr><tr><td><code>http://rewire-lab.com/en/logs/vol-002</code></td><td>1</td><td>1</td><td>6位</td></tr><tr><td><code>https://rewire-lab.com/deep-pelvic/prostate-wall.html</code></td><td>1</td><td>18</td><td>21.2位</td></tr><tr><td><code>https://rewire-lab.com/en/</code></td><td>1</td><td>18</td><td>9.9位</td></tr><tr><td><code>https://rewire-lab.com/en/glossary/</code></td><td>1</td><td>106</td><td>8.0位</td></tr><tr><td><code>https://rewire-lab.com/mechanism/</code></td><td>1</td><td>3</td><td>7.3位</td></tr><tr><td><code>https://rewire-lab.com/toys/prostate-comparison.html</code></td><td>1</td><td>2</td><td>25.5位</td></tr><tr><td><code>http://rewire-lab.com/advanced/</code></td><td>0</td><td>1</td><td>36位</td></tr><tr><td><code>http://rewire-lab.com/deep-pelvic/prostate-wall</code></td><td>0</td><td>3</td><td>38位</td></tr><tr><td><code>http://rewire-lab.com/deep-pelvic/prostate-wall.html</code></td><td>0</td><td>4</td><td>12.2位</td></tr><tr><td><code>http://rewire-lab.com/en/</code></td><td>0</td><td>1</td><td>2位</td></tr><tr><td><code>http://rewire-lab.com/en/deep-pelvic/prostate-wall</code></td><td>0</td><td>7</td><td>6.9位</td></tr><tr><td><code>http://rewire-lab.com/en/deep-pelvic/prostate-wall.html</code></td><td>0</td><td>6</td><td>6.8位</td></tr><tr><td><code>http://rewire-lab.com/logs/vol-003</code></td><td>0</td><td>1</td><td>83位</td></tr><tr><td><code>http://rewire-lab.com/mechanism/</code></td><td>0</td><td>2</td><td>6.5位</td></tr><tr><td><code>https://rewire-lab.com/deep-pelvic/prep-lube.html</code></td><td>0</td><td>2</td><td>9位</td></tr><tr><td><code>https://rewire-lab.com/en/advanced/</code></td><td>0</td><td>11</td><td>19.4位</td></tr><tr><td><code>https://rewire-lab.com/en/deep-pelvic/</code></td><td>0</td><td>5</td><td>11位</td></tr><tr><td><code>https://rewire-lab.com/en/deep-pelvic/prep-lube</code></td><td>0</td><td>9</td><td>25.6位</td></tr><tr><td><code>https://rewire-lab.com/en/deep-pelvic/prep-lube.html</code></td><td>0</td><td>1</td><td>9位</td></tr></tbody></table></div></div>
+      </div>
+    </section>
+    
+  <section class="panel" id="tab-note"><h2>note: ココネコ (@monyoriita)</h2>
+        <div class="cards">
+          <div class="card"><div class="label">フォロワー</div><div class="val">9</div></div>
+          <div class="card"><div class="label">記事数</div><div class="val">52</div></div>
+          <div class="card"><div class="label">総スキ数</div><div class="val">198</div></div>
+        </div>
+        <div class="box"><h3>スキ数 上位記事</h3><div class="table-wrap"><table><thead><tr><th>タイトル</th><th>スキ</th><th>公開日</th></tr></thead><tbody><tr><td><a href="https://note.com/monyoriita/n/n57ab2ac8a1da" target="_blank" rel="noopener">back number「ブルーアンバー」が別格すぎた。ChatGPTと本気で歌詞を考察した結果</a></td><td>17</td><td>2025-04-28</td></tr><tr><td><a href="https://note.com/monyoriita/n/n8f3b10cf3cb6" target="_blank" rel="noopener">本当に伝えたいことは、noteじゃ埋もれる</a></td><td>16</td><td>2025-05-17</td></tr><tr><td><a href="https://note.com/monyoriita/n/nfbdda29e16bc" target="_blank" rel="noopener">家を買う！ブリーダーの始まり｜2014年の記録より</a></td><td>10</td><td>2025-05-19</td></tr><tr><td><a href="https://note.com/monyoriita/n/n0e6fd449977a" target="_blank" rel="noopener">シャウエッセン vs アルトバイエルン 我が家6人の最終決定</a></td><td>10</td><td>2025-05-07</td></tr><tr><td><a href="https://note.com/monyoriita/n/n35b7bce9c0d3" target="_blank" rel="noopener">ネコ取扱説明書｜猫の爪切りに、実はニッパーがおすすめです</a></td><td>9</td><td>2025-05-20</td></tr><tr><td><a href="https://note.com/monyoriita/n/n4c3884cb0d63" target="_blank" rel="noopener">AIが“考える”ようになったとき、人間は終わらないかもしれない</a></td><td>9</td><td>2025-05-18</td></tr><tr><td><a href="https://note.com/monyoriita/n/na80af15fd9a5" target="_blank" rel="noopener">これは、ちょっと変わった救済ノートです。</a></td><td>8</td><td>2025-05-24</td></tr><tr><td><a href="https://note.com/monyoriita/n/n3ae558a20fcb" target="_blank" rel="noopener">ネコ取扱説明書｜お風呂の後は乾燥機。長毛猫のリアルケア手順</a></td><td>8</td><td>2025-05-16</td></tr><tr><td><a href="https://note.com/monyoriita/n/n41e354868008" target="_blank" rel="noopener">女は男のケツを見ている</a></td><td>8</td><td>2025-05-02</td></tr><tr><td><a href="https://note.com/monyoriita/n/n8b28ea466e45" target="_blank" rel="noopener">キャットフードの選び方に悩んだら｜ネコ取扱説明書：うちのごはん体験記</a></td><td>6</td><td>2025-05-23</td></tr><tr><td><a href="https://note.com/monyoriita/n/n3bb6f4d7201f" target="_blank" rel="noopener">「きっとうまくいく」って、あの歌がそっと背中を押してくれた──清水翔太『Cherish』考察と感想</a></td><td>6</td><td>2025-05-12</td></tr><tr><td><a href="https://note.com/monyoriita/n/ncedb0cbb5074" target="_blank" rel="noopener">「安くして」は魔法の言葉じゃない。だけど、効くときがある。</a></td><td>6</td><td>2025-05-09</td></tr><tr><td><a href="https://note.com/monyoriita/n/n7b124155a26f" target="_blank" rel="noopener">明晰夢体験記【第4回】途中から入った明晰夢。そして、次の目的地へ</a></td><td>5</td><td>2025-05-10</td></tr><tr><td><a href="https://note.com/monyoriita/n/n98c275c82766" target="_blank" rel="noopener">検索はできる。でもChatGPTには触れない人たち</a></td><td>5</td><td>2025-05-06</td></tr><tr><td><a href="https://note.com/monyoriita/n/n8a5933b09229" target="_blank" rel="noopener">【家コン企画 第0話】はじめます。筑豊の自宅で合コンを作る企画、まだ何も始まってない話</a></td><td>5</td><td>2025-05-05</td></tr></tbody></table></div></div></section>
+  <section class="panel" id="tab-kakuyomu"><h2>カクヨム: yuppa- (@yuppa-)</h2>
+        <div class="cards">
+          <div class="card"><div class="label">累計PV</div><div class="val">0</div></div>
+          <div class="card"><div class="label">★合計</div><div class="val">0</div></div>
+          <div class="card"><div class="label">作品フォロー合計</div><div class="val">0</div></div>
+        </div>
+        <div class="box"><h3>作品一覧</h3><div class="table-wrap"><table><thead><tr><th>作品名</th><th>PV</th><th>★</th><th>フォロー</th><th>話数</th></tr></thead><tbody><tr><td><a href="https://kakuyomu.jp/works/11054822669557041386" target="_blank" rel="noopener">その先の世界</a></td><td>0</td><td>★0</td><td>0</td><td>2</td></tr></tbody></table></div></div></section>
+</main>
+<script>
+  document.querySelectorAll('nav button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

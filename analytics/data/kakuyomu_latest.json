@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-30T14:34:20.535837+09:00",
+  "users": {
+    "yuppa-": {
+      "activity_name": "yuppa-",
+      "user_followers": 0,
+      "total_pv": 0,
+      "total_stars": 0,
+      "total_work_followers": 0,
+      "works": [
+        {
+          "id": "11054822669557041386",
+          "title": "その先の世界",
+          "pv": 0,
+          "stars": 0,
+          "followers": 0,
+          "episodes": 2,
+          "url": "https://kakuyomu.jp/works/11054822669557041386"
+        }
+      ]
+    }
+  }
+}

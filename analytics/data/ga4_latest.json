@@ -1,0 +1,438 @@
+{
+  "fetched_at": "2026-12-30T14:34:08.145771+09:00",
+  "sites": {
+    "tsunagaro-portal": {
+      "property_id": "553407720",
+      "hostname": "tsunagaro-portal.com",
+      "summary_28d": {
+        "active_users": 173,
+        "new_users": 163,
+        "sessions": 271,
+        "page_views": 507,
+        "events": 1420,
+        "avg_engagement_sec": 65.4
+      },
+      "daily_7d": [
+        {
+          "date": "20261223",
+          "users": 4,
+          "pv": 5
+        },
+        {
+          "date": "20261224",
+          "users": 4,
+          "pv": 15
+        },
+        {
+          "date": "20261225",
+          "users": 6,
+          "pv": 27
+        },
+        {
+          "date": "20261227",
+          "users": 145,
+          "pv": 304
+        },
+        {
+          "date": "20261228",
+          "users": 6,
+          "pv": 19
+        },
+        {
+          "date": "20261229",
+          "users": 6,
+          "pv": 27
+        }
+      ],
+      "channels_28d": [
+        {
+          "channel": "Direct",
+          "sessions": 258,
+          "users": 166
+        },
+        {
+          "channel": "Organic Social",
+          "sessions": 5,
+          "users": 4
+        },
+        {
+          "channel": "AI Assistant",
+          "sessions": 3,
+          "users": 0
+        },
+        {
+          "channel": "Organic Search",
+          "sessions": 3,
+          "users": 3
+        },
+        {
+          "channel": "Referral",
+          "sessions": 2,
+          "users": 1
+        }
+      ],
+      "top_pages_28d": [
+        {
+          "path": "/fukuoka/iizuka/4mini-kahoterasu/",
+          "title": "4MINI BIKE MEETING IN カホテラス #6（2027） | つながろ",
+          "pv": 262,
+          "users": 140
+        },
+        {
+          "path": "/fukuoka/iizuka/4mini-kahoterasu/gallery2026.html",
+          "title": "PHOTO GALLERY | 4MINI BIKE MEETING IN 2026 | つながろ",
+          "pv": 133,
+          "users": 68
+        },
+        {
+          "path": "/fukuoka/iizuka/4mini-kahoterasu/",
+          "title": "4MINI BIKE MEETING IN 2026 | つながろ",
+          "pv": 40,
+          "users": 3
+        },
+        {
+          "path": "/fukuoka/iizuka/4mini-kahoterasu/draft2027.html",
+          "title": "4MINI BIKE MEETING IN カホテラス #6（2027） | つながろ",
+          "pv": 34,
+          "users": 3
+        },
+        {
+          "path": "/",
+          "title": "つながろ - 地域を選ぶ",
+          "pv": 16,
+          "users": 14
+        },
+        {
+          "path": "/fukuoka/iizuka/4mini-kahoterasu/index.html",
+          "title": "4MINI BIKE MEETING IN カホテラス #6（2027） | つながろ",
+          "pv": 13,
+          "users": 6
+        },
+        {
+          "path": "/fukuoka/iizuka/4mini-kahoterasu/index.html",
+          "title": "4MINI BIKE MEETING IN 2026 | つながろ",
+          "pv": 7,
+          "users": 5
+        },
+        {
+          "path": "/about/privacy.html",
+          "title": "プライバシーポリシー - つながろ",
+          "pv": 1,
+          "users": 1
+        },
+        {
+          "path": "/akinai/akinai.html",
+          "title": "つながろ あきない | つながろ",
+          "pv": 1,
+          "users": 1
+        }
+      ]
+    },
+    "tsunagaro-labo": {
+      "property_id": "553407720",
+      "hostname": "labo.tsunagaro-portal.com",
+      "summary_28d": {
+        "active_users": 9,
+        "new_users": 6,
+        "sessions": 38,
+        "page_views": 210,
+        "events": 468,
+        "avg_engagement_sec": 607.3
+      },
+      "daily_7d": [
+        {
+          "date": "20261223",
+          "users": 1,
+          "pv": 7
+        },
+        {
+          "date": "20261224",
+          "users": 1,
+          "pv": 1
+        },
+        {
+          "date": "20261228",
+          "users": 1,
+          "pv": 2
+        },
+        {
+          "date": "20261229",
+          "users": 3,
+          "pv": 3
+        }
+      ],
+      "channels_28d": [
+        {
+          "channel": "Direct",
+          "sessions": 20,
+          "users": 7
+        },
+        {
+          "channel": "Referral",
+          "sessions": 9,
+          "users": 1
+        },
+        {
+          "channel": "Organic Search",
+          "sessions": 6,
+          "users": 1
+        },
+        {
+          "channel": "AI Assistant",
+          "sessions": 3,
+          "users": 1
+        }
+      ],
+      "top_pages_28d": [
+        {
+          "path": "/",
+          "title": "トップ | つながろ LABO",
+          "pv": 112,
+          "users": 9
+        },
+        {
+          "path": "/vault/",
+          "title": "網羅年表 (Fact Vault) | つながろ LABO",
+          "pv": 24,
+          "users": 3
+        },
+        {
+          "path": "/map/",
+          "title": "全体相関図 | つながろ LABO",
+          "pv": 18,
+          "users": 3
+        },
+        {
+          "path": "/articles/2026-12-09-pillar-cross-three-themes-master-map/",
+          "title": "なぜ3大テーマは「1つの話」なのか：核融合×南鳥島レアアース×全固体電池の全体相関図 | つながろ LABO",
+          "pv": 12,
+          "users": 3
+        },
+        {
+          "path": "/articles/2026-12-08-solid-state-battery-geopolitical-race-202612/",
+          "title": "「お金の暴力」が通じない物理の壁：全固体電池を巡る日米韓vs中国のデスゲームと知財覇権の現在地 | つながろ LABO",
+          "pv": 7,
+          "users": 2
+        },
+        {
+          "path": "/articles/2026-12-10-solid-state-battery-patent-and-structure/",
+          "title": "特許の要塞と「加圧ゼロ」の衝撃：全固体電池を巡る日中知財覇権と現場の逆転劇 | つながろ LABO",
+          "pv": 5,
+          "users": 1
+        },
+        {
+          "path": "/articles/2026-12-09-pillar-cross-co2-lego-efuel-food-revolution/",
+          "title": "CO2の「万能レゴブロック」化と人工ガソリン・食の革命：作れるもの／作れないものの二極化 | つながろ LABO",
+          "pv": 3,
+          "users": 1
+        },
+        {
+          "path": "/articles/2026-12-09-pillar-cross-taiwan-deterrence-death-game/",
+          "title": "台湾有事の「確率低下」逆転仮説：核融合・AIデスゲームとシリコンの盾のリアル | つながろ LABO",
+          "pv": 3,
+          "users": 2
+        },
+        {
+          "path": "/articles/2026-12-19-nuclear-fusion-ai-acceleration-202612/",
+          "title": "AIが前倒しする核融合のタイムライン：米研究所のブレイクスルーと国家間競争の現実 | つながろ LABO",
+          "pv": 3,
+          "users": 1
+        },
+        {
+          "path": "/en/",
+          "title": "Top | TSUNAGARO LABO",
+          "pv": 3,
+          "users": 1
+        },
+        {
+          "path": "/privacy/",
+          "title": "プライバシーポリシー | つながろ LABO",
+          "pv": 3,
+          "users": 1
+        },
+        {
+          "path": "/articles/2026-10-16-kyushu-silicon-shield-2026/",
+          "title": "熊本TSMC「3ナノ全面転換」の真意：シリコンの盾が九州を「要塞」に変える日 | つながろ LABO",
+          "pv": 2,
+          "users": 1
+        },
+        {
+          "path": "/articles/2026-12-08-minamitorishima-rare-earth-refining-hub/",
+          "title": "南鳥島レアアース開発と「精錬の罠」：中国への依存を脱却する九州ルートの現実 | つながろ LABO",
+          "pv": 2,
+          "users": 1
+        },
+        {
+          "path": "/articles/2026-12-09-pillar-cross-kyushu-decoupling-fortress/",
+          "title": "九州「完全デカップリング要塞」計画：熊本・大牟田・宗像周辺のインフラと衣食住はどう書き換わるか | つながろ LABO",
+          "pv": 2,
+          "users": 1
+        },
+        {
+          "path": "/terms/",
+          "title": "利用規約 | つながろ LABO",
+          "pv": 2,
+          "users": 1
+        }
+      ]
+    },
+    "rewire-lab": {
+      "property_id": "567265802",
+      "hostname": "all",
+      "summary_28d": {
+        "active_users": 104,
+        "new_users": 105,
+        "sessions": 118,
+        "page_views": 259,
+        "events": 827,
+        "avg_engagement_sec": 26.4
+      },
+      "daily_7d": [
+        {
+          "date": "20261223",
+          "users": 2,
+          "pv": 2
+        },
+        {
+          "date": "20261224",
+          "users": 1,
+          "pv": 1
+        },
+        {
+          "date": "20261225",
+          "users": 3,
+          "pv": 3
+        },
+        {
+          "date": "20261226",
+          "users": 4,
+          "pv": 6
+        },
+        {
+          "date": "20261227",
+          "users": 4,
+          "pv": 30
+        },
+        {
+          "date": "20261228",
+          "users": 5,
+          "pv": 21
+        },
+        {
+          "date": "20261229",
+          "users": 2,
+          "pv": 20
+        },
+        {
+          "date": "20261230",
+          "users": 1,
+          "pv": 1
+        }
+      ],
+      "channels_28d": [
+        {
+          "channel": "Direct",
+          "sessions": 110,
+          "users": 96
+        },
+        {
+          "channel": "Organic Search",
+          "sessions": 8,
+          "users": 8
+        }
+      ],
+      "top_pages_28d": [
+        {
+          "path": "/",
+          "title": "Rewire-Lab | 神経・骨盤底筋・感覚再配線のデータ検証ラボ | Rewire-Lab",
+          "pv": 105,
+          "users": 81
+        },
+        {
+          "path": "/deep-pelvic/",
+          "title": "アナル・深層骨盤ラボ（Deep Pelvic & Anal） | Rewire-Lab",
+          "pv": 9,
+          "users": 4
+        },
+        {
+          "path": "/logs/",
+          "title": "海外ログ観測室（ジャンル横断ダイジェスト） | Rewire-Lab",
+          "pv": 9,
+          "users": 1
+        },
+        {
+          "path": "/toys/",
+          "title": "器具・製品・技術（Hardware Lab） | Rewire-Lab",
+          "pv": 9,
+          "users": 1
+        },
+        {
+          "path": "/deep-pelvic/prostate-wall",
+          "title": "前立腺開発で「動かない・痛い・尿意が出る」原因と突破データ | Rewire-Lab",
+          "pv": 8,
+          "users": 3
+        },
+        {
+          "path": "/female/",
+          "title": "女性の性感・オーガズム（Female Sexuality） | Rewire-Lab",
+          "pv": 8,
+          "users": 2
+        },
+        {
+          "path": "/male/",
+          "title": "男性の性感・オーガズム（Male Sexuality） | Rewire-Lab",
+          "pv": 8,
+          "users": 1
+        },
+        {
+          "path": "/toys/aneros-helix",
+          "title": "Aneros Helix Syn V 検証カルテ：公式仕様 vs 数千件のコミュニティ実態 | Rewire-Lab",
+          "pv": 8,
+          "users": 3
+        },
+        {
+          "path": "/advanced/",
+          "title": "非接触・催眠・高度感覚領域（Advanced Neuro） | Rewire-Lab",
+          "pv": 7,
+          "users": 4
+        },
+        {
+          "path": "/experiences/",
+          "title": "性的な嗜好・体験・文化（Experiences & Culture） | Rewire-Lab",
+          "pv": 7,
+          "users": 1
+        },
+        {
+          "path": "/toys/",
+          "title": "器具工学・スペック比較データベース（Hardware Lab） | Rewire-Lab",
+          "pv": 7,
+          "users": 2
+        },
+        {
+          "path": "/en/",
+          "title": "Rewire-Lab | Data-Driven Neuro & Pelvic Rewiring Lab | Rewire-Lab",
+          "pv": 6,
+          "users": 5
+        },
+        {
+          "path": "/reset/",
+          "title": "感度リセット・刺激コントロール（Sensitivity Reset） | Rewire-Lab",
+          "pv": 6,
+          "users": 5
+        },
+        {
+          "path": "/",
+          "title": "Rewire-Lab｜データと一次資料で解き明かす神経・感覚開発アーカイブ | Rewire-Lab",
+          "pv": 5,
+          "users": 4
+        },
+        {
+          "path": "/gap/",
+          "title": "男女の不満・すれ違い（Gender Gap） | Rewire-Lab",
+          "pv": 5,
+          "users": 1
+        }
+      ]
+    }
+  }
+}

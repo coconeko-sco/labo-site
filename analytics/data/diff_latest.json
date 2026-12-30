@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "compared_with": null,
+  "current": {
+    "web": {
+      "tsunagaro-portal": {
+        "users": 173,
+        "pv": 507,
+        "clicks": 3,
+        "impressions": 16
+      },
+      "tsunagaro-labo": {
+        "users": 9,
+        "pv": 210,
+        "clicks": 0,
+        "impressions": 73
+      },
+      "rewire-lab": {
+        "users": 104,
+        "pv": 259,
+        "clicks": 8,
+        "impressions": 379
+      }
+    },
+    "note": {
+      "followers": 9,
+      "note_count": 52,
+      "total_likes": 198
+    },
+    "kakuyomu": {
+      "total_pv": 0,
+      "total_stars": 0,
+      "total_work_followers": 0
+    }
+  },
+  "diff": null
+}
