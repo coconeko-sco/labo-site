@@ -1,0 +1,66 @@
+name: Daily Analytics Hub
+
+on:
+  schedule:
+    - cron: '15 22 * * *' # 毎日 07:15 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-analytics:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: analytics
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install --quiet google-analytics-data google-api-python-client google-auth python-dotenv
+
+      - name: Write GCP Service Account Key
+        env:
+          GA_SC_KEY_JSON: ${{ secrets.GA_SC_KEY_JSON }}
+        run: |
+          mkdir -p credentials data/history ../public/hub-8f3k9x2m
+          printf '%s' "$GA_SC_KEY_JSON" > credentials/ga_sc_key.json
+          chmod 600 credentials/ga_sc_key.json
+
+      - name: Fetch & Build & Notify
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GA4_PROPERTY_ID_REWIRE: ${{ secrets.GA4_PROPERTY_ID_REWIRE }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+        run: |
+          python3 fetch_ga4_multi.py
+          python3 fetch_gsc_multi.py
+          python3 fetch_note.py
+          python3 fetch_kakuyomu.py
+          python3 audit_with_gemini.py
+          python3 build_dashboard.py
+          python3 send_line_summary.py
+
+      - name: Cleanup credentials
+        if: always()
+        run: rm -rf credentials
+
+      - name: Commit & Push Dashboard and History
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add analytics/data/ public/hub-8f3k9x2m/index.html
+          git diff --staged --quiet || git commit -m "Update daily analytics dashboard"
+          git push
