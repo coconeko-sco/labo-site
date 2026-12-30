@@ -251,7 +251,7 @@ def main():
         return
 
     print(f"発動条件クリア！【{mode_desc}】の記事を生成中（第1段階：記事本文）...")
-    recent_titles = get_recent_article_titles(10)
+    recent_titles = get_recent_article_titles(15)
     recent_titles_text = "\n".join(recent_titles) if recent_titles else "（なし）"
 
     article_prompt = f"""
@@ -283,8 +283,15 @@ def main():
     2. MASTER OSの前提との明確なズレや予想外の死角が刺さっている
     3. クロス分析、または個別テーマ（核融合・南鳥島レアアース・全固体電池・AI開発等）の深掘りとして強い納得感・学びがある
 
+【重複・焼き直し厳禁ルール（最優先）】
+- 「直近の記事タイトル一覧」と今回扱うニュースを厳密に比較すること。
+- すでに記事化済みの同一案件（別メディアの報道・わずかな続報・同じ予算額やロードマップの焼き直し）であれば、絶対に新規記事を書かず `"is_duplicate": true` と `"duplicate_reason"` だけを返すこと。
+- 本当に新しい事実・明確な進展がある場合のみ `"is_duplicate": false` として記事を作成すること。
+
 【出力JSONスキーマ】
 {{
+  "is_duplicate": false,
+  "duplicate_reason": "重複時のみ理由を1行で記載（新規なら空文字）",
   "slug": "英数字とハイフンの短いスラッグ（例: battery-solid-state-update）",
   "theme": "{target_theme}",
   "title_ja": "日本語タイトル",
@@ -296,6 +303,17 @@ def main():
 }}
 """
     article = call_gemini_json(api_key, article_prompt)
+    if article.get("is_duplicate"):
+        reason = article.get("duplicate_reason", "直近記事と同一案件")
+        print(f"[SKIP] 重複案件のため新規記事生成を中止: {reason}")
+        used_urls = {x.get("url") for x in top_items}
+        for x in vault_logs:
+            if not x.get("analyzed", False) and x.get("url") in used_urls:
+                x["analyzed"] = True
+                x["article_slug"] = "skipped_duplicate"
+        save_vault(vault_logs)
+        print(f"[SUMMARY] 新規年表:+{total_added}件 / 記事生成:0件(重複スキップ) / 特選ラジオ:0件")
+        return
     today = datetime.now().strftime("%Y-%m-%d")
     source_dates = [x.get("date", "") for x in top_items if re.match(r"^\d{4}-\d{2}-\d{2}$", x.get("date", ""))]
     article_date = max(source_dates) if source_dates else today
@@ -305,7 +323,7 @@ def main():
 
     p_score = int(article.get("podcast_score") or 0)
     article["podcast_score"] = p_score
-    article["audio_script_ja（※冒頭の挨拶（こんにちは・編集長です・運転中の方へ等）や締めの挨拶（以上です・安全運転で等）は一切書かず、本題から始めて本題で終えること（締めはシステム側で自動付与する）。）"] = ""
+    article["audio_script_ja"] = ""
 
     # --- STEP 3: 第2段階API（7点以上のみ可変長ラジオ台本を専用生成） ---
     if p_score >= PODCAST_MIN_SCORE:
@@ -334,7 +352,7 @@ def main():
 - マークダウン記号（#、*、-、**、``` など）やURLは一切禁止。
 - 句点「。」と段落ごとの改行は必ず入れる（読み上げの間を作るため）。
 - 「3大テーマ」という内輪表現は使わず、「核融合・レアアース・全固体電池」「日本の次世代インフラ」など耳で聞いて自然な言葉にする。
-- 冒頭は「こんにちは。」から自然に本題へ入る。
+- 冒頭の挨拶（こんにちは等）や締めの挨拶は入れず、そのまま本題から始めて本題で終える。
 
 【出力JSONスキーマ】
 {{
