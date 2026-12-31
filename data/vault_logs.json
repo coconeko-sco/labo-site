@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "南鳥島レアアース開発に205億円計上、2031年生産へ",
+    "summary": "政府が南鳥島沖のレアアース開発に向けて2026年度予算に205億円を計上し、2031年度の商用生産開始へ向けた体制構築を急ぐ。",
+    "labo_memo": "サプライチェーン自立に向けた国家予算の本格投下。スケジュール通り進むか要注目。",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9jRDFadlNPbTJFb1ZqdGtsaXlaemFKMm5hc05uMjBBUjNnQ09vNGtYMUozWThYVm9kSGF4aE42bm1uWDVD?oc=5",
+    "analyzed": true,
+    "article_slug": "skipped_duplicate"
+  },
+  {
     "date": "2026-12-30",
     "theme": "全固体電池",
     "score": 5,
@@ -17,6 +28,126 @@
     "summary": "EV向け高性能バッテリー需要の拡大に伴い、全固体電池市場が年平均成長率32.5％で成長するとの予測。市場の将来性は極めて高い。",
     "labo_memo": "予測値はあくまで目安。サプライチェーンの自立化が伴わなければ、この市場も中国の安値攻勢に晒される。",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRS2RSaVFLYUN6aTNncU9RbDZFLUROZnZMRDMwZFZoVUk2dF9vRTZfQmFldkVZZWdBNEJ1TGJJN0hRcUN6Y1RLbUJ0RUh4STA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "核融合",
+    "score": 6,
+    "title": "中国、核融合テスト用の新型プラズマ装置「SWORD」を発表",
+    "summary": "中国が核融合炉のテスト用として、粒子フラックスを10倍に高めた約5万ポンドのプラズマ装置「SWORD」の稼働を発表。",
+    "labo_memo": "エネルギー自給と覇権維持のため、中国側も猛烈なスピードでインフラ投資を継続。",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWRsc0syT3F4MGNxLU1QNW5ObFV5eDc1aUp2eXdvdlZZaU5HX05wU1M4bFlZdERfOTRhaVB1MVhSajFLX1RfbmlWMTNqem9DQUdLeW9kU2NOekpmbzJpUzk0bG5YclloMmF4QlVjbXl0eXg5Smc3cnhnXzBGRU9oUEZxcmdzRUNPOGxJ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "核融合",
+    "score": 6,
+    "title": "中国企業が核融合試作炉「Nova-1」で初プラズマ達成",
+    "summary": "中国の関連企業が開発を進める核融合試作炉「Nova-1」が初プラズマの生成に成功し、開発競争の激化を示している。",
+    "labo_memo": "米中ともに実証炉のフェーズへ突入しており、タイムリミットの意識が強まっている。",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcGtrUWxDc2tQcmJoNWpQbXNMNTNrVEl2RzlOWkhnUlB2eF9xaEVDNmo5NExkNE83aWRLSlNHdDNyOFEtUjVIcVBxcDk4MGpnRW9uWEc3bW5tbWphM1I1R3EtOWU2cGRJa0s1c3V6LXdhSm9icVkxYlVB?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "韓国バッテリー業界、全固体電池で2027年の形勢逆転を狙う",
+    "summary": "韓国勢がESSなどで凌ぎつつ、2027年の全固体電池実用化を契機としたバッテリー市場での形勢逆転戦略を模索している。",
+    "labo_memo": "次世代電池の商用化スケジュールを巡り、日韓中の鍔迫り合いが激化。",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpT1p6bjk2X19sbGZwbHFQdElQc1JETk5EWmNLSXNUUFdPMWNRcHhEVkI5WmdzSkZVY3c3OXZDcEY3S1MwY2FTZkc5ZnFNUHA2WTFlTkR6TWFNVWVlNUJSU2pvWjNUcm9KRFdFRXQwN2RYeWpx?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "固体電池市場、2035年に約150億ドル規模へ急拡大予測",
+    "summary": "EV向け高性能バッテリー需要の拡大を背景に、次世代全固体電池市場が2035年に向けて高成長を記録するとの予測が発表された。",
+    "labo_memo": "中長期的なインフラ需要として、市場規模の拡大トレンドは確実視されている。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5VmZiMUNpZWlhYVBHLVFXMzMxUUgwYTI1MHNPVEpiWVNQVzdKVzh6VmlueFd6RllxRTJuSEduR0lDb3ZJWDRhdHAtU0g3V2s?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "トヨタのマルチパスウェイ戦略が実行段階へ、全固体電池も視野",
+    "summary": "トヨタのマルチパスウェイ戦略がいよいよ実行段階に入り、新車台や次世代ハイブリッドと並び全固体電池の商用化準備が進む。",
+    "labo_memo": "実用化のロードマップがいよいよ現場の生産体制へ移行し始める重要なフェーズ。",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QZ2taaXVXTXZoR3R4SUxpVnVSM1pMdDNZZnRYbzdHTW5laEVSWE5fQ241cUpUOWtzOHljWkkza1ptV2l4cFFmR1ZKNzd3Y2VBQ3dkVVJXQUcxRERvbGc?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "トヨタの全固体電池：2027〜2028年投入目標も具体車種の発表はなし",
+    "summary": "トヨタが次世代の全固体電池の実用化スケジュールを掲げる中、搭載予定の具体モデル名はまだ明かされていない。",
+    "labo_memo": "スケジュールは先行しているが、実用化のハードルと量産の壁をどう超えるか冷静に見極める必要がある。",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3hyb1Q4WmxMVy0zdElqUmVVUE9fTHBJZ2pzSGFCdnVKMG5YMTRpWmNuLVFnT1B2aGdpcWVfbEhDQ0RjYzFzdXZnbUV6VkFWdFFZT3FKUmk4NEx2Z0JiTHBEMS1NTl9nMXBva0FrN2ttMlRmbXRpaHFvSEZqLUFEalpBb0M1TjktLXhJOWczZ1Y?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "中堅国はAIレースの観客であってはならない：エコノミスト誌の警鐘",
+    "summary": "米中二極のAI覇権争いにおいて、その他の有力国が傍観者に留まらず独自の戦略を持つべきだと論じられている。",
+    "labo_memo": "日本を含む中堅国がサプライチェーンの部品供給だけに甘んじず、自立した経済圏をどう守るかが問われている。",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDZPRnBiRkJ5d0pYRGlRdFVzUkMtYTZyV3E1Ty1DZEFjLTdJZUVpZmpBT01mT09TdUJ3cExTSGw4QjlIckViLTlqdlhlbmpMdW9HUU94bjBPbEFUVG5RWVJGajRsOXRmV3BPRE43ZlA3d1R5ZHhvWHQ2S3B0U29vemFXSWIxRlR0M1dVSy1sb01WdUZla2JxdW5sbkljMWVlbTNKZlo4SWhxakpLbVJyMnU2VnE1QQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 6,
+    "title": "AI競争の誤解：中国と米国は全く異なるレースを走っているという見方",
+    "summary": "米中が争うAI開発は同一の土俵ではなく、それぞれ異なる国家体制やインフラの制約下で異なるゴールを目指している。",
+    "labo_memo": "中国の国内完結型シナリオと西側の自由市場型アプローチの決定的な違いを構造から読み解く必要がある。",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUdXYjNWTUlQcDVFSGs4eEhfRTVDSUdZQzdpOHpmQ0VFdGt4WE1TTVBWTnlpbk93bjdFazhmZWplLWJBWTdaanBMTzZGOXJranpIQjNFQzRiTHdvRlcyeG5vemFyWGlNRlFlMjFPLUp5OEhicFNhcTRGOHpXY2tXNVFPTmdReHlhalNacVVPTUJHWTFCVWpZcVd6UUtsZw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "米国は中国とのAI競争の本質を見誤っているという指摘",
+    "summary": "西側メディアの間で、中国のAI戦略に対するこれまでの見立てやリスク評価に修正が必要だという議論が浮上している。",
+    "labo_memo": "過小評価も過大評価もせず、中国のシステム上の必然性と生き残り戦略を冷静に分析すべき局面。",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHpyZkdPemdYVUE3dWZvRlF6dTlRMWhnTXV5WEVHV2pDekFJZHB4dDdoR2FvQzFhcVJ0ZmtzX2p5dW1sQVc2a2VCcUVxNnJ6Um5TT0dTaUpxVEdjX1hnZWFJblpPakd5UWZNTkJIdHhBQ0R4MC1TZjVZR3N3REdjekZPS2hNMEdvcU9Jeg?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 4,
+    "title": "今年の特報が示す半導体の未来：先端チップの向かう先",
+    "summary": "半導体業界の年次レポートが出揃い、次世代チップのアーキテクチャや製造プロセスのトレンドが総括されている。",
+    "labo_memo": "ハードウェアの進化スピードがAIと次世代インフラ全体のタイムラインを直接左右する。",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjdpSVl2bV90cDNYS1htdDhaU3VPdE16Qkg4RGJKRW0xQ1dpODZjZU0wVWJRRVBoajBpdmY5bjcyU0kxMmV4TjhMNUplV2h4LWhON3Z0REVLN0t5TVQtOTl2bHliT0UtRm42c01HakFpZ3piWFNzTWhoVzdVMzBRUUtfUUs4SFp0b1VXVkpsZzdxdw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 3,
+    "title": "ウォール街の次のAI投資先：半導体からデータセンター関連ETFへ",
+    "summary": "AIブームの投資対象が単体のチップ銘柄から、電力や冷却システムを支えるデータセンター関連へと広がりを見せている。",
+    "labo_memo": "AIの進化が莫大な電力を要求する現実を受け、投資の関心はインフラ・エネルギー層へ移行しつつある。",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdHBsSllOd3E3QkZ0NmJIMWRYNkE4a1NkVFdnS0hfd3R4dHF0dW0wUVlGTWo2MlBYWkV1ckkxUGZNRVdkLVprMWYxN2U3dWpZbTJzNnhsRm5JYVUwLTNTcWR3T0xCS1QwUlozTVZ1ZVN2WmI4WlNhUEtveTdYWTc2TUk5WWxLbjdnLTVCUV9uWTlyZFAtZ2d2TmEySGh4c1BiVlF6ZU9GNzNOZ2FkY3J6Q2hlVkxkNFVMLWQ5cy03WlRjZWVlRkhuOXFCcWFvWUxsRDdnLXlGOVpJMWNhcnptTg?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 3,
+    "title": "ASEテクノロジー対アマゾン：AIインフラストラクチャーの覇権を握るのはどちらか",
+    "summary": "半導体後工程の大手と巨大クラウド事業者であるアマゾンの双方が、AIインフラのサプライチェーンで優位性を競う。",
+    "labo_memo": "インフラの川上から川下まで、次世代の利益構造をめぐるプレイヤーの陣取りが激化している。",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHVkWXdwOHRaVWVtY204WHEwU2tvVlFVM28xeFJfM2xHa3p0QlRuZmZYVkNQbXdVQlBYVWlOR2lTeFVMbG5zR3g0dzEyOF9ZdWZQVGJKN2doOS1HSUVUajhjX2RoYnMwUXAwMy1HZ3pZS19PNjJwYXI4Q2xvT29QMGdoNWVrd3FhdmlGUkVlX3RkV0RzWHcydUl0Vmtnd29wU0c4eXgta0R0WTlaaVhTT2wtMDE0QUJaS1JjVUlFb0k?oc=5",
     "analyzed": false
   },
   {
@@ -148,6 +279,16 @@
     "labo_memo": "個別企業の市況解説に終始しており、マクロなインフラシフトとは距離があります。",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNX0dKM09lNDhsbXEtRDlnUWNCNkFWTGpCZTl6bEF6SUhqaWw4Zkt4akcxNmhzQTNTQ2E3QU9GUlRRSDB4c2dmOGo3T09YbnhXTDNndTBram55cEg3ZkNvTldrUWxXOGxKZWo5ZTNNVVJmNWtuMDEzZURLRDRmZFlMSW90UlE2T0dDLVJZMml5U2FzUm11aVNIZmdpUHI4dHgwUUduaUd6R2hvcEREUHljVUIzUkZkYnZWU1VRVFdWUjZKaEpiaXJObnBORE5hNER5SzA1NzUtcVIyZVpGOFp2b2F1dmRCVDZrb21ZU0VmWVZWZGVsWHgzb0otOUhXelV3WmMwcTRiYzNNdHh5cFM0?oc=5",
     "analyzed": true
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "核融合",
+    "score": 6,
+    "title": "AI向けエネルギーの火口「Nova-1」が初プラズマに成功",
+    "summary": "次世代のAI向け電力供給を狙う核融合プロトタイプ「Nova-1」が最初のプラズマ生成（First Plasma）に成功。",
+    "labo_memo": "AIの進化と核融合の結びつきが、実機の火入れという具体的な形で見え始めている。",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjJ2dGdjdGM1WmxLNTJGcDdTYzQ5a0JENUk2ZXBkMkFNN0FjWmhyZXNDVkdYTWp0Vmlzd3BWRFh4eXQ4X3BYOFV5aEt4Zmt4X01Ma01lMnlJVUVXRDBuUXhvUzRXS1pwN2ZhQVZLSkhmVU1tc0VfekFmcFp4UDlCQjd4UDZWRUp1UkVr?oc=5",
+    "analyzed": false
   },
   {
     "date": "2026-12-28",
@@ -321,6 +462,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-28",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "米フォーブス誌も注目：日本が挑む海底泥からのレアアース賭け",
+    "summary": "米Forbes誌が日本の南鳥島レアアース開発を取り上げ、海底の泥からの採取・精製という前例のない挑戦への期待と課題を報じた。",
+    "labo_memo": "海外メディアからも、資源自給に向けた日本の大型賭けとして高い関心を集めている。",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRW8wcWhGMXN1cDJ2ekdIWDNXT2xBWG9zeTdhQVF5c195djdFOHFLWjZtaHo0OTV1RUNvZDQ3YjFURkgzZk1ialJLTnkwdWRnQUoyREtHc190NTBuUDFIb2x0a2VwbUZJYWY3X1MyWnFWaUk4Yks2RTViWUVYaVlYNzNCckwxQ0pQTm9WM0xyTkRvNjF5VkhDZ0psNkZBOEFfdnFR?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-27",
     "theme": "南鳥島レアアース",
     "score": 7,
@@ -468,7 +619,8 @@
     "summary": "日本政府は南鳥島沖の海底からレアアース泥を採取・輸送・精製する一貫体制の構築に向け、3702億円を投入する方針を固めた。",
     "labo_memo": "中国の供給支配から脱却するための国家インフラ防衛として極めて大きな一歩。",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3cVpiNnlvblBUWUFxd1pyUldpS0VTU2NUdnduZHl3eFZQWlEzWVQxWEpEaWZRcTQzZlBKOUpHTW5BLXljSnpqdUYzRHJuTTFKcHYyTkMtR1BReWVwVWFSS0V1TE1GY3c2Sk94eHhtR1NseVR1TUx1Q1ZzY3lqbnc?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "skipped_duplicate"
   },
   {
     "date": "2026-12-26",
@@ -590,6 +742,17 @@
     "labo_memo": "AIの電力消費問題に対する現実的な回路レベルの省エネアプローチですね。",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GMG1MUF83ZzljV3JZNFA0TFY5UlUyQUw5cUk0YzF4bms1YlNwNlZIenZKNWFFSVQyOVhyWndNZlk2b1lPSDFKWld3X3JZQWF1YWw4?oc=5",
     "analyzed": false
+  },
+  {
+    "date": "2026-12-26",
+    "theme": "南鳥島レアアース",
+    "score": 9,
+    "title": "南鳥島沖レアアース商用化に3702億円の国家プロジェクト",
+    "summary": "海底の泥からレアアースを採取・輸送・精製する一大インフラ体制の構築に向け、政府が5年間で3,702億円を投入する計画が明らかに。",
+    "labo_memo": "経済安全保障の観点から絶対に外せない次世代インフラの要。",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVE45bzZzQ1U2UUZTTmMzMDFYTnp1U1FEZFVDcjB5blFhdjNpNlFtSmNjWVE5allQTnJGbE5acmlFb1hmaDVpc0I2bkhWMHcyczdNTUZrVFk5Z1FESE1jcFRzdnpNZw?oc=5",
+    "analyzed": true,
+    "article_slug": "skipped_duplicate"
   },
   {
     "date": "2026-12-25",
@@ -755,6 +918,38 @@
     "summary": "政府と関連企業は南鳥島沖の海底レアアース泥を対象に、中古の石油掘削船を改造して2031年度の商用生産開始を目指す方針を固めた。",
     "labo_memo": "脱中国依存のサプライチェーン構築に向けた具体的なマイルストーンが動き出した。",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHduUUdwZkRKV0hhLWxpYVRCVzVseU9vemttY0FONnhjMThsTVVlWmtHNG1jbmtudWZOS1p0WGRpNkpzTlpwUzhtNlotME80eTNYT256SDYzTGVIeTJzOEhfQWtDZmZxUHpmQ21lMllVZlh1dnJYY24xdGZmLUFEWXBGUGJJb3l5R1ZhbFRR?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-25",
+    "theme": "南鳥島レアアース",
+    "score": 9,
+    "title": "南鳥島レアアース開発、次期5年計画に3702億円",
+    "summary": "政府が次期5年計画に約3702億円を投じ、海底からの泥採取から精製までの一貫体制を31年の商用生産に向けて構築する方針を固めた。",
+    "labo_memo": "巨額の国家投資により、中国依存からの脱却に向けた実証フェーズが一気に加速。",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWNtQlNoc2NISDI0Y016c2Y5clFLZ0FKWDZDVVowLW96M3cxTGVXcWZLZEgtNXhKaHFJUk5rMmd6X2JCRUNrUkxFT2ZSS0ZLa2owRmd1Nk5iODIzNGtvU21JbGNwcXJ4aGxBUEdzSzlucVk2NHIyWkdreE9yejRqZ3FEb1k3S280cUpOa2dR?oc=5",
+    "analyzed": true,
+    "article_slug": "skipped_duplicate"
+  },
+  {
+    "date": "2026-12-25",
+    "theme": "南鳥島レアアース",
+    "score": 9,
+    "title": "首相肝いりで前倒し、南鳥島レアアース開発に5年3700億円",
+    "summary": "政権の最重要課題として南鳥島レアアース開発が前倒しされ、5年間で約3700億円規模の予算を投じて国産化を目指す方針が決定。",
+    "labo_memo": "トップダウンでの強力な後押しにより、技術的ハードルを力技で突破する構え。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LcjM5eTZVamx6NnVBYkdtYmFLdlhIVTdCV2Y2SVlsUU80Y1F4bkNjMHU0X3BodXRLbkxqcXBiQ1dVTlluX0VUYTdqYzhyT2d4REFKVjAwc2VvUUcwQW5TRTBJTnE5T3M?oc=5",
+    "analyzed": true,
+    "article_slug": "skipped_duplicate"
+  },
+  {
+    "date": "2026-12-25",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "政府が南鳥島レアアース開発に5年で約3700億円を投入方針",
+    "summary": "国産化を目指す南鳥島周辺のレアアース開発について、政府が今後5年間で約3700億円を投じる方針を固めたと各紙が報じた。",
+    "labo_memo": "報道ベースでも連日大きく取り上げられ、国家戦略としての重要度が際立つ。",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TRzVtQ2h0d1RwQ25VZF9SV285NHJxX2hualY5a2NTWHZTVVEzQ1B6eDRQb3JxNmp0ZGpjYWxLUG9mX0FGQjhpeUZWS3VUWWlxRmpvOXRiVWhsN1pQWkkxOFA1R25zQ1FId2MzRE83eDh4aXFNam5NelowSHQ?oc=5",
     "analyzed": false
   },
   {
@@ -992,6 +1187,16 @@
     "summary": "米中間のAI開発や半導体、サイバーセキュリティの現状を整理した包括的な解説記事。",
     "labo_memo": "網羅的なまとめだが、構造的な新味は薄いためスルー気味でOK。",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaThqdlRTazBkNkRPNjhjYlBKbXFhYmllS3NiVVR0R2wxdDVpM2RKZHFXZFdZcnVjYm5OMGU0SU1GUjFFUlRGdEhmSGJNU3p6aWw3aUFUaGRGM3Z5cUE0Ni1wX1ZiQ0h1THR2MkZjc3ppeVpZYWZPSHkweUpYU003Yw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "地政学",
+    "score": 5,
+    "title": "北朝鮮製砲弾の動きに変化か：ロシアへの武器輸送量が激減",
+    "summary": "北朝鮮からロシアへの物資・弾薬供給のペースが落ちており、ウクライナ情勢の裏側の力学に変化が生じている。",
+    "labo_memo": "裏の漁夫の利で外貨を稼いでいた北朝鮮の動きが鈍化すれば、東アジアの安全保障環境への影響も再評価が求められる。",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnVWdEs1eDRfejdJTXFHT1hXUUNHemxQbXpjb2JKMThmSGV0VWV3emVUaXZST0x3akVBeTdBc05OdUktYWhKdWNib0ZRVVFGMGc2eGpuQk5YWndxeHZ2NGpsZWpNTU0wNFlFT1lIWEY2TGVwbS1RWHA4Sl9faHI2NnF6TFY0X3hs?oc=5",
     "analyzed": false
   },
   {
@@ -1285,6 +1490,16 @@
     "summary": "AIロボット分野の米中主導権争いに対抗するため、欧州は自らの強みである製造現場のノウハウを武器に巻き返しを図ります。",
     "labo_memo": "ソフトウェア単体の覇権を逃した欧州が、物理インフラと製造業の現場力でどう踏みとどまるかの試金石。",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "全固体電池",
+    "score": 7,
+    "title": "トヨタ、全固体電池の生産準備に着手 2027〜28年実用化へ",
+    "summary": "トヨタが次世代の本命とされる全固体電池の生産準備に着手し、予定通り2027〜28年頃の実用化を目指す方針を改めて示した。",
+    "labo_memo": "日本の次世代インフラ・モビリティの命運を握る一大マイルストーン。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CS1J0U00xVG9rZk5IeDdGR2RYbnpack81N3pIeVV0S3N0QWNsTkZDcUV2U2FRaGVvemtIM2lSS3ktUDZ2U1A1eXU1MnpPUjFLZURMYS1aRGNmNk50bFhHdm9PUWIyMnZxS2tacG5zZnBETGxUbE92RzI4UWV2VEU?oc=5",
     "analyzed": false
   },
   {
@@ -4180,6 +4395,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-10",
+    "theme": "AI開発",
+    "score": 6,
+    "title": "米国の半導体輸出規制：抜け穴の封じ込めにより中国のAI開発に一段の打撃",
+    "summary": "米国の対中半導体規制が厳格化され、抜け穴となっていたルートが塞がれたことで中国のAI開発ペースが減速している。",
+    "labo_memo": "中国は撤退できない競争構造の中で内製化を急ぐが、先端半導体の調達難が開発全体の足かせになっている。",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nZnVoV1hQZ3pldWNwSTZnaHppdE5nSGItZkVCTVN5cVV3VTZ6dUlMYkJvMVM1bjB0aktWbWdrbG14YWgwWU9GYnJET0ZlZw?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-09",
     "theme": "南鳥島レアアース",
     "score": 6,
@@ -4349,6 +4574,16 @@
     "summary": "米国の輸出規制逃れを防ぐため、海外のデータセンターを介した先進AI半導体へのリモートアクセスを厳格に制限する暫定規則が発令された。",
     "labo_memo": "AI開発のハードウェアだけでなく、クラウドやインフラの経路そのものを切り離す米国の冷徹な囲い込み政策。",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUmk5QmRMTk54RDBXWkFYVHFEX0oyWXZqbDlRZ05Bd0JsbXREdGxocmpucC1mb05oZ00yTHJGRjhJNTR5SWhNSy16X0tqOXlxM3BueXFFU05SbUlrYVctRy14bmZWN0xUMjM2ak5sWU0xbERRbEwwbmc2a0lTWWZVX3R6UFVOc1JoUi1DdW1qQmdLdVlqVEpobjdieTYxTTZDN3NfSm1TQzhxRHA0TW1DNWY2M1lGamxHcWxIMll1aTdoUzFHYlVTZjNPVkQzYXN2eVlZ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "全固体電池の世界特許ランキング：1位トヨタ、2位パナソニックHD",
+    "summary": "全固体電池に関する世界特許スコアランキングが発表され、トヨタ自動車が圧倒的な1位、パナソニックHDが2位にランクイン。",
+    "labo_memo": "基礎技術と特許の囲い込みでは日本勢が依然として強力な優位性を保持。",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aZWY3WXlyR0lRbm5TLUZXUGxrODFpOHJBWEVPWGNxWGNIOEZ1U3NwMkRMU0VSNDBOTFlUUjltU0QtakxNWVhSdnpPRURTOW1ZdlJnRmpNbGF5Q3lWam1hR2tHRVFIN3JPbFNIRF9xaw?oc=5",
     "analyzed": false
   },
   {
@@ -5471,6 +5706,16 @@
     "summary": "Preferred Networksらがトカマク型統合実証プラント「FAST」向けに、物理シミュレーションとAIを融合した発電プラント設計技術で協業を発表。",
     "labo_memo": "「AI開発に核融合、核融合制御にAI」の相互依存ループを体現する動き。",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPNnBIdVNtSFl3TFFoNHNucHdDaWptQW5FaWNoOF9fSTIzWU5jbGZLX05WSDNfbFNtTktvajFNUFpZT1JMcWg2TDZ5MlpHMXBOQmc?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "核融合",
+    "score": 5,
+    "title": "核融合ベンチャー「Starlight Engine」へ出資、商用プラント目指す",
+    "summary": "トカマク型核融合の商用プラント実現を目指すStarlight Engine社への出資が発表され、民間レベルでの開発投資が活発化。",
+    "labo_memo": "AIデータセンター直結を見据えた次世代エネルギーの担い手への投資が続く。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DU1piR1BDMlk1OVU5dk1sdGdsU0xxT29Qa1dKaDQxS1VuMjNnWngwTGRvYVB2RmRDWmxDWjlMYmdhYU5DMjlxTTB4M2lSQXg4SVk2Y0VNbVgtZk1UZV93STRoVXExWGJxOUE?oc=5",
     "analyzed": false
   },
   {

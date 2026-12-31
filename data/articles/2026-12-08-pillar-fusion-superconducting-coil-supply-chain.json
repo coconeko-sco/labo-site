@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-superconducting-coil-supply-chain",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-30",
+  "last_pillar_checked": "2026-12-31",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -30,6 +30,10 @@
     {
       "date": "2026-12-30",
       "note": "2026年12月、民間ベンチャーによる核融合装置での初プラズマ生成成功が報告され、商用化に向けた実証ステップが着実に進展している。"
+    },
+    {
+      "date": "2026-12-31",
+      "note": "2026年12月末、中国において新型プラズマ装置「SWORD」の稼働や試作炉「Nova-1」での初プラズマ生成が相次いで発表され、国家主導による核融合開発の加速と競争の激化が改めて浮き彫りとなっている。"
     }
   ],
   "revision_logs_en": [
@@ -52,6 +56,10 @@
     {
       "date": "2026-12-30",
       "note": "In December 2026, a private venture successfully generated the first plasma in a fusion device, marking steady progress in demonstration steps toward commercialization."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "In late December 2026, China announced the operation of the new plasma device 'SWORD' and the successful first plasma generation in the 'Nova-1' prototype reactor, highlighting the acceleration of state-driven nuclear fusion development and intensifying global competition."
     }
   ],
   "layers_ja": {
