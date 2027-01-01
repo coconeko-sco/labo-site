@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2026-12-31",
+  "last_pillar_checked": "2027-01-01",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -42,6 +42,10 @@
     {
       "date": "2026-12-30",
       "note": "2026年12月下旬の動向として、民間核融合ベンチャーによる「Nova-1」の初プラズマ生成成功が報告されるなど、AIデータセンターの膨大な電力需要を支える次世代エネルギーとしての核融合炉の実証ステップが着実に進展している。"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "2026年年末から2027年初頭にかけて、AIデータセンターの膨大な電力需要を満たす手段として核融合発電との直結を見据えた動きが加速している。また、MITの研究チームがAIを用いて核融合炉の強力磁場開発に成功するなど、AIインフラと核融合技術の相互補完的な発展が一段と鮮明になっている。"
     }
   ],
   "revision_logs_en": [
@@ -76,6 +80,10 @@
     {
       "date": "2026-12-30",
       "note": "As of late December 2026, private nuclear fusion ventures have reported successful initial plasma generation with devices like 'Nova-1', marking steady progress in demonstration steps for fusion reactors as a next-generation energy source to support the massive power demands of AI data centers."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "Between late 2026 and early 2027, momentum accelerated toward directly linking nuclear fusion power to satisfy the massive electricity demands of AI data centers. Furthermore, mutual and complementary advancements between AI infrastructure and fusion technology became increasingly evident, such as MIT researchers successfully utilizing AI to develop powerful magnetic fields for fusion reactors."
     }
   ],
   "layers_ja": {

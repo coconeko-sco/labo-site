@@ -1,5 +1,57 @@
 [
   {
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "source": "MIT News (Research)",
+    "title_ja": "核融合炉向け超伝導磁石のAIシミュレーション手法",
+    "domain": "エネルギー",
+    "stage": "研究段階",
+    "wonder_score": 9,
+    "what_is_it": "超伝導磁石内の微細構造欠陥が与える影響をAIでシミュレーションし、核融合炉の小型化を支える高磁場磁石の開発を目指すアプローチ。従来は困難だった複雑な欠陥の影響予測を効率化する。",
+    "bottleneck_broken": "微細欠陥が超伝導性能に及ぼす影響を正確かつ高速に予測できなかった物理的・計算上の制約を打破しつつある。",
+    "potential_impact": "炉の小型化と磁場強度の向上が両立し、核融合エネルギーの実用化に向けた最大のハードルの一つである磁石性能の限界が引き上げられる可能性がある。",
+    "japan_connection": "日本の核融合ベンチャーや超伝導線材メーカーにとっても、磁石の信頼性評価や設計プロセスの効率化において参照すべき重要な知見となる。",
+    "discovered_date": "2027-01-01"
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+    "source": "ScienceDaily (Energy)",
+    "title_ja": "環境中炭素分子による電荷移動制御の発見",
+    "domain": "素材",
+    "stage": "研究段階",
+    "wonder_score": 8,
+    "what_is_it": "極薄の環境由来炭素分子コーティングが粒子間の電荷移動を制御するメカニズムを解明した物理学の成果。地球初期の生命誕生や惑星形成における微小な電気的スパークの謎に迫る。",
+    "bottleneck_broken": "ナノレベルの界面における電荷移動の挙動を、環境要因を含めて精密に説明・再現できなかった学術的制約を克服した。",
+    "potential_impact": "環境発電や触媒設計、あるいは生命起源に倣った新しい化学合成プロセスの基礎原理として応用される可能性を秘めている。",
+    "japan_connection": "分子科学や表面物理学の分野で、日本の基礎研究機関が長年培ってきた界面制御技術と親和性が高いテーマである。",
+    "discovered_date": "2027-01-01"
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+    "source": "ScienceDaily (Materials)",
+    "title_ja": "ナトリウム超酸化物における1次元量子磁性の発見",
+    "domain": "素材",
+    "stage": "研究段階",
+    "wonder_score": 8,
+    "what_is_it": "極低温下でナトリウム超酸化物が1次元でのみ機能する奇妙な量子磁性を示し、電子スピンの対形成により非磁性状態へ移行することを発見した研究。物質の新しい量子状態を提示する。",
+    "bottleneck_broken": "3次元的な相互作用が支配的になりがちな固体中で、極限的な1次元磁気挙動を取り出して観測・制御する難しさを切り抜けた。",
+    "potential_impact": "新奇な物性を持つ次世代電子材料や、量子情報処理に関連するデバイスの基礎物性開拓につながる期待がある。",
+    "japan_connection": "国内の物性物理学・高エネルギー加速器や強磁場施設を用いた検証研究など、日本の得意とする基盤科学への波及効果が期待される。",
+    "discovered_date": "2027-01-01"
+  },
+  {
+    "url": "https://techxplore.com/news/2026-12-oxidation-key-reliable-production-high.html",
+    "source": "Phys.org (Energy)",
+    "title_ja": "ビスマステルル系熱電材料の酸化制御による性能向上",
+    "domain": "エネルギー",
+    "stage": "実証段階",
+    "wonder_score": 7,
+    "what_is_it": "産業技術総合研究所（AIST）の研究チームが、n型ビスマステルル系熱電材料の製造時に混入する微量酸素の濃度制御が熱電性能に大きな影響を与えることを突き止め、性能改善に成功した技術。",
+    "bottleneck_broken": "熱電変換素子の製造プロセスにおいて不可避とされてきた微量不純物（酸素）の制御不足による性能のばらつきや限界を解消した。",
+    "potential_impact": "工場や自動車の排熱を利用する熱電発電デバイスの信頼性と効率が向上し、未利用熱エネルギーの回収・再利用が現実的になる。",
+    "japan_connection": "日本の産業技術総合研究所の成果であり、国内の半導体・電子部品メーカーによる高効率な熱電モジュールの実用化を加速させる。",
+    "discovered_date": "2027-01-01"
+  },
+  {
     "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
     "source": "ScienceDaily (Energy)",
     "title_ja": "希土類を使わない高効率有機蓄光材料の発見",

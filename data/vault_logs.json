@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-01",
+    "theme": "AI開発",
+    "score": 6,
+    "title": "中国がAI時代の「暗号解読の脅威」に警戒感を強める理由",
+    "summary": "AIの進化が既存の暗号システムを無力化するリスクが高まっており、中国国内でも安全保障上の懸念が浮上。",
+    "labo_memo": "AI技術が国家の根幹に関わるセキュリティリスクに直結していることを示す動き。",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "AI開発",
+    "score": 4,
+    "title": "エヌビディアとデータセンター成長を支える3つのAIインフラ関連株",
+    "summary": "AIデータセンターの拡大に伴い、投資妙味があるとされる関連銘柄が紹介されている。",
+    "labo_memo": "インフラ需要の拡大を背景にした市場の一般的な投資分析。",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjF0UU5KRGY4VTlQclk3RnJKNHp2THVLdjZoS2hzT2RsWWIzVnNWVTItVGh5WEdaOGs4ZlQtalJWUmRQWFd6MTQ2M2hVOE5QTGhkRF9ZLU96WVh3QklEMWdHTHBES0QtUGlMUWFWc1A1SlJUR2d2Q1RhREdLRHNNYTc4Q21laFhiakR0NldSZFFhZlhZZ0xMbk5EcjNOUXFoR0pnMWpnSXhBWGd5RGlIYnVsQ1RYNUVHNFp1aFNWZmNVUXc4YU9sd25wajlPYlg0ZHRidlo5dVRSSXPSAeABQVVfeXFMTzd5TXdnUzFlNUF0VjUzc2xrSmtTYWx6cElvODN5QkJWcl9sbHhPZTJ5MmRrYzhMNGdfc1NDYXhYSUIwMXVweXV0TDF6aGxPVkd6ZVI1dWJhcUJHQ21nZWJwZFFDUnIyQXZFdFlrclN4WU5MNnNfbTh5anFRTEVxRkhkbElnQ1hqRlhkOURRMXBfcUJiVHI5Nkw1aTA3bTJfT3BoUER1YzF4UHNKa1JfbzBaUzlwempzWm5JVUxaVEpQQzFiQl8wcFF0aXJQd0Z3V1Jsc2dyLVotekZGODVaVWE?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-31",
     "theme": "南鳥島レアアース",
     "score": 8,
@@ -9,6 +29,137 @@
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9jRDFadlNPbTJFb1ZqdGtsaXlaemFKMm5hc05uMjBBUjNnQ09vNGtYMUozWThYVm9kSGF4aE42bm1uWDVD?oc=5",
     "analyzed": true,
     "article_slug": "skipped_duplicate"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "政府、南鳥島レアアース泥開発に3702億円を投じる方針を固める",
+    "summary": "政府は南鳥島周辺の海底レアアース採掘に向け、約3702億円の巨額予算を投入する方針を決定した。",
+    "labo_memo": "国家インフラとしての供給網防衛へ、いよいよ実証から本格投資フェーズへの引き上げ。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CUTRldkQ3ZEI2dV8wTjRaZ3JKZFRHaG1VTTNHX3l1N0FnWmJ3b3plQ2FuYW5OdlF2b0hHMUU4Y19FTkRjejY3X0lLNmllTFVQRjB4aE93?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "核融合",
+    "score": 7,
+    "title": "現実味を帯びる核融合発電、日本の強みと今後のロードマップ",
+    "summary": "核融合発電の実用化に向けた議論が活発化し、日本が持つ超伝導などの周辺素材技術に注目が集まっている。",
+    "labo_memo": "素材・部品供給での優位性をいかに商用炉の主導権に繋げるかが勝負。",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwaGx5ZlJJQ1NmeFVaM2htbTlTT2p6NEJpWWdZYzF0NC0zcnpuNTd2WUMteHpVSlEwX0JyLUFDalJUeVJ1Q1BEU2JFcFh6ODdlNEFyeTQwaDhCX2pQd3BnaEN3OTF6bmVKRVlUTQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "核融合",
+    "score": 3,
+    "title": "最新の現場から読み解く、核融合発電と原子力発電の決定的な違い",
+    "summary": "従来の原子力発電と次世代の核融合発電では、安全性や燃料の仕組みにおいて本質的な差があることを解説。",
+    "labo_memo": "一般向けの基礎理解を深めるライトな啓発記事。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQ1BibzNxQ3dkeFVVcndGMTV3bTBRVTVYTUpibFVMWVZITmVzVGtaczRucm42bG1uUC1id3ZHTmlvdUVMb2JHb1FkUDZyZFk?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "核融合",
+    "score": 8,
+    "title": "データセンターの進化論、GPUから核融合まで見据える2027年の展望",
+    "summary": "急増するAIの電力需要を満たすため、データセンターと核融合電力の直結を見据えた動きが加速している。",
+    "labo_memo": "「AIの進化には核融合電力が必要」という構造的必然性が市場の共通認識になりつつある。",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNm50NU5VM0RTdi1VUDQ4UkhpNkhwRkpXT296MVFPVnVLVGlSMlhaTklSRWc3VnExWkpYMVBuSHBYbzB4ZGhmb3FrWE1DVjA4R19yNmM0bkdydXQ0cXpPOTAyc0puaHdueF9hbUZQSF9PejdQNWM0dHVqbVZVLXRhNGxiRjN5RUU?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "核融合",
+    "score": 6,
+    "title": "AIを活用したアプローチにより、核融合炉向け強力磁場の開発が前進",
+    "summary": "MITの研究チームがAIを用いて核融合炉の磁場制御用コイルの性能向上に成功したと発表。",
+    "labo_memo": "「核融合制御にAIが不可欠」であることを示す好例。技術の相乗効果が加速中。",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "核融合",
+    "score": 6,
+    "title": "低コスト化とスピードを武器に台頭する、次世代の核融合スタートアップ",
+    "summary": "民間資本を背景にした新興企業が、従来よりも安価かつ早期の核融合炉実現へ向けてしのぎを削る。",
+    "labo_memo": "国家プロジェクトだけでなく、民間ベンチャーのスピード感が全体の開発を押し上げる。",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFE3UnhvYVZZZEswbENRbHk0NFdMQkJGSFJMMXFiczdsMFJrNzdNTlFtMDJhY0JvSjRJSUJVR0N2YnlIRnRDSGc0QkdIOWNBa1lXd1JXdDFEUkptSl9IMy04VmZpcU9POE9rWG1nMmNnSlJBaXh5dG9NdEQzSktzREUwMHlLRHZoVmFXR0RMMUd2a25KVDhoY0tPTGdWWTdFb0FnWWs0NGZ3blFYSkE?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "全固体電池",
+    "score": 4,
+    "title": "5分で充電可能な全固体電池、なぜ今も私たちの車に搭載されないのか",
+    "summary": "優れた性能を持つ全固体電池だが、製造コストや耐久性の壁を越えて普及するにはまだ時間を要する。",
+    "labo_memo": "技術の実現性と、商業ベースでの大量生産・コスト低減の間にある現実的なギャップ。",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGazRGVFh5c2oyZFZ6MHRFT2Y5Ym1PczRZZXkxdDFORWNqaFRMUGZPblFacW5KMXMxMG45NDRWN19xMkVJZ3EwOUwxeGRQcG1oNV9DbjZjZHZ2UDhyRjM2alB5eUEzSHBUdUpVYjBuajB5eEhZUHc?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "米国の規制強化のなか、中国Z.aiが半導体分野での新たな成果を匂わせる",
+    "summary": "包囲網が狭まる中でも、中国企業が独自に半導体やAI処理の効率化を進めているとの観測。",
+    "labo_memo": "制裁下であっても撤退できない中国の執念と、開発の泥臭い内情。",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 3,
+    "title": "2026年回顧：半導体およびエレクトロニクス業界における主要な10の買収劇",
+    "summary": "サプライチェーンの再編成が進んだ2026年、半導体業界で行われた大型M&Aの総括。",
+    "labo_memo": "業界全体の合従連衡のトレンドを俯瞰するデータ。",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmVoVy1RaTBFeE01NEh6Q0txZlp2UHdncVBtY2FodHJWTkREMy1obVFsZmZiYkhPeUdFdWlKSmpyT0lEM1Q4dm9qZk9fSEZzNGUxWVAzRk12alZRdl90VG80M0R2ZkVJTm11cHo0MS0xWkZTS0VKUGVTZEFPNUs3RVdKcGF4aWhUclNKWll4bXJNMDU1N1E?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 3,
+    "title": "アナログ・デバイセズ：AI革命はデータセンターの枠を超えて広がる",
+    "summary": "AIの普及に伴い、末端のセンサーや半導体など周辺エコシステム全体に恩恵が波及しているという分析。",
+    "labo_memo": "インフラ全体を見据えた投資視点のひとつ。",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUM3T3Z2cGs2X3FVcmhQSjJBeEw4RlFRV0xsX25mVl9hampFcThIUnQyczMzQ1hZeUV2LUpsOGc2N3ByV3Z4QWtvVkxoakZqcWVmUTl1dmdSV0JZdV9TQTZKQTlmVXNoM2NMOGpLQlhpbVhtZE9VMXNmSF9Ja242NjZjQ2pMeGI3OHYtVVhJNFVBZmxFMnFPX3FFYnA1T2RSX3JB?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 8,
+    "title": "アルファベットとスペースX、2027年の宇宙ベースAIデータセンター打ち上げレースへ",
+    "summary": "電力不足を突破するため、宇宙空間でのAIデータセンター構築に向けた動きが加速している。",
+    "labo_memo": "低軌道の陣取り合戦とエネルギー制約を突破する未来のインフラ構想。",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ta2FqTFc2QnYySXZQX19FWDlMUFpBN2YwbmdIZm5UN1hzRTV0cmI0MUc3dzVFQk04S2VjblhFcHNncDRFdFFrVVNPeTQ2a1JYMG9hSk9hcmUyQzlTejRjRnNOaUdjNXVlQk9hVWZFelpjelVBVFE?oc=5",
+    "analyzed": true,
+    "article_slug": "2026-12-31-space-ai-datacenter-us-china-2027"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 3,
+    "title": "オン・セミコンダクター株が半年で25%下落、アナリストは1年で85%のリターンを予測",
+    "summary": "株価の低迷が続く半導体関連企業について、今後の急回復を見込む分析が報じられている。",
+    "labo_memo": "市況の波が大きい半導体セクターの典型的な値動き。",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUEEydXNpYk1USld3R2xjbFNHUW9XU3I3SEloRWEtTGxlTF9LWWdDSlQtZk9HSlNxYWZkYU1wWURzUXY0ODNaUFU5N0RTOTROdUZETzQyTFNuZFJueGVXY0ZZYmhWRURFWXNYcHM2bGpMWFpIdjlFbU11X3RjODV5ZndOQzREZ2tla19zRy1OcnJuR3pkUFBndkNoU3h0MXE3TzBuN1plZWdJU0F6ZmFBZjJZYzBXSzlqc00wMndRTnU5NDg5VTduMThEcENVYjdvemN3Uzk1ZnQ4ZXNQbDlhVnF2eFM?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 2,
+    "title": "NPU搭載マルチプロトコル無線SoCによるエッジAI導入の加速",
+    "summary": "無線通信チップにNPUを統合することで、エッジ側でのAI処理の実装を容易にする技術解説。",
+    "labo_memo": "端末側での省電力AI処理を進めるための地道なデバイス進化。",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZnBKdkk4b2htclBRWlNFeVY4TTdObjJ4TzhGQkdmX0FXZlBFNHdJWmJPQkRfZVZlUjVsQmhnM2FWRXB6Umd1Vm8tMlNHNUNhZEk5ZlRBcnpVM1BuVjBKN2laNTJzUnV4SFlUQXFCN3VNa3NmU1I0alFrWVpLLUI1ODkxVnpaX3d6QVliZmp0S0gwTW5PdkR6Ml8wUVZtZ3FrZlE0UW5BcWc2RHZXaDczS20wTWpoMzI2c0NGWEZsUnJVbWFhTzdqS3FwNl8yZ2JYWVlBTmc3RnR5cHdz?oc=5",
+    "analyzed": true
   },
   {
     "date": "2026-12-30",
@@ -148,6 +299,26 @@
     "summary": "半導体後工程の大手と巨大クラウド事業者であるアマゾンの双方が、AIインフラのサプライチェーンで優位性を競う。",
     "labo_memo": "インフラの川上から川下まで、次世代の利益構造をめぐるプレイヤーの陣取りが激化している。",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHVkWXdwOHRaVWVtY204WHEwU2tvVlFVM28xeFJfM2xHa3p0QlRuZmZYVkNQbXdVQlBYVWlOR2lTeFVMbG5zR3g0dzEyOF9ZdWZQVGJKN2doOS1HSUVUajhjX2RoYnMwUXAwMy1HZ3pZS19PNjJwYXI4Q2xvT29QMGdoNWVrd3FhdmlGUkVlX3RkV0RzWHcydUl0Vmtnd29wU0c4eXgta0R0WTlaaVhTT2wtMDE0QUJaS1JjVUlFb0k?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "WeLion社が約3億ドルを調達、半固体電池の量産と全固体電池開発へ",
+    "summary": "中国の電池メーカーが巨額の資金調達を実施し、次世代電池の量産体制と全固体化への投資を急ぐ。",
+    "labo_memo": "巨額投資による中国勢の物量作戦に対し、日本勢がどう差別化するか。",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VUV9YamNkLXpOXzRyLTNQM0ltQnNWNzJ3XzM2MFVKRy1vRVJwcjFtY0dIY1BmaE55QlFTZTRxTlM4NC0weGdTTEwwNlp5bWRJcndYTHZqVEo5QQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "中国による知財の窃取は、米国のAI優位性を揺るがす脅威となるか",
+    "summary": "米国の先端AI技術や知財を守るため、安全保障上の規制と監視がさらに厳格化されている。",
+    "labo_memo": "AI開発競争の裏で繰り広げられる、サイバー空間と経済安全保障の攻防。",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oZjVmazQzX21UbVFtaE1ZVXF6XzBnS3l3OUFSMXYwaGx1eVU1emE5bFhDdkpQX3pOMmhPNEJTMjZoNHVmSm02eVZhQVpLMXc5ZVpUcTdHdlBpUUt6em8taEk4OVNTZW00czFBaENZUWhwU2ZGYXVNVTExcw?oc=5",
     "analyzed": false
   },
   {
@@ -369,7 +540,8 @@
     "summary": "米国の安全保障上の観点から、中国製AIの台頭に対抗するためオープンモデルを国家戦略として位置づける動きが強まる。",
     "labo_memo": "AI覇権争いはもはや単なる技術競争ではなく国家存亡の地政学そのもの。",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTLS1fM3cxOVl1NnY3dlNvLWpMMnU3M25lejNKaHhQcFZZdmlIdkdFdkc0amlQMXJwNWMwYVdUS2RwczNfNHBHQ2NuUktrTVdOUHJ1SUdDdTNzQnBVWHk2ZzBtSWxSUQ?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-31-space-ai-datacenter-us-china-2027"
   },
   {
     "date": "2026-12-28",
@@ -409,7 +581,8 @@
     "summary": "米中分断の最前線にある東南アジア諸国において、経済的・実務的な理由から、双方のAIインフラやエコシステムの両取りを迫られるジレンマを報じている。",
     "labo_memo": "新興国がどちらか一方に絞れず、米中双方の規格に依存せざるを得ない現実の構図。",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU19pZVVzWlZVeFQ4SVFMU1ZkTWdTanQzSGNCY1AxLWNPUnJfZ3pYNWZJLVo4NEFBRF9lNmZCNjY1T3I5TWRQNkI3VmZhSUYtVXF4QTVxa2ZvUS1tcm1GWXFZdnhQeUlyMlcxcG92ZXJlOVM3ZGtnWGgzOV9iNUdXUHhyNUhIUXo3Njc1WmRRYV9mb0h0Z2hGMVlKajhBckEwazNkUEI0cnFkR0xSTnlETm50Z0YtWm1NcWo5YnhR0gG-AUFVX3lxTE03NTFCMl9XT3V0QTRfNlczeHZxbDhXZXlJZFFIWTlobmpyNUwwY2Rlc0IyLWptX2sxU2o3b05WQ1BMYUZJcXhuekRDczN0QVpwNG5OZksxNW8zSXNQOFBhTWRCcnRzdnlwUWRzU0tkMFM0bXRwdFVQTGdsS3dlU2o2R0ppQm5ZenRsaWl3QnRna3ZQd0g2aUJzWjVlekx3SnU1S19la1RZemhNdThlREFVdG4yRzFYdVFXNk5udlE?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-31-space-ai-datacenter-us-china-2027"
   },
   {
     "date": "2026-12-28",
@@ -599,6 +772,16 @@
     "summary": "NVIDIAが単なるチップ販売からAIハードウェアのレンタル・運用監視企業へと転換を図る。継続的な収益源の確保を目指す。",
     "labo_memo": "ハードウェアの「所有」から「利用」へのシフトは、AIインフラの寡占をさらに加速させる。",
     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "南鳥島レアアース開発に約4300億円規模を投資、2031年度の商業利用を目指す",
+    "summary": "関連投資を合わせて約4300億円規模を投じ、2031年度の商業化という明確なタイムラインが示された。",
+    "labo_memo": "2030年代初頭の自給確立に向けた現実的なスケジュールが動き出した。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42OGdPdHFiWG95UVdmdHRuWnFyc0VpcVRrZ3N1dURpUFVGOGpMMXpnenJZaU1uR0QwVlBweVNiUFhIVEhuQm1fX01JUU44c21DRHJvNnJDaG00QUY1anAyLUt2eGR4eEk?oc=5",
     "analyzed": false
   },
   {
@@ -2630,7 +2813,8 @@
     "summary": "膨大な電力を消費するAIデータセンターの維持には、次世代の原子力エネルギー確保が不可欠であるという指摘。",
     "labo_memo": "AIの進化スピードが、国家のエネルギー政策を強制的に核融合・原子力シフトへ加速させている。",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFNkS2pSUnY5WTlLcmg2X21xNURneDBWanRXY25OSkYxMTJubDFyWEFfYVZLcmJGRngyWTFPb1EwaWxrNm9yei1Qd3NkMU9lZGlRc0pIa0xaNmx3amtjWmxKZ0R4Mk1qQ3ZJTVJNZzJSZmNneUhaT2pwQmxqZVgteUV1OWY3cGQ1Z3gwS0hrV3dZYTd4ZTI1QXdzcHFHcGlKQzQzdUN1OXlPZUNCOFNYZmRLbFhqUTBJTnlrYkNiQdIBxAFBVV95cUxOQlRaSnJXUmp5MS1hZGFhcHlSX3RaaTRYSlI0c2h5T2dYSzAzT2JKX0Z5OVNjYndqVk9qX2dWNDVGRXdDQ29lRm41TEZ2UW5NNkk3N2t4cWVmTTBBeXVGd2g5Y21ibXZ6eVQxanZLcVVyUFdHRTVoUWhiSnpGZnQwUC1yc0Q0OV9hd3hNYjFkS0RRS3Z4SktXMjN1cmwxdXVSRjBFYlkzWWJqMEVmSGNUNGxxYmROSkRlR19GaEF4bUpoanNx?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-31-space-ai-datacenter-us-china-2027"
   },
   {
     "date": "2026-12-17",
@@ -3331,7 +3515,8 @@
     "summary": "マイアミでのサミットを通じ、米国のAI戦略とテック企業の利害が国家安全保障と密接に結びついている現状が浮き彫りに。中国の追い上げに対し、西側諸国が結束を強める動き。",
     "labo_memo": "国家と巨大テック企業が運命共同体化する「シリコン帝国」の現実。",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PVmJNWndNNkFlMnVxVkRBbVBOTl9ZRmhIQWxyVllnc1VrVUFMSmRBd19XbHo2TFNZYU1wSnFvNmxhUHhOY1FZSmxIUDNsVVotZkM3V1ZiR2dmWFdFR3Vz?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2026-12-31-space-ai-datacenter-us-china-2027"
   },
   {
     "date": "2026-12-15",
@@ -6134,6 +6319,16 @@
     "summary": "海洋採掘技術が進む一方、中国が握る圧倒的な精錬シェアとコスト競争力が早期商業化の最大の壁として立ちはだかる。",
     "labo_memo": "「日本が素材を止めれば中国は作れない」という幻想を捨て、自前で精錬インフラを持たないと茹でガエルになる。",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSmR2elg0N1U0Q1o4Vi1sV0lvdGdYUmlzVmI1LUZHN2FiT3dvaTh4a05qdVdJTFE3b29QbHVhMEhjTWNyMzZnX0F0VXlRSlhuVnpqWGNsQ05vNnc?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-10-19",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "進む採掘技術の一方で、精錬の「脱中国依存」が最大の見えない壁に",
+    "summary": "南鳥島沖の採掘技術は着実に前進しているが、その後の国内精錬インフラの構築が急務となっている。",
+    "labo_memo": "採掘しても中国の精錬シェアに依存すれば意味がない。国内サプライチェーンの再構築が鍵。",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uOXVoMHB0TnRnMEp6YzZYb2FHOXFDRk5FbDBVSk1BYmlFYzhaaXJrNHFrNlFJWWE0WTRsTTVwcGlKQnl6S1JOQTdOZU9wNTJQMldzUmRnM2t0azdneHpzc1hGSk9od0xEcTRMVmJnRGI?oc=5",
     "analyzed": false
   },
   {
