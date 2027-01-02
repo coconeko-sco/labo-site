@@ -1,5 +1,57 @@
 [
   {
+    "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+    "source": "MIT News (Research)",
+    "title_ja": "シナプスの隠された構造の解明",
+    "domain": "医療",
+    "stage": "研究段階",
+    "wonder_score": 8,
+    "what_is_it": "脳内の神経信号の拠点であるシナプスの微細な構造と機能を明らかにする研究。脳の複雑な情報伝達メカニズムの解明に迫るものである。",
+    "bottleneck_broken": "これまで観察が困難だった脳のナノレベルの結合構造を可視化する制約を克服しつつある。",
+    "potential_impact": "神経変性疾患の早期発見や、脳の学習メカニズムを模した次世代ニューロモーフィックAIの設計思想に影響を与える可能性がある。",
+    "japan_connection": "日本の脳科学研究や、先端の電子顕微鏡・解析技術を持つメーカーとの共同研究の発展が期待される。",
+    "discovered_date": "2027-01-02"
+  },
+  {
+    "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly",
+    "source": "MIT News (Research)",
+    "title_ja": "成人脳の急速な学習メカニズム",
+    "domain": "医療",
+    "stage": "研究段階",
+    "wonder_score": 8,
+    "what_is_it": "成人した脳のネオコートックスにおいて、新しい情報を素早く学習する急速なシナプス可塑性の形態を発見した研究。大人でも脳が柔軟に情報を処理できる仕組みを説明する。",
+    "bottleneck_broken": "「成人の脳は学習能力が硬直化する」という従来の神経科学的通説における変化のプロセスを再定義する。",
+    "potential_impact": "効率的な教育プログラムの開発や、成人のリハビリテーション、さらにはAIの急速適応学習アルゴリズムの改良につながる可能性がある。",
+    "japan_connection": "高齢化が進む日本において、認知機能の維持や効果的なリカレント教育システムの構築に知見をもたらす可能性がある。",
+    "discovered_date": "2027-01-02"
+  },
+  {
+    "url": "https://techxplore.com/news/2026-12-energy-2d-maze.html",
+    "source": "Phys.org (Energy)",
+    "title_ja": "二次元迷路構造によるエネルギー制御",
+    "domain": "エネルギー",
+    "stage": "研究段階",
+    "wonder_score": 9,
+    "what_is_it": "電極内部のナノサイズ構造における、理想的な二次元迷路状の幾何学配置がエネルギー貯蔵性能に与える影響を解明する研究。微細な孔の形状制御による効率化を目指す。",
+    "bottleneck_broken": "蓄電デバイスや電極における従来の複雑で非効率な内部構造の最適化という物理的・設計的制約に挑んでいる。",
+    "potential_impact": "次世代電池やスーパーキャパシタの蓄電容量と充放電効率が飛躍的に向上し、エネルギーインフラの小型化に寄与する。",
+    "japan_connection": "日本の素材メーカーや電池部材メーカーが持つ得意とするナノレベルの構造制御技術と方向性が合致する。",
+    "discovered_date": "2027-01-02"
+  },
+  {
+    "url": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
+    "source": "Phys.org (Energy)",
+    "title_ja": "AIを活用したグリーン水素製造の効率化",
+    "domain": "エネルギー",
+    "stage": "実証段階",
+    "wonder_score": 8,
+    "what_is_it": "クリーン電力を用いた水素製造プロセスにおいて、AIを用いて装置の摩耗や劣化を軽減する技術。プロセスの安定稼働とコスト削減を同時に狙う。",
+    "bottleneck_broken": "グリーン水素製造における設備劣化の予測困難さと、それに伴う高いメンテナンスコストの壁を打破しようとしている。",
+    "potential_impact": "水素エネルギーの商用コストが下がり、鉄鋼業や化学工業などの脱炭素化が一気に現実味を帯びるようになる。",
+    "japan_connection": "水素サプライチェーンの構築を目指す日本の総合重工業やプラントエンジニアリング企業にとって重要な基盤技術となる。",
+    "discovered_date": "2027-01-02"
+  },
+  {
     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
     "source": "MIT News (Research)",
     "title_ja": "核融合炉向け超伝導磁石のAIシミュレーション手法",

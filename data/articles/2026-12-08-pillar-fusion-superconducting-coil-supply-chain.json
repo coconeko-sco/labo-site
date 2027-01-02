@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-superconducting-coil-supply-chain",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2027-01-01",
+  "last_pillar_checked": "2027-01-02",
   "revision_logs_ja": [
     {
       "date": "2026-12-11",
@@ -34,6 +34,10 @@
     {
       "date": "2026-12-31",
       "note": "2026年12月末、中国において新型プラズマ装置「SWORD」の稼働や試作炉「Nova-1」での初プラズマ生成が相次いで発表され、国家主導による核融合開発の加速と競争の激化が改めて浮き彫りとなっている。"
+    },
+    {
+      "date": "2027-01-02",
+      "note": "2027年1月、日本政府と民間が一体となり核融合発電の実用化に向けて総額1.2兆円規模の投資を行い、2030年代の発電実証を目指す方針が示され、サプライチェーン自立に向けた国家プロジェクトが本格化している。"
     }
   ],
   "revision_logs_en": [
@@ -60,6 +64,10 @@
     {
       "date": "2026-12-31",
       "note": "In late December 2026, China announced the operation of the new plasma device 'SWORD' and the successful first plasma generation in the 'Nova-1' prototype reactor, highlighting the acceleration of state-driven nuclear fusion development and intensifying global competition."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "In January 2027, the Japanese government and private sector launched a 1.2 trillion-yen joint investment initiative to commercialize nuclear fusion power, aiming for power generation demonstration in the 2030s and accelerating national projects for supply chain self-sufficiency."
     }
   ],
   "layers_ja": {

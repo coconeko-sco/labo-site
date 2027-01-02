@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "source_urls": [],
   "mp3_file": "/audio/2026-12-09-pillar-cross-three-themes-master-map.mp3",
-  "last_pillar_checked": "2027-01-01",
+  "last_pillar_checked": "2027-01-02",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -51,6 +51,10 @@
     {
       "date": "2026-12-30",
       "note": "2026年12月下旬の最新状況：民間核融合ベンチャーによる初プラズマ生成成功など技術実証が着実に進む一方、トヨタの全固体電池の実用化・量産化に向けた実行フェーズへの移行が鮮明となり、次世代エネルギーとモビリティの社会実装に向けた動きが一段と加速している。"
+    },
+    {
+      "date": "2027-01-02",
+      "note": "2027年1月時点の最新状況：核融合発電の実用化に向けて日本政府と民間が一体となり総額1.2兆円規模の投資を行う方針が固まり、2030年代の発電実証に向けたインフラ自立と国家プロジェクトとしての動きが一段と加速している。"
     }
   ],
   "revision_logs_en": [
@@ -93,6 +97,10 @@
     {
       "date": "2026-12-30",
       "note": "Update as of late December 2026: Technical demonstrations continue to make steady progress, such as the successful first plasma generation by a private nuclear fusion venture, while Toyota's shift toward the execution phase for the practical application and mass production of solid-state batteries has become increasingly clear, further accelerating the movement toward the social implementation of next-generation energy and mobility."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "Update as of January 2027: The Japanese government and private sector are joining forces to invest a massive 1.2 trillion yen toward the realization of nuclear fusion power, accelerating the national project and infrastructure self-reliance targeting power generation demonstrations in the 2030s."
     }
   ],
   "layers_ja": {

@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-tokamak-vs-helical-vs-laser",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2027-01-01",
+  "last_pillar_checked": "2027-01-02",
   "layers_ja": {
     "fact": [
       "米国や中国は、AIデータセンターの電力需要に対応するため、出力を上げやすいトカマク型核融合炉の開発を急いでいる。",
@@ -52,12 +52,20 @@
     {
       "date": "2026-12-24",
       "note": "2026年12月、商用化を見据えた核融合炉の設計や、消耗・交換を前提とした保守システムの重要性についての分析が発表され、実務的な運用課題への対応が進められている。"
+    },
+    {
+      "date": "2027-01-02",
+      "note": "2027年1月、日本政府と民間による総額1.2兆円規模の核融合投資が打ち出され、2030年代の発電実証に向けた国家プロジェクトが本格化している。"
     }
   ],
   "revision_logs_en": [
     {
       "date": "2026-12-24",
       "note": "As of December 2026, analyses regarding the design of fusion reactors aiming for commercialization and the importance of maintenance systems premised on consumption and replacement have been published, advancing responses to practical operational challenges."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "In January 2027, the Japanese government and private sector launched a 1.2 trillion yen investment initiative for nuclear fusion, accelerating a national project aimed at power generation demonstration in the 2030s."
     }
   ]
 }

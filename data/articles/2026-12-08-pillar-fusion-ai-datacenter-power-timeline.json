@@ -9,7 +9,7 @@
   "slug": "pillar-fusion-ai-datacenter-power-timeline",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2027-01-01",
+  "last_pillar_checked": "2027-01-02",
   "revision_logs_ja": [
     {
       "date": "2026-12-13",
@@ -46,6 +46,10 @@
     {
       "date": "2027-01-01",
       "note": "2026年年末から2027年初頭にかけて、AIデータセンターの膨大な電力需要を満たす手段として核融合発電との直結を見据えた動きが加速している。また、MITの研究チームがAIを用いて核融合炉の強力磁場開発に成功するなど、AIインフラと核融合技術の相互補完的な発展が一段と鮮明になっている。"
+    },
+    {
+      "date": "2027-01-02",
+      "note": "2027年1月初期の動向として、日本政府と民間による総額1.2兆円規模の核融合発電への投資計画が浮上し、2030年代の発電実証に向けたインフラ構築の動きが国家プロジェクトとして一段と具体化している。"
     }
   ],
   "revision_logs_en": [
@@ -84,6 +88,10 @@
     {
       "date": "2027-01-01",
       "note": "Between late 2026 and early 2027, momentum accelerated toward directly linking nuclear fusion power to satisfy the massive electricity demands of AI data centers. Furthermore, mutual and complementary advancements between AI infrastructure and fusion technology became increasingly evident, such as MIT researchers successfully utilizing AI to develop powerful magnetic fields for fusion reactors."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "In early January 2027, a joint public-private investment plan of 1.2 trillion yen for nuclear fusion power generation emerged in Japan, further solidifying national project efforts toward power generation demonstration in the 2030s."
     }
   ],
   "layers_ja": {

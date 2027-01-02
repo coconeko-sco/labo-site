@@ -9,7 +9,7 @@
   "slug": "pillar-rare-earth-china-refining-bottleneck",
   "date": "2026-12-08",
   "source_urls": [],
-  "last_pillar_checked": "2027-01-01",
+  "last_pillar_checked": "2027-01-02",
   "layers_ja": {
     "fact": [
       "レアアースの供給網において、中国が精錬・分離プロセスの大部分を占めている。",
@@ -62,6 +62,10 @@
     {
       "date": "2026-12-31",
       "note": "2026年12月、日本政府は南鳥島沖のレアアース開発に向けて2026年度予算に205億円を計上し、2031年度の商用生産開始に向けた体制構築を急ピッチで進めています。"
+    },
+    {
+      "date": "2027-01-02",
+      "note": "2027年1月、日本政府は中国による鉱物輸出管理の強化に対抗するため、南鳥島沖のレアアース開発に向けて今後5年間で3000億円規模を投じる方針を固め、2月の本格採鉱試験や2031年度の商用化に向けた動きを一段と加速させています。"
     }
   ],
   "revision_logs_en": [
@@ -84,6 +88,10 @@
     {
       "date": "2026-12-31",
       "note": "In December 2026, the Japanese government allocated 2.05 billion yen in the fiscal 2026 budget for rare earth development off Minami-Torishima, accelerating efforts to establish a framework for commercial production by fiscal 2031."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "In January 2027, to counter China's tightened mineral export controls, the Japanese government finalized a plan to invest approximately 300 billion yen over the next five years in offshore rare earth development near Minamitorishima, further accelerating preparations for full-scale mining tests in February and commercialization by fiscal 2031."
     }
   ]
 }

@@ -1,5 +1,36 @@
 [
   {
+    "date": "2027-01-02",
+    "theme": "南鳥島レアアース",
+    "score": 7,
+    "title": "南鳥島沖レアアース、2月に本格採鉱試験へ 泥50トンの先にある商用化の壁",
+    "summary": "2月に予定されている泥50トンの本格採鉱試験に向けた動きと、商用化に向けた技術的・経済的ハードルを解説。",
+    "labo_memo": "現場のテストケースとしては重要だが、スノーボール的な量産化への道筋はまだ長い。",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TUFByVVlvdXZRell1a2dpUlhmX1pIVW8ycmVRR05RczNXbzAwSXVDb3VscjlpU1YybDc5VW0wbWhVZzR1RnFHRVh5dkdvWnJKalh2Sg?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "核融合",
+    "score": 9,
+    "title": "核融合発電の実現へ官民で1.2兆円投資、2030年代の発電実証を目指す",
+    "summary": "日本政府と民間が一体となり、核融合発電の実用化に向けて総額1.2兆円規模の投資を行い、2030年代の発電実証を狙う。",
+    "labo_memo": "日本がインフラ自立を死守するための実質的な国家プロジェクト。",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52d0x2R0xCNjVlN2g5UmN0Ykh4RjlmOFdkaFA2QlFnaHI2dWZiLU14VWN6eFlmLTdBMENFUFJ1VzU4NFZy?oc=5",
+    "analyzed": true,
+    "article_slug": "2027-01-02-nuclear-fusion-1-2-trillion-yen-investment"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "世界で加速するフィジカルAI開発、日本の成長投資と安全性の課題",
+    "summary": "ロボットなどの物理空間と融合する「フィジカルAI」の開発が世界的に進む中、日本の投資戦略と安全保障上の課題を検証。",
+    "labo_memo": "ソフトウェアからロボット・インフラの物理層へ移行するAIの次の戦場。",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBST3JMRnRjMVJjTm5LVHVtbkdZVlRuZkJOS3kzNEs3azlrTWdmU0JQVFJkVm1meWN4c2tKZ0xBYV95ZXll?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2027-01-01",
     "theme": "AI開発",
     "score": 6,
@@ -18,6 +49,126 @@
     "labo_memo": "インフラ需要の拡大を背景にした市場の一般的な投資分析。",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjF0UU5KRGY4VTlQclk3RnJKNHp2THVLdjZoS2hzT2RsWWIzVnNWVTItVGh5WEdaOGs4ZlQtalJWUmRQWFd6MTQ2M2hVOE5QTGhkRF9ZLU96WVh3QklEMWdHTHBES0QtUGlMUWFWc1A1SlJUR2d2Q1RhREdLRHNNYTc4Q21laFhiakR0NldSZFFhZlhZZ0xMbk5EcjNOUXFoR0pnMWpnSXhBWGd5RGlIYnVsQ1RYNUVHNFp1aFNWZmNVUXc4YU9sd25wajlPYlg0ZHRidlo5dVRSSXPSAeABQVVfeXFMTzd5TXdnUzFlNUF0VjUzc2xrSmtTYWx6cElvODN5QkJWcl9sbHhPZTJ5MmRrYzhMNGdfc1NDYXhYSUIwMXVweXV0TDF6aGxPVkd6ZVI1dWJhcUJHQ21nZWJwZFFDUnIyQXZFdFlrclN4WU5MNnNfbTh5anFRTEVxRkhkbElnQ1hqRlhkOURRMXBfcUJiVHI5Nkw1aTA3bTJfT3BoUER1YzF4UHNKa1JfbzBaUzlwempzWm5JVUxaVEpQQzFiQl8wcFF0aXJQd0Z3V1Jsc2dyLVotekZGODVaVWE?oc=5",
     "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "2031年度の商用化を目指す南鳥島沖レアアース開発と、一筋縄ではいかない国内採掘の現実",
+    "summary": "2031年度の商用生産に向け動き出す南鳥島沖レアアースだが、愛媛の事例などが示す通りコストや技術面での壁は高い。",
+    "labo_memo": "期待先行を戒めつつ、中長期の供給網防衛として冷徹に見極める必要がある。",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kQjZYT3F3ek9CbGZ2WEJyWV8waGw2Zkp0dndFMmVIeDBxcXNGOHFYWkEtX0lvWUNxdVFzV0JjRmJYLThDZjBrRkw4ZUg2TEY0aUpYcGVrYw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "南鳥島レアアース",
+    "score": 8,
+    "title": "政府が南鳥島沖レアアース開発を加速、5年間で3000億円規模の投資へ",
+    "summary": "中国による鉱物輸出管理の締め付けに対抗するため、政府が南鳥島沖のレアアース開発に5年間で3,000億円を投じる方針。",
+    "labo_memo": "安全保障予算の枠組みで中国依存を断ち切るための実務的な国家投資。",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Udjc5a2xpS0t1MXpiVFZKdVRsbnU2SnhZTGRsNmVNRzQ4THFmNFJRYTNtMkhqdWVvVmstdkQ4RWhURHRaUGtLdURUTklPR0R1V2tBSUcyMXU1MUFvWXhJakVpOXhQVjQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "中国の鉱物輸出規制強化に対抗し、日本政府が海底レアアース開発へ資金を投入",
+    "summary": "中国の強まる輸出管理を背景に、日本が海底レアアース開発への資金拠出を急ピッチで進めていると海外メディアが報道。",
+    "labo_memo": "地政学リスクが国内インフラ投資のスピードを強制的に引き上げる典型例。",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjBCMS0xeG9jbDJiYjF6Qm53R05fT0Q4dVJCaXpSNFU4NlUtcnd5VkZiZlMzTUNYbFBNNlcyUmZFSG5IaUMzYVhwNHhGM0ZLa2NfZndzemhYVE9VbkZUTnI1TU1hcUR3TE5QYlYzWTNVNG8wZXFMaThLN2Y2UmVhcW9lc3A4ejVRampLZVBJWlRfU1dmVTFJLVAtNXVmancz?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "南鳥島レアアース",
+    "score": 6,
+    "title": "日本は中国のレアアース支配を打ち破ることができるか？",
+    "summary": "中国が握るレアアースのサプライチェーンに対抗する日本の試みについて、海外メディアがその勝算と課題を検証。",
+    "labo_memo": "自由市場の価格競争ではなく、別枠の経済圏・調達ルート構築の成否が問われる。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpb21TbW1mdzE0cWlVSkttRmZldFJjZ1YyNWFQODdMcmRGUHVlemFzUEdjeXVBMnllMm5nS3YyVWR2VTVNYkpwNzZabjJYMDlEcGNteWQ0NFJ5UDNwSmZEZDRaZm1kejNRa0dRYTE4bU51Skg5dVFnU2NQM1czYTA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "核融合",
+    "score": 5,
+    "title": "最新研究の場で見た核融合と原子力発電の違い、ハーバード留学アナウンサーの視点",
+    "summary": "元アナウンサーが最新の科学研究の現場を訪れ、従来の原子力発電と次世代の核融合技術の根本的な違いをレポート。",
+    "labo_memo": "一般層への認知拡大フェーズ。燃料制約の小ささと安全性への理解が鍵。",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVXJDYVFwclc2c1JlSDFHd3hVcWF6MG00SElrT3o2Q041eTEzSVVDY0NrVHRweUVyN1VkdmdpOGdQZFZ4Q1pBaEZNckpnWUg2Y0Z5V2VvUEVRUkVGbVlTb2NKRy1lRUZ4YjVtbF9pbEZ6ZkRGWU1xTXFGNkJBR3M?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "核融合",
+    "score": 4,
+    "title": "核融合発電と原子力発電の本質的な違いとは（現場ルポ続編）",
+    "summary": "核融合が持つ物理的特性や、従来の原子炉との仕組みの違いについて専門家の見解を交えて解説。",
+    "labo_memo": "技術の仕組みそのものよりも、実用化のタイムラインとの接続が重要。",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rYzhRbVpvWTVRdXBuOUh3cjZtMEx6cHNVLU5PcGRJM3VENDlJaTR2RGNoNFZUam1rTUtmeHhHbjJMUkRBS1RJclN5ME14OHY1QnBRSFFvMlg?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "全固体電池",
+    "score": 5,
+    "title": "2027年の自動車業界トレンド：全固体電池・自動運転・EU電池規制の行方",
+    "summary": "2027年に向けて自動車業界が直面する全固体電池の実用化や自動運転、厳格化するEUの電池規制の動向を展望。",
+    "labo_memo": "次世代インフラの商業実装に向けたマイルストーンとなる年。",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXOUYybERNNUVjbFBIRU10aDhnM3dCQ3JJczZKYjBPcEhVVEh6Z1dseXpJQWp6RTIwdms2MTRNYXZac2ZfWHhhU0paUzdmTDFDdmRPbG5yMVY3c0l0UHJn?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "全固体電池",
+    "score": 6,
+    "title": "トヨタの全固体電池ロードマップ：航続距離1200kmと10分急速充電の狙い",
+    "summary": "トヨタが掲げる全固体電池の開発ロードマップが、圧倒的な航続距離と超急速充電によってモビリティの常識をどう変えるか解説。",
+    "labo_memo": "ゲームチェンジャー本命の技術だが、量産化のコストと歩留まりの壁に注目。",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORllVS2N6TElzYkx0cE1NOWt6YTZDcmRra0RFcG94RnVkSGlHQWFVMmE5QWhTb3dQZWo2YlBTYzNlSnJmWkdrZ2RSVUVJQ29VNnBEckNUWmxiV2hIVWVOOERXcDdSbHZ6RU1ERC1DYWxYNVNnbC1sdFk4bHRpbkItUTJZbmNxaHdVeVhHNlVjMFZUZk00alJNRGlrYw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "中国がAIの「極端なリスク」抑制に向けた厳格な規制案を策定へ",
+    "summary": "中国政府が暴走や社会秩序への影響などの極端なリスクを防ぐため、AI開発に関する新たな厳格なドラフト規制を検討。",
+    "labo_memo": "統制を優先しつつも、国家主導のAI開発競争から降りるわけではない動き。",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "AI開発",
+    "score": 6,
+    "title": "米国のAI主導権争いが2027年に新たなフロンティアへ突入",
+    "summary": "米国のAI覇権争いは2027年に向け、次世代インフラや電力供給網を巻き込んだ新たな段階へ移行する。",
+    "labo_memo": "AIの進化が電力問題と直結する中、核融合などの次世代インフラへの投資圧力が一段と高まる。",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDNKSWphd1AzQ0VpZERlREhHNGg5VW9ZdzRXVWVZdldwbUxnS1ZhOTRBOGdFUzY2TnZnd01HRjV5b2Q4Sk5nRl9XNm5pUkdXcHR3ZzRGam5ycU9IeXg0dFExS3hjNF9FS1hCRFFzUmFtMWM3TlRvYXZBQVFxZjlqdWt3SUx5bzI0SUxkdGhqVjVrNEFMWHBnd3JKWFEzeDA?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "米国AIモデルが優位に立つも、北京には依然として独自の強み",
+    "summary": "米国のAIモデルが性能面で引き離す一方、中国は圧倒的な動員力や特定領域での強みを維持している。",
+    "labo_memo": "補助金攻勢やデータ面で粘る中国と、それを引き離そうとする西側の構造的競争が続いている。",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa09TSDE2VkIzRG1EUkRQX1NOT0dGRGpxTUpibkJ1T2xLLWI5Si04TVBXbHI5SHVUdnVRQ1pkXzZUazFMcHFNR01QLTRrRmVySFhuQXF3NGZkLXp3cWc2el92Wkstb250RHdwdUZiRHlrRk1jYTY3TEVLR2l0RGFYSGF6aFVTSTBxYld2VE1RT3A5Ylc2TEdMS2VFbnFPZF82elRPUl9RYnhDejFmZk5lZW9R0gGyAUFVX3lxTFBhajN0cW9zRTRQb0EtRkJhT1ZoS2RJU3pnR1lGYWw0Q0xwSkNHOV9HUXo3TVppbHNLdjM4RllYbTdOWXBnNHJlSlNpU3NaSTBaeGtwb2ZENUpYZWd6c3hVc2p5Y1Z6aVZuZ3BSNkJzdW5TcUdIZmxJM3RsODI3Q19TaDY4cFc3RlhTWHFzRXZZNkJ6dVgwclFzMGZwUG9DRm9BcDNSWFE2SGVxS0FuM2V1R0E?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "AI開発",
+    "score": 2,
+    "title": "オン・セミコンダクターに見る逆張り半導体投資の可能性",
+    "summary": "半導体市場における個別企業の投資妙味について、逆張り視点からの分析が示されている。",
+    "labo_memo": "個別株の動向に関する単発の金融記事であり、マクロなインフラ地政学への影響は限定的。",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0t6ZjdyRnF1MTR5eUpQbklVbm5lS2pJRlZ1aHQ3OGZ1eHNZWkE2QmhzVU5pQXJzWTFyR3BBdlVpZ1JGUWpibFBmaWNLS1hNZWladlJ1X1l1NFlhTkdHLU9xekttMUlxWGxxSnhsZjlCOUhJLVVMMldqVWtiWTF3UmFuOVYxcTI5ajFWeGZHOHZqdWpwWWkyTHNWNm1TRy1FdF9ST1puOGd3X25rWVlCeDY1MA?oc=5",
+    "analyzed": true
   },
   {
     "date": "2026-12-31",
@@ -48,7 +199,8 @@
     "summary": "核融合発電の実用化に向けた議論が活発化し、日本が持つ超伝導などの周辺素材技術に注目が集まっている。",
     "labo_memo": "素材・部品供給での優位性をいかに商用炉の主導権に繋げるかが勝負。",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwaGx5ZlJJQ1NmeFVaM2htbTlTT2p6NEJpWWdZYzF0NC0zcnpuNTd2WUMteHpVSlEwX0JyLUFDalJUeVJ1Q1BEU2JFcFh6ODdlNEFyeTQwaDhCX2pQd3BnaEN3OTF6bmVKRVlUTQ?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2027-01-02-nuclear-fusion-1-2-trillion-yen-investment"
   },
   {
     "date": "2026-12-31",
@@ -68,7 +220,8 @@
     "summary": "急増するAIの電力需要を満たすため、データセンターと核融合電力の直結を見据えた動きが加速している。",
     "labo_memo": "「AIの進化には核融合電力が必要」という構造的必然性が市場の共通認識になりつつある。",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNm50NU5VM0RTdi1VUDQ4UkhpNkhwRkpXT296MVFPVnVLVGlSMlhaTklSRWc3VnExWkpYMVBuSHBYbzB4ZGhmb3FrWE1DVjA4R19yNmM0bkdydXQ0cXpPOTAyc0puaHdueF9hbUZQSF9PejdQNWM0dHVqbVZVLXRhNGxiRjN5RUU?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2027-01-02-nuclear-fusion-1-2-trillion-yen-investment"
   },
   {
     "date": "2026-12-31",
@@ -160,6 +313,26 @@
     "labo_memo": "端末側での省電力AI処理を進めるための地道なデバイス進化。",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZnBKdkk4b2htclBRWlNFeVY4TTdObjJ4TzhGQkdmX0FXZlBFNHdJWmJPQkRfZVZlUjVsQmhnM2FWRXB6Umd1Vm8tMlNHNUNhZEk5ZlRBcnpVM1BuVjBKN2laNTJzUnV4SFlUQXFCN3VNa3NmU1I0alFrWVpLLUI1ODkxVnpaX3d6QVliZmp0S0gwTW5PdkR6Ml8wUVZtZ3FrZlE0UW5BcWc2RHZXaDczS20wTWpoMzI2c0NGWEZsUnJVbWFhTzdqS3FwNl8yZ2JYWVlBTmc3RnR5cHdz?oc=5",
     "analyzed": true
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 6,
+    "title": "米国の半導体輸出規制強化、中国のAI開発減速と「抜け穴」封じの影響",
+    "summary": "米国による対中半導体輸出規制の抜け穴が塞がれたことで、中国の先端AI開発スピードに深刻な打撃を与えている。",
+    "labo_memo": "サプライチェーンの分断と、技術覇権を巡る米中の綱引きが続く。",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Db3JvVmNhbTllZWtfRDhlbWZWRlhhRy1nZUNFM0REMDJvcGZsSmxjZGlCR25iTnhqUk5XSFRpczB1OTJwM2Jfd3ZLM2NCbHU3amZudjVfT2MtOGsw?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "AI開発",
+    "score": 5,
+    "title": "2026年：AI開発競争が沸点に達した激動の1年を振り返る",
+    "summary": "2026年は人工知能の開発競争が最高潮に達し、技術革新とインフラ確保の重要性が広く認識された年となった。",
+    "labo_memo": "熱狂の裏で、膨大な電力を食うAIと次世代電源の組み合わせが現実的な課題として浮き彫りになった。",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFpKTTBFcWdTMWNYa3FrRFRHSVQ2WWdEa2taa3ZSOFA2b1NVY3RSUjI3dEktMFVwdTlGNXFpZTBRMXZ0MlRXdmMyM3kyWXU2V3F3bnBjYXkyU3F5N1lIam1vUTAwOGozSDVIOQ?oc=5",
+    "analyzed": false
   },
   {
     "date": "2026-12-30",
@@ -460,6 +633,16 @@
     "labo_memo": "AIの進化と核融合の結びつきが、実機の火入れという具体的な形で見え始めている。",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjJ2dGdjdGM1WmxLNTJGcDdTYzQ5a0JENUk2ZXBkMkFNN0FjWmhyZXNDVkdYTWp0Vmlzd3BWRFh4eXQ4X3BYOFV5aEt4Zmt4X01Ma01lMnlJVUVXRDBuUXhvUzRXS1pwN2ZhQVZLSkhmVU1tc0VfekFmcFp4UDlCQjd4UDZWRUp1UkVr?oc=5",
     "analyzed": false
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "AI開発",
+    "score": 2,
+    "title": "2027年の大躍進が期待される半導体株4選",
+    "summary": "ナスダックにて、2027年に好業績が期待される半導体関連の注目銘柄が紹介されている。",
+    "labo_memo": "投資家向けの個別銘柄ピックアップであり、技術の構造的トレンドを見る上では参考程度。",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3dEZDk5eGNxZ042dnA0Y25RTnVPdE9nYVplblZUZkExc1VsQ0xpcW4xY2NJeGJFSHM0dkRoRzVYUWlXUmZyWGVxaFY2T0FwTnktUFEwY0o0elBIYTlzUmM3a0hEc0h3VktfUEJrY1dxa0V3Rm1TdlZLdlpRNFpUY1BnUUk?oc=5",
+    "analyzed": true
   },
   {
     "date": "2026-12-28",
@@ -1133,6 +1316,16 @@
     "summary": "国産化を目指す南鳥島周辺のレアアース開発について、政府が今後5年間で約3700億円を投じる方針を固めたと各紙が報じた。",
     "labo_memo": "報道ベースでも連日大きく取り上げられ、国家戦略としての重要度が際立つ。",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TRzVtQ2h0d1RwQ25VZF9SV285NHJxX2hualY5a2NTWHZTVVEzQ1B6eDRQb3JxNmp0ZGpjYWxLUG9mX0FGQjhpeUZWS3VUWWlxRmpvOXRiVWhsN1pQWkkxOFA1R25zQ1FId2MzRE83eDh4aXFNam5NelowSHQ?oc=5",
+    "analyzed": false
+  },
+  {
+    "date": "2026-12-25",
+    "theme": "核融合",
+    "score": 6,
+    "title": "データセンターのための人工太陽、細田守監督と核融合ベンチャーCEOが語る未来",
+    "summary": "膨大な電力を消費するAIデータセンターの救世主として、核融合ベンチャーとクリエイターが描くエネルギーの未来像。",
+    "labo_memo": "「AIの進化には核融合電力が必要」という相互依存ループを象徴する対談。",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZdU1kTkVCTndEVmg4b0kzOE1IRjRGOHJYbFRZaVVNa0NqQ19fU1lDWGo2X2ZRbEI2Zl9UV2xQby1uMWp3cm5RZHpRZ0owY01GWW1kaUprZmNOZ1N5UDYtbURRM21Uc2pfeUlqX1JsZTZzOFAx?oc=5",
     "analyzed": false
   },
   {
@@ -3455,7 +3648,8 @@
     "summary": "新興企業Starlightを軸に57社が参画する核融合産業団体が発足。30年代の実証炉稼働を目指し、産業横断的な連携を強化する。",
     "labo_memo": "バラバラだった国内プレイヤーが結集し、ようやく「産業」としての形が見えてきた。",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkQW16OTdsM0FoSFRMS0VWVlhaTzJkd195VDZCajNaVEItU1k3ZVN5aXVoUVk3Vm85ZVBXVmtpSDlBV09KMFl2TUlJeWhCTEJjcy1VOGR4eXRXS1NLcVFzNzdKSjV5dGJZbG1FRE9VTkhVMF9WNTBZRHRTOA?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2027-01-02-nuclear-fusion-1-2-trillion-yen-investment"
   },
   {
     "date": "2026-12-15",
@@ -4772,6 +4966,16 @@
     "analyzed": false
   },
   {
+    "date": "2026-12-09",
+    "theme": "核融合",
+    "score": 6,
+    "title": "上海のEnergy Singularityがトカマク型「HH70」でプラズマを3時間以上保持し記録樹立",
+    "summary": "中国の核融合ベンチャーがプラズマの長時間保持に成功し、実験データで新たな記録を打ち立てたと報じられている。",
+    "labo_memo": "中国も国家総力戦で炉の開発を進めており、決して油断できないスピード感。",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CZWJHWGdDazRETGdoVFNBUS1aRnhsaHdPN1V3TXpvT2hFemhrUm9WbDBVMEo5WXVHdGVYMXA5TUhya05OcXZjQ3h6bWY4eGNteUp5aUtUTUxSOHVsZ0g0UFU3ZGE0SHJNVlB2NG1xOUU0M0Ru?oc=5",
+    "analyzed": false
+  },
+  {
     "date": "2026-12-08",
     "theme": "核融合",
     "score": 8,
@@ -5625,7 +5829,8 @@
     "summary": "AIデータセンターの電力需要増を背景に、核融合市場が急拡大する予測。民間投資の加速が成長を牽引する。",
     "labo_memo": "AIと核融合の相互依存ループが、市場規模を押し上げる構造が鮮明に。",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56dzhGbjRLdGRwUXVLME1iTWgtNGZwUXZPZkVyZTBhbmpEMkswZjg0dnktRURiVUJYZlVOckYxWUNZeWFock1NR20xNGtKdEY5Y0U4?oc=5",
-    "analyzed": false
+    "analyzed": true,
+    "article_slug": "2027-01-02-nuclear-fusion-1-2-trillion-yen-investment"
   },
   {
     "date": "2026-12-03",
